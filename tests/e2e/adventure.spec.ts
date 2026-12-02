@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
 test('map, age choice, published content boundary and geometry flow',async({page})=>{
- await page.goto('/');
+ await page.goto('./');
  await expect(page.getByRole('heading',{name:/Chơi để học/})).toBeVisible();
  await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
  await page.getByRole('button',{name:/Lớp 6–9/}).click();
@@ -20,7 +20,7 @@ test('map, age choice, published content boundary and geometry flow',async({page
  await expect(page.getByText('Tiến độ: 0 revision.',{exact:false})).toBeVisible();
 });
 test('local grade persists and can be reset',async({page})=>{
- await page.goto('/');
+ await page.goto('./');
  await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
  await page.getByRole('button',{name:/Lớp 3–5/}).click();
  await page.reload();

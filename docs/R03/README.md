@@ -23,3 +23,7 @@ npm run check; npx playwright install chromium; npm run test:e2e. CI build stati
 ## An toàn
 
 Catalog chính thức rỗng vì chưa có reviewer thật. Dữ liệu hình học là lab kỹ thuật, không tính tiến độ học liệu. Không phát hành nội dung R02 chưa duyệt. Cổng release kiểm tra metadata, hash, revision và 3 vai trò review; không xác minh danh tính bằng mật mã. Cần review người thật và branch protection trước phát hành. Service worker chỉ cache CSS/font/image tĩnh; không phải PWA offline đầy đủ. Không có auth/admin CMS, không có chức năng ghi API. Phaser mới ở lab; game mẫu HTML không phải sáu adapter hoàn chỉnh. Giấy phép vẫn chờ chủ dự án xác nhận.
+
+## R03.01 stabilization
+
+See [technical QA evidence](R03.01-QA.md). The static export is prepared with .nojekyll and tested on the /em-an-toan base path separately from dev. On Windows run `$env:EAT_BASE_PATH='/em-an-toan'; npm run build; npm run verify:export; $env:EAT_TEST_EXPORT='1'; npm run test:e2e:export` after installation and Chromium setup. Clear both environment variables afterwards. The lockfile is still required before acceptance; do not replace gh-pages automatically.

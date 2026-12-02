@@ -1,13 +1,33 @@
-import {readFile} from 'node:fs/promises';
+import {readFile,stat} from 'node:fs/promises';
 import assert from 'node:assert/strict';
+import {resolve,sep} from 'node:path';
+import {fileURLToPath} from 'node:url';
 const out=new URL('../apps/web/out/',import.meta.url);
+const root=fileURLToPath(out);
 const html=await readFile(new URL('index.html',out),'utf8');
 assert.match(html,/Em An Toàn/);assert.match(html,/noindex/);
 const base=process.env.EAT_BASE_PATH||'';
-if(base)assert.ok(html.includes(base+'/_next/'),'Missing base path');
-await readFile(new URL('manifest.webmanifest',out));await readFile(new URL('sw.js',out));
+assert.ok(!base||/^\/[a-zA-Z0-9_-]+$/.test(base),'Invalid base path');
+assert.ok(html.includes(base+'/_next/static/'),'Missing Next.js asset path');
+assert.ok((await stat(new URL('.nojekyll',out))).isFile(),'Missing .nojekyll');
+const manifest=JSON.parse(await readFile(new URL('manifest.webmanifest',out),'utf8'));
+assert.equal(manifest.start_url,'./');assert.equal(manifest.scope,'./');
+await readFile(new URL('sw.js',out));
+const origin='https://example.invalid';
+const baseUrl=origin+base+'/';
+const refs=[...html.matchAll(/\b(?:src|href)="([^"]+)"/g)].map(m=>m[1]);
+const assetRefs=refs.filter(ref=>ref.includes('/_next/')||ref.endsWith('/manifest.webmanifest'));
+assert.ok(assetRefs.length>0,'No exported asset references');
+for(const ref of [...new Set(assetRefs),...manifest.icons.map(icon=>icon.src)]){
+ const url=new URL(ref,baseUrl);
+ assert.equal(url.origin,origin,'Unexpected external asset');
+ assert.ok(url.pathname.startsWith(base+'/'),'Asset outside Pages base path: '+ref);
+ const path=resolve(root,decodeURIComponent(url.pathname.slice(base.length+1)));
+ assert.ok(path.startsWith(root.endsWith(sep)?root:root+sep),'Asset outside export');
+ assert.ok((await stat(path)).isFile(),'Missing asset: '+ref);
+}
 const pack=JSON.parse(await readFile(new URL('../apps/web/src/generated/catalog.json',import.meta.url),'utf8'));
 assert.ok(Array.isArray(pack.scenarios)&&pack.scenarios.every(s=>s.status==='published'));
 const api=JSON.parse(await readFile(new URL('../apps/api/generated/catalog.json',import.meta.url),'utf8'));
 assert.deepEqual(api,pack);
-console.log('Static export structural checks PASS.');
+console.log('Static export checks PASS: Pages marker, base path, '+new Set(assetRefs).size+' linked assets, manifest and matching catalogs.');

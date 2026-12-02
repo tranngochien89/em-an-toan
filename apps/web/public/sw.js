@@ -1,9 +1,24 @@
-/* Opt-in asset-only cache. Never cache HTML or content catalogs; revocation must not be bypassed. */
-const CACHE='eat-r03-static-v1';
+/* Opt-in cache of same-scope static assets only, never HTML/catalog or scripts. */
+const STATIC_PREFIX=new URL('_next/static/',self.registration.scope).pathname;
+const PREFIX='eat-r03-static-'+encodeURIComponent(self.registration.scope)+'-';
+const CACHE=PREFIX+'v2';
 self.addEventListener('install',event=>event.waitUntil(self.skipWaiting()));
-self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const name of await caches.keys())if(name.startsWith('eat-r03-static-')&&name!==CACHE)await caches.delete(name);await self.clients.claim()})()));
+self.addEventListener('activate',event=>event.waitUntil((async()=>{
+ for(const name of await caches.keys())if((name.startsWith(PREFIX)&&name!==CACHE)||name==='eat-r03-static-v1')await caches.delete(name);
+ await self.clients.claim();
+})()));
 self.addEventListener('fetch',event=>{
  const url=new URL(event.request.url);
- if(event.request.method!=='GET'||url.origin!==self.location.origin||!url.pathname.includes('/_next/static/')||!['style','font','image'].includes(event.request.destination))return;
- event.respondWith((async()=>{const cache=await caches.open(CACHE);try{const response=await fetch(event.request);if(response.ok)await cache.put(event.request,response.clone());return response}catch{return (await cache.match(event.request))||Response.error()}})());
+ const destination=event.request.destination;
+ if(event.request.method!=='GET'||url.origin!==self.location.origin||!url.pathname.startsWith(STATIC_PREFIX)||!['style','font','image'].includes(destination))return;
+ event.respondWith((async()=>{
+  const cache=await caches.open(CACHE);
+  try{
+   const response=await fetch(event.request);
+   const type=(response.headers.get('Content-Type')||'').toLowerCase();
+   const valid=destination==='style'?type.startsWith('text/css'):destination==='image'?type.startsWith('image/'):type.startsWith('font/')||/^application\/(font-|x-font-|vnd\.ms-fontobject)/.test(type);
+   if(response.ok&&!response.redirected&&valid){try{await cache.put(event.request,response.clone())}catch{/* quota or cache write failure must not break network response */}}
+   return response;
+  }catch{return (await cache.match(event.request))||Response.error()}
+ })());
 });

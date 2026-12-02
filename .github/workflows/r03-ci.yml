@@ -20,7 +20,7 @@ jobs:
           node-version: 24
       - name: Install (lockfile pending first resolution)
         run: |
-          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+          if [ -f package-lock.json ]; then npm ci; else echo '::warning::Missing committed package-lock.json; reproducibility gate remains HOLD'; npm install --no-audit --no-fund; fi
       - run: npm run lint
       - run: npm test
       - run: npm run typecheck
@@ -46,12 +46,19 @@ jobs:
           curl -fsS http://127.0.0.1:3001/api/v1/catalog > /tmp/eat-catalog.json
           node -e "const v=require('/tmp/eat-catalog.json');if(!Array.isArray(v.scenarios))process.exit(1)"
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
+      - name: Browser regression (development)
+        run: npm run test:e2e
+      - name: Browser regression (exact static Pages candidate)
+        run: npm run test:e2e:export
+        env:
+          EAT_TEST_EXPORT: '1'
+          EAT_BASE_PATH: /em-an-toan
       - name: Upload static export for review (no deploy)
         uses: actions/upload-artifact@v4
         with:
           name: r03-pages-candidate
           path: apps/web/out/
+          include-hidden-files: true
       - name: Upload lockfile candidate
         if: always()
         uses: actions/upload-artifact@v4

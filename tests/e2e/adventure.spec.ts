@@ -1,0 +1,34 @@
+import {test,expect} from '@playwright/test';
+test('map, age choice, published content boundary and geometry flow',async({page})=>{
+ await page.goto('/');
+ await expect(page.getByRole('heading',{name:/Chơi để học/})).toBeVisible();
+ await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
+ await page.getByRole('button',{name:/Lớp 6–9/}).click();
+ await expect(page.getByRole('button',{name:/Lớp 6–9/})).toHaveAttribute('aria-pressed','true');
+ await page.getByRole('button',{name:/Khám phá bản đồ/}).click();
+ await page.getByRole('button',{name:/Sông nước an toàn/}).click();
+ await expect(page.getByText('Chưa có bài đã qua cổng phát hành',{exact:false})).toBeVisible();
+ await page.getByRole('button',{name:'Thử luồng game',exact:true}).click();
+ await page.getByRole('button',{name:/Hình vuông/}).click();
+ await expect(page.getByRole('status')).toContainText('Thử quan sát');
+ await page.getByRole('button',{name:/Hình tròn/}).click();
+ await page.getByRole('button',{name:/Tiếp tục/}).click();
+ await page.getByRole('button',{name:/Hình tam giác/}).click();
+ await page.getByRole('button',{name:/Tiếp tục/}).click();
+ await expect(page.getByRole('heading',{name:'Đã hoàn thành!'})).toBeVisible();
+ await page.getByRole('button',{name:'Góc người lớn'}).click();
+ await expect(page.getByText('Tiến độ: 0 revision.',{exact:false})).toBeVisible();
+});
+test('local grade persists and can be reset',async({page})=>{
+ await page.goto('/');
+ await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
+ await page.getByRole('button',{name:/Lớp 3–5/}).click();
+ await page.reload();
+ await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
+ await expect(page.getByRole('button',{name:/Lớp 3–5/})).toHaveAttribute('aria-pressed','true');
+ await page.getByRole('button',{name:'Góc người lớn'}).click();
+ await page.getByRole('button',{name:'Xóa tiến độ'}).click();
+ await page.getByRole('button',{name:'Xác nhận xóa'}).click();
+ await page.reload();await page.getByRole('button',{name:/Bắt đầu phiêu lưu/}).click();
+ await expect(page.getByRole('button',{name:/Lớp 1–2/})).toHaveAttribute('aria-pressed','true');
+});

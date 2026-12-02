@@ -1,0 +1,15 @@
+# R03 acceptance — candidate
+
+| Gate | Trạng thái |
+|---|---|
+| Monorepo, web, API, engine và schema | Đã soạn code ứng viên |
+| 6 mini-game lab hình học | Đã soạn; chưa kiểm thử browser |
+| Release metadata/hash/graph, unit tests | Đã soạn; chưa có kết quả CI |
+| Node 24 dependency resolution/lockfile | Pending |
+| Lint, typecheck, build, static export | Pending |
+| API smoke, Playwright desktop/mobile | Pending |
+| MariaDB migration local/test | Pending; không đụng production |
+| Bảo mật, accessibility, review học liệu | Pending |
+| Deploy R03 lên Pages | HOLD; giữ HTML demo |
+
+R03.01: chạy CI, khắc phục lỗi, commit lockfile đã kiểm tra; R03.02: QA MariaDB trên schema chuyên dụng, mở rộng kiểm thử release gate và game; R03.03: hoàn thiện thiết kế, adapter thật, admin CMS/auth nếu chốt phạm vi; R01/R02 song song: nguồn, thẩm định 12 bài, review với người lớn trước pilot trẻ. Chỉ đề xuất thay demo sau nghiệm thu. Không tuyên bố R03 hoàn thành hoặc học liệu đã duyệt khi chưa đủ bằng chứng.

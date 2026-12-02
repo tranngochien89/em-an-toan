@@ -1,0 +1,13 @@
+import {readFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const out=new URL('../apps/web/out/',import.meta.url);
+const html=await readFile(new URL('index.html',out),'utf8');
+assert.match(html,/Em An Toàn/);assert.match(html,/noindex/);
+const base=process.env.EAT_BASE_PATH||'';
+if(base)assert.ok(html.includes(base+'/_next/'),'Missing base path');
+await readFile(new URL('manifest.webmanifest',out));await readFile(new URL('sw.js',out));
+const pack=JSON.parse(await readFile(new URL('../apps/web/src/generated/catalog.json',import.meta.url),'utf8'));
+assert.ok(Array.isArray(pack.scenarios)&&pack.scenarios.every(s=>s.status==='published'));
+const api=JSON.parse(await readFile(new URL('../apps/api/generated/catalog.json',import.meta.url),'utf8'));
+assert.deepEqual(api,pack);
+console.log('Static export structural checks PASS.');

@@ -1,0 +1,68 @@
+name: R03 foundation CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: r03-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install (lockfile pending first resolution)
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install --no-audit --no-fund; fi
+      - run: npm run lint
+      - run: npm test
+      - run: npm run typecheck
+      - name: Build static Pages candidate and API
+        run: npm run build
+        env:
+          EAT_BASE_PATH: /em-an-toan
+      - name: Verify Pages export and content boundary
+        run: npm run verify:export
+        env:
+          EAT_BASE_PATH: /em-an-toan
+      - name: Check API without database
+        run: |
+          cd apps/api
+          node dist/main.js > /tmp/eat-api.log 2>&1 &
+          pid=$!
+          trap 'kill "$pid" || true' EXIT
+          for i in $(seq 1 20); do
+            if curl -fsS http://127.0.0.1:3001/api/v1/health > /tmp/eat-health.json; then break; fi
+            sleep 1
+          done
+          node -e "const v=require('/tmp/eat-health.json');if(v.status!=='ok'||v.database!=='disabled')process.exit(1)"
+          curl -fsS http://127.0.0.1:3001/api/v1/catalog > /tmp/eat-catalog.json
+          node -e "const v=require('/tmp/eat-catalog.json');if(!Array.isArray(v.scenarios))process.exit(1)"
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+      - name: Upload static export for review (no deploy)
+        uses: actions/upload-artifact@v4
+        with:
+          name: r03-pages-candidate
+          path: apps/web/out/
+      - name: Upload lockfile candidate
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r03-npm-lock-candidate
+          path: package-lock.json
+          if-no-files-found: ignore
+      - name: Upload Playwright traces
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r03-e2e-failure
+          path: test-results/
+          if-no-files-found: ignore

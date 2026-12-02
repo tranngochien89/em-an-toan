@@ -1,0 +1,20 @@
+# Local development only. Supply EAT_DB_ROOT_PASSWORD and EAT_DB_PASSWORD.
+services:
+  mariadb:
+    image: mariadb:11.4
+    ports:
+      - "127.0.0.1:3309:3306"
+    environment:
+      MARIADB_ROOT_PASSWORD: ${EAT_DB_ROOT_PASSWORD:?Set a local root password}
+      MARIADB_DATABASE: eat_dev
+      MARIADB_USER: eat_dev
+      MARIADB_PASSWORD: ${EAT_DB_PASSWORD:?Set a local DB password}
+    volumes:
+      - eat_dev_db:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+volumes:
+  eat_dev_db:

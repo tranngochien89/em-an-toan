@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {parseScenario,verifyReleaseEntry} from '../packages/content-sdk/src/index.ts';
+const sha='a'.repeat(64);
+const raw={schemaVersion:1,id:'DEMO-002',revision:1,locale:'vi-VN',topic:'road-safety',grade:'primary-late',title:'Fixture',objective:'Test',gameKind:'G01',status:'published',start:'n',sources:[{id:'TEST-SOURCE',locator:'Fixture only'}],nodes:[{id:'n',prompt:'Test',options:[{id:'a',label:'A',feedback:'A',correct:true,next:null},{id:'b',label:'B',feedback:'B',correct:false,next:null}]}]};
+const entry={id:raw.id,revision:1,sha256:sha,reviews:['expert','pedagogy','rights'].map((role,i)=>({role,reviewerId:'reviewer-'+i,evidence:'synthetic-test',revision:1,sha256:sha}))};
+const verified=new Set(['TEST-SOURCE']), empty=new Set<string>();
+test('release: exact approved revision with three distinct reviews',()=>{assert.doesNotThrow(()=>verifyReleaseEntry(entry,parseScenario(raw),sha,empty,verified));});
+test('release: drafts, hashes, revoke and unverified sources rejected',()=>{const s=parseScenario(raw);assert.throws(()=>verifyReleaseEntry(entry,{...s,status:'draft'},sha,empty,verified));assert.throws(()=>verifyReleaseEntry(entry,s,'b'.repeat(64),empty,verified));assert.throws(()=>verifyReleaseEntry(entry,s,sha,new Set(['DEMO-002']),verified));assert.throws(()=>verifyReleaseEntry(entry,s,sha,new Set(['DEMO-002@1']),verified));assert.throws(()=>verifyReleaseEntry(entry,s,sha,empty,empty));});
+test('release: self-duplicate role reviews and stale review hash rejected',()=>{const s=parseScenario(raw);const duplicate={...entry,reviews:entry.reviews.map(r=>({...r,reviewerId:'same'}))};assert.throws(()=>verifyReleaseEntry(duplicate,s,sha,empty,verified));const stale=structuredClone(entry);stale.reviews[0]!.sha256='b'.repeat(64);assert.throws(()=>verifyReleaseEntry(stale,s,sha,empty,verified));});

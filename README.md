@@ -26,3 +26,10 @@ R00 v0.1 — bộ đề án ứng viên, ngày 02/12/2026. Chưa có ứng dụn
 - [Đóng góp](CONTRIBUTING.md) · [An toàn và bảo mật](SECURITY.md) · [Quy tắc ứng xử](CODE_OF_CONDUCT.md)
 
 Giấy phép đề xuất: MIT cho mã nguồn, CC BY 4.0 cho học liệu nguyên gốc có quyền cấp phép. Chờ maintainer xác nhận chủ thể quyền và giấy phép trước khi công bố repository. Không mặc định cấp phép lại tài sản bên thứ ba.
+
+
+## R03 — Nền tảng mã nguồn (ứng viên)
+
+- [Kiến trúc và hướng dẫn chạy local](docs/R03/README.md)
+- [Cổng nghiệm thu](docs/R03/ACCEPTANCE.md)
+- Demo HTML trên gh-pages được giữ nguyên; chưa triển khai R03.

@@ -1,0 +1,33 @@
+{
+  "name": "em-an-toan",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "npm run content:build && npm run dev -w @eat/web",
+    "dev:api": "npm run content:build && npm run build -w @eat/api && npm run start -w @eat/api",
+    "content:build": "node scripts/build-content.mjs",
+    "test": "node --test tests/core.test.ts tests/release.test.ts",
+    "typecheck": "npm run typecheck -w @eat/content-sdk && npm run typecheck -w @eat/scenario-engine && npm run typecheck -w @eat/game-engine && npm run content:build && npm run typecheck -w @eat/web && npm run typecheck -w @eat/api",
+    "build": "npm run content:build && npm run build -w @eat/web && npm run build -w @eat/api",
+    "check": "npm run lint && npm test && npm run typecheck && npm run build && npm run verify:export",
+    "lint": "eslint apps/web apps/api packages tests scripts",
+    "test:e2e": "playwright test",
+    "verify:export": "node scripts/verify-export.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3",
+    "@types/node": "^24.0.0",
+    "eslint": "^9.39.0",
+    "typescript-eslint": "^8.48.0",
+    "@playwright/test": "^1.56.1"
+  }
+}

@@ -1,0 +1,61 @@
+﻿id,topic,grade_band,difficulty,title_vi,game_type_candidate,status,review_required
+WATER-001,water-safety,primary,L1,Biển cảnh báo bên ao,G02,idea,expert+pedagogy+asset
+WATER-002,water-safety,primary,L1,Đi chơi gần bờ sông,G01,idea,expert+pedagogy+asset
+WATER-003,water-safety,primary,L1,Hồ bơi và người giám sát,G03,idea,expert+pedagogy+asset
+WATER-004,water-safety,primary,L1,Đồ chơi rơi xuống nước,G01,idea,expert+pedagogy+asset
+WATER-005,water-safety,primary,L2,Đi qua nơi ngập,G05,idea,expert+pedagogy+asset
+WATER-006,water-safety,primary,L2,Áo phao trong chuyến đi,G04,idea,expert+pedagogy+asset
+WATER-007,water-safety,primary,L2,Bạn gặp sự cố dưới nước,G01,idea,expert+pedagogy+asset
+WATER-008,water-safety,primary,L2,Tìm người lớn hỗ trợ,G06,idea,expert+pedagogy+asset
+WATER-009,water-safety,lower-secondary,L2,Áp lực bạn bè đi bơi,G02,idea,expert+pedagogy+asset
+WATER-010,water-safety,lower-secondary,L2,Nhận diện dòng nước nguy hiểm,G01,idea,expert+pedagogy+asset
+WATER-011,water-safety,lower-secondary,L3,Bối cảnh bến đò,G03,idea,expert+pedagogy+asset
+WATER-012,water-safety,lower-secondary,L3,Khu vực nước sau mưa,G01,idea,expert+pedagogy+asset
+WATER-013,water-safety,lower-secondary,L3,Lựa chọn điểm hoạt động an toàn,G05,idea,expert+pedagogy+asset
+WATER-014,water-safety,lower-secondary,L3,Nhìn lại tình huống bạn gặp nạn,G04,idea,expert+pedagogy+asset
+WATER-015,water-safety,lower-secondary,L3,Ôn tập bối cảnh sông nước mới,G01,idea,expert+pedagogy+asset
+FIRE-001,fire-safety,primary,L1,Nhận biết dấu hiệu cháy,G02,idea,expert+pedagogy+asset
+FIRE-002,fire-safety,primary,L1,Nguy cơ trong căn bếp,G01,idea,expert+pedagogy+asset
+FIRE-003,fire-safety,primary,L1,Nhìn thấy khói trong nhà,G03,idea,expert+pedagogy+asset
+FIRE-004,fire-safety,primary,L1,Tìm người lớn khi có báo động,G01,idea,expert+pedagogy+asset
+FIRE-005,fire-safety,primary,L2,Biển chỉ dẫn ở trường,G05,idea,expert+pedagogy+asset
+FIRE-006,fire-safety,primary,L2,Lối đi bị cản trở,G04,idea,expert+pedagogy+asset
+FIRE-007,fire-safety,primary,L2,Khu vực cầu thang và thang máy,G01,idea,expert+pedagogy+asset
+FIRE-008,fire-safety,primary,L2,Nhận diện đồ vật gây cháy,G06,idea,expert+pedagogy+asset
+FIRE-009,fire-safety,lower-secondary,L2,Sơ đồ thoát hiểm ở trường,G02,idea,expert+pedagogy+asset
+FIRE-010,fire-safety,lower-secondary,L2,Tình huống báo động chung cư,G01,idea,expert+pedagogy+asset
+FIRE-011,fire-safety,lower-secondary,L3,Lựa chọn khi lối quen không dùng được,G03,idea,expert+pedagogy+asset
+FIRE-012,fire-safety,lower-secondary,L3,Trao đổi kế hoạch an toàn gia đình,G01,idea,expert+pedagogy+asset
+FIRE-013,fire-safety,lower-secondary,L3,Nhận diện nguy cơ điện,G05,idea,expert+pedagogy+asset
+FIRE-014,fire-safety,lower-secondary,L3,Tìm điểm tập trung theo hướng dẫn,G04,idea,expert+pedagogy+asset
+FIRE-015,fire-safety,lower-secondary,L3,Ôn tập bối cảnh thoát hiểm mới,G01,idea,expert+pedagogy+asset
+PERSONAL-001,personal-safety,primary,L1,Ranh giới cơ thể,G02,idea,expert+pedagogy+asset
+PERSONAL-002,personal-safety,primary,L1,Cảm giác không thoải mái,G01,idea,expert+pedagogy+asset
+PERSONAL-003,personal-safety,primary,L1,Quà tặng và yêu cầu đi theo,G03,idea,expert+pedagogy+asset
+PERSONAL-004,personal-safety,primary,L1,Tìm người lớn tin cậy,G01,idea,expert+pedagogy+asset
+PERSONAL-005,personal-safety,primary,L2,Bị lạc nơi đông người,G05,idea,expert+pedagogy+asset
+PERSONAL-006,personal-safety,primary,L2,Người quen yêu cầu giữ bí mật,G04,idea,expert+pedagogy+asset
+PERSONAL-007,personal-safety,primary,L2,Lời nói từ chối,G01,idea,expert+pedagogy+asset
+PERSONAL-008,personal-safety,primary,L2,Khi người đầu tiên chưa lắng nghe,G06,idea,expert+pedagogy+asset
+PERSONAL-009,personal-safety,lower-secondary,L2,Áp lực từ nhóm bạn,G02,idea,expert+pedagogy+asset
+PERSONAL-010,personal-safety,lower-secondary,L2,Yêu cầu gặp riêng gây bất an,G01,idea,expert+pedagogy+asset
+PERSONAL-011,personal-safety,lower-secondary,L3,Ranh giới cá nhân trong nhóm,G03,idea,expert+pedagogy+asset
+PERSONAL-012,personal-safety,lower-secondary,L3,Nhận biết thao túng bằng quà tặng,G01,idea,expert+pedagogy+asset
+PERSONAL-013,personal-safety,lower-secondary,L3,Chọn mạng lưới người hỗ trợ,G05,idea,expert+pedagogy+asset
+PERSONAL-014,personal-safety,lower-secondary,L3,Hỗ trợ bạn tìm người lớn tin cậy,G04,idea,expert+pedagogy+asset
+PERSONAL-015,personal-safety,lower-secondary,L3,Ôn tập tình huống ranh giới mới,G01,idea,expert+pedagogy+asset
+ROAD-001,road-safety,primary,L1,Vạch qua đường,G02,idea,expert+pedagogy+asset
+ROAD-002,road-safety,primary,L1,Đèn tín hiệu,G01,idea,expert+pedagogy+asset
+ROAD-003,road-safety,primary,L1,Cổng trường đông xe,G03,idea,expert+pedagogy+asset
+ROAD-004,road-safety,primary,L1,Mũ bảo hiểm,G01,idea,expert+pedagogy+asset
+ROAD-005,road-safety,primary,L2,Đi bộ cùng người lớn,G05,idea,expert+pedagogy+asset
+ROAD-006,road-safety,primary,L2,Đi xe đưa đón,G04,idea,expert+pedagogy+asset
+ROAD-007,road-safety,primary,L2,Đồ vật rơi ra đường,G01,idea,expert+pedagogy+asset
+ROAD-008,road-safety,primary,L2,Nhận diện xe đang di chuyển,G06,idea,expert+pedagogy+asset
+ROAD-009,road-safety,lower-secondary,L2,Điểm mù phương tiện,G02,idea,expert+pedagogy+asset
+ROAD-010,road-safety,lower-secondary,L2,Đi xe đạp qua nút giao,G01,idea,expert+pedagogy+asset
+ROAD-011,road-safety,lower-secondary,L3,Đi đường trong mưa,G03,idea,expert+pedagogy+asset
+ROAD-012,road-safety,lower-secondary,L3,Quan sát khi tầm nhìn bị che,G01,idea,expert+pedagogy+asset
+ROAD-013,road-safety,lower-secondary,L3,Áp lực bạn bè vi phạm an toàn,G05,idea,expert+pedagogy+asset
+ROAD-014,road-safety,lower-secondary,L3,Lựa chọn tuyến đường quen thuộc,G04,idea,expert+pedagogy+asset
+ROAD-015,road-safety,lower-secondary,L3,Ôn tập bối cảnh giao thông mới,G01,idea,expert+pedagogy+asset

@@ -1,0 +1,15 @@
+name: Đề xuất mini-game
+description: Cơ chế chơi và tiêu chí nghiệm thu
+title: "[Game] "
+labels: ["area:game"]
+body:
+  - type: textarea
+    attributes:
+      label: Mục tiêu giáo dục và cơ chế chơi
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Tiêu chí nghiệm thu, fallback accessibility và rủi ro
+    validations:
+      required: true

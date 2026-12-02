@@ -1,0 +1,28 @@
+{
+  "id": "WATER-001",
+  "revision": 1,
+  "locale": "vi-VN",
+  "gradeBand": "primary-early",
+  "topic": "water-safety",
+  "difficulty": "L1",
+  "title": "Mẫu cấu trúc nội bộ — không phải bài học",
+  "objective": "Thử định dạng lựa chọn và phản hồi",
+  "gameType": "G01",
+  "status": "draft",
+  "nodes": [
+    {
+      "id": "start",
+      "text": "Nội dung giữ chỗ, không hiển thị cho trẻ.",
+      "options": [
+        {
+          "label": "Lựa chọn mẫu",
+          "feedback": "Phản hồi giữ chỗ, cần chuyên gia biên soạn.",
+          "next": null
+        }
+      ]
+    }
+  ],
+  "sources": [],
+  "assetRefs": [],
+  "reviews": []
+}

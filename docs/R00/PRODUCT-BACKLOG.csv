@@ -1,0 +1,67 @@
+﻿id,milestone,priority,title,status,acceptance_candidate,depends_on
+R00-01,R00,P0,Duyệt tầm nhìn và phạm vi,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Duyệt tầm nhìn và phạm vi; reviewer xác nhận theo cổng R00.,
+R00-02,R00,P0,Duyệt quyết định kiến trúc,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Duyệt quyết định kiến trúc; reviewer xác nhận theo cổng R00.,
+R00-03,R00,P0,Chọn người phụ trách chuyên môn,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Chọn người phụ trách chuyên môn; reviewer xác nhận theo cổng R00.,
+R00-04,R00,P0,Chốt giấy phép và quyền,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Chốt giấy phép và quyền; reviewer xác nhận theo cổng R00.,
+R00-05,R00,P0,Khởi tạo repo và branch protection,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Khởi tạo repo và branch protection; reviewer xác nhận theo cổng R00.,
+R01-01,R01,P0,Lập sổ nguồn theo 4 chủ đề,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Lập sổ nguồn theo 4 chủ đề; reviewer xác nhận theo cổng R01.,R00 gate
+R01-02,R01,P0,Chốt JSON schema,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Chốt JSON schema; reviewer xác nhận theo cổng R01.,R00 gate
+R01-03,R01,P0,Validator graph và asset,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Validator graph và asset; reviewer xác nhận theo cổng R01.,R00 gate
+R01-04,R01,P0,Quy trình review revision,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Quy trình review revision; reviewer xác nhận theo cổng R01.,R00 gate
+R01-05,R01,P0,Release allowlist và denylist,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Release allowlist và denylist; reviewer xác nhận theo cổng R01.,R00 gate
+R01-06,R01,P0,Viết 4 bài mẫu,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Viết 4 bài mẫu; reviewer xác nhận theo cổng R01.,R00 gate
+R01-07,R01,P0,Thẩm định 4 bài mẫu,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Thẩm định 4 bài mẫu; reviewer xác nhận theo cổng R01.,R00 gate
+R01-08,R01,P0,Chuẩn hóa voice/visual,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Chuẩn hóa voice/visual; reviewer xác nhận theo cổng R01.,R00 gate
+R01-09,R01,P0,Test schema với bài nháp,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Test schema với bài nháp; reviewer xác nhận theo cổng R01.,R00 gate
+R02-01,R02,P1,Wireframe 11 màn hình,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Wireframe 11 màn hình; reviewer xác nhận theo cổng R02.,R01 gate
+R02-02,R02,P1,Thiết kế mascot và world map,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Thiết kế mascot và world map; reviewer xác nhận theo cổng R02.,R01 gate
+R02-03,R02,P1,Prototype G01 branching,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Prototype G01 branching; reviewer xác nhận theo cổng R02.,R01 gate
+R02-04,R02,P1,Prototype G02 hotspot,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Prototype G02 hotspot; reviewer xác nhận theo cổng R02.,R01 gate
+R02-05,R02,P1,Giao diện theo 2 cấp học,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Giao diện theo 2 cấp học; reviewer xác nhận theo cổng R02.,R01 gate
+R02-06,R02,P1,Kiểm tra UX người lớn,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Kiểm tra UX người lớn; reviewer xác nhận theo cổng R02.,R01 gate
+R02-07,R02,P1,Pilot trẻ với nội dung duyệt,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Pilot trẻ với nội dung duyệt; reviewer xác nhận theo cổng R02.,R01 gate
+R03-01,R03,P1,Bootstrap Next.js TypeScript,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Bootstrap Next.js TypeScript; reviewer xác nhận theo cổng R03.,R02 gate
+R03-02,R03,P1,Module scenario runtime,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Module scenario runtime; reviewer xác nhận theo cổng R03.,R02 gate
+R03-03,R03,P1,Module world map và character,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Module world map và character; reviewer xác nhận theo cổng R03.,R02 gate
+R03-04,R03,P1,G01 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G01 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-05,R03,P1,G02 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G02 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-06,R03,P1,G03 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G03 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-07,R03,P1,G04 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G04 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-08,R03,P1,G05 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G05 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-09,R03,P1,G06 adapter,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: G06 adapter; reviewer xác nhận theo cổng R03.,R02 gate
+R03-10,R03,P1,Achievement local,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Achievement local; reviewer xác nhận theo cổng R03.,R02 gate
+R03-11,R03,P1,Progress local và reset,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Progress local và reset; reviewer xác nhận theo cổng R03.,R02 gate
+R03-12,R03,P1,Manifest và service worker,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Manifest và service worker; reviewer xác nhận theo cổng R03.,R02 gate
+R03-13,R03,P1,Content pack download/update,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Content pack download/update; reviewer xác nhận theo cổng R03.,R02 gate
+R03-14,R03,P1,Offline fallback và revoke,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Offline fallback và revoke; reviewer xác nhận theo cổng R03.,R02 gate
+R03-15,R03,P1,Góc người lớn,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Góc người lớn; reviewer xác nhận theo cổng R03.,R02 gate
+R03-16,R03,P1,Keyboard và screen reader,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Keyboard và screen reader; reviewer xác nhận theo cổng R03.,R02 gate
+R03-17,R03,P1,CI unit integration e2e,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: CI unit integration e2e; reviewer xác nhận theo cổng R03.,R02 gate
+R03-18,R03,P0,Build pack loại draft,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Build pack loại draft; reviewer xác nhận theo cổng R03.,R02 gate
+R04-01,R04,P1,Biên soạn 15 bài sông nước,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Biên soạn 15 bài sông nước; reviewer xác nhận theo cổng R04.,R03 gate
+R04-02,R04,P1,Biên soạn 15 bài thoát hiểm,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Biên soạn 15 bài thoát hiểm; reviewer xác nhận theo cổng R04.,R03 gate
+R04-03,R04,P1,Biên soạn 15 bài bản thân,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Biên soạn 15 bài bản thân; reviewer xác nhận theo cổng R04.,R03 gate
+R04-04,R04,P1,Biên soạn 15 bài giao thông,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Biên soạn 15 bài giao thông; reviewer xác nhận theo cổng R04.,R03 gate
+R04-05,R04,P1,Tạo và kiểm quyền asset,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Tạo và kiểm quyền asset; reviewer xác nhận theo cổng R04.,R03 gate
+R04-06,R04,P1,Review chuyên môn từng bài,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Review chuyên môn từng bài; reviewer xác nhận theo cổng R04.,R03 gate
+R04-07,R04,P1,Review sư phạm từng bài,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Review sư phạm từng bài; reviewer xác nhận theo cổng R04.,R03 gate
+R04-08,R04,P1,Test 60 revision và manifest,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Test 60 revision và manifest; reviewer xác nhận theo cổng R04.,R03 gate
+R05-01,R05,P0,Audit privacy và network,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Audit privacy và network; reviewer xác nhận theo cổng R05.,R04 gate
+R05-02,R05,P1,Test thiết bị cấu hình thấp,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Test thiết bị cấu hình thấp; reviewer xác nhận theo cổng R05.,R04 gate
+R05-03,R05,P1,Test accessibility,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Test accessibility; reviewer xác nhận theo cổng R05.,R04 gate
+R05-04,R05,P1,Test offline update rollback,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Test offline update rollback; reviewer xác nhận theo cổng R05.,R04 gate
+R05-05,R05,P0,Rà soát an toàn P0/P1,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Rà soát an toàn P0/P1; reviewer xác nhận theo cổng R05.,R04 gate
+R05-06,R05,P1,QA tất cả tình huống,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: QA tất cả tình huống; reviewer xác nhận theo cổng R05.,R04 gate
+R06-01,R06,P0,Quy trình đồng thuận pilot,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Quy trình đồng thuận pilot; reviewer xác nhận theo cổng R06.,R05 gate
+R06-02,R06,P1,Thử nghiệm người lớn,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Thử nghiệm người lớn; reviewer xác nhận theo cổng R06.,R05 gate
+R06-03,R06,P1,Pilot nhóm lớp,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Pilot nhóm lớp; reviewer xác nhận theo cổng R06.,R05 gate
+R06-04,R06,P1,Báo cáo trước/sau và giới hạn,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Báo cáo trước/sau và giới hạn; reviewer xác nhận theo cổng R06.,R05 gate
+R06-05,R06,P1,Sửa lỗi và retest,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Sửa lỗi và retest; reviewer xác nhận theo cổng R06.,R05 gate
+R07-01,R07,P1,Chốt LICENSE và attribution,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Chốt LICENSE và attribution; reviewer xác nhận theo cổng R07.,R06 gate
+R07-02,R07,P1,README hướng dẫn triển khai,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: README hướng dẫn triển khai; reviewer xác nhận theo cổng R07.,R06 gate
+R07-03,R07,P1,Quy trình báo lỗi riêng,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Quy trình báo lỗi riêng; reviewer xác nhận theo cổng R07.,R06 gate
+R07-04,R07,P1,Release notes và tag v1.0,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Release notes và tag v1.0; reviewer xác nhận theo cổng R07.,R06 gate
+R07-05,R07,P0,Public release gate,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Public release gate; reviewer xác nhận theo cổng R07.,R06 gate
+R08-01,R08,P3,Phân tích phản hồi,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Phân tích phản hồi; reviewer xác nhận theo cổng R08.,R07 gate
+R08-02,R08,P3,Đề xuất chủ đề mới,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Đề xuất chủ đề mới; reviewer xác nhận theo cổng R08.,R07 gate
+R08-03,R08,P3,Đề xuất chương trình cấp 3,proposed,Có đầu ra hoặc bằng chứng kiểm tra cho: Đề xuất chương trình cấp 3; reviewer xác nhận theo cổng R08.,R07 gate

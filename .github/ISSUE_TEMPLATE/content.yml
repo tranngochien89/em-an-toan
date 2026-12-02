@@ -1,0 +1,19 @@
+name: Đề xuất học liệu
+description: Đề xuất tình huống hoặc chỉnh sửa học liệu
+title: "[Content] "
+labels: ["area:content", "needs-expert-review"]
+body:
+  - type: textarea
+    attributes:
+      label: Mục tiêu, nhóm lớp, chủ đề và bối cảnh
+      description: Không nhập thông tin riêng tư của trẻ.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Nguồn chuyên môn và quyền tài sản
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Rủi ro và loại review cần có

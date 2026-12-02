@@ -65,6 +65,13 @@ jobs:
           name: r03-npm-lock-candidate
           path: package-lock.json
           if-no-files-found: ignore
+      - name: Upload visual QA screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r03-visual-qa
+          path: test-results/**/visual-*.png
+          if-no-files-found: ignore
       - name: Upload Playwright traces
         if: failure()
         uses: actions/upload-artifact@v4

@@ -17,3 +17,5 @@ R03.01: chạy CI, khắc phục lỗi, commit lockfile đã kiểm tra; R03.02:
 R03.01 reconciliation: baseline CI #46911825668 is PASS for its commit; the stabilization candidate and remaining gates are tracked in [R03.01-QA.md](R03.01-QA.md). This supersedes the earlier pending baseline entries without declaring overall acceptance.
 
 R03.02: R03.01 CI #46913578039 completed PASS; exact lockfile recovered and included. New MariaDB, content-build, runtime and audit acceptance is tracked in [R03.02-QA.md](R03.02-QA.md). Overall HOLD until exact-commit CI and review.
+
+R03.02 observed exact-commit evidence: run #46917519934 PASS (3/3 jobs), unit 19/19, dev E2E 10 pass and 2 intentional skips, static 12/12, MariaDB PASS, audit 0 high/critical and 3 Moderate. R03.03A is a new candidate with separate CI and visual review. No child content release.

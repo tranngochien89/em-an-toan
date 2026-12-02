@@ -31,3 +31,7 @@ See [technical QA evidence](R03.01-QA.md). The static export is prepared with .n
 ## R03.02 database and runtime QA
 
 See [R03.02 QA](R03.02-QA.md). Use npm ci with the recovered exact lockfile. MariaDB tests run in an ephemeral CI service with a separate reader. Never run destructive test:db against eat_dev or production. Official catalog remains empty.
+
+## R03.03A visual candidate
+
+See [visual foundation](R03.03A-ART-UX.md), [master roadmap](../PM/MASTER-ROADMAP.md) and task registry. Mascot and four world scenes are original SVG UI artwork, no external assets. CI uploads static-export screenshots for review; release remains HOLD.

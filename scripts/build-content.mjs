@@ -1,4 +1,4 @@
-import { readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, mkdir, writeFile, rm } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,6 +9,10 @@ const uniqueStrings=(value,label)=>{
   if(!Array.isArray(value)||value.some(x=>typeof x!=='string'||!x.trim())||new Set(value).size!==value.length)throw new Error('Invalid '+label);
   return new Set(value);
 };
+const outputs=['apps/web/src/generated/catalog.json','apps/api/generated/catalog.json'];
+// Fail closed: a rejected rebuild must not leave a previously generated catalog usable.
+for(const path of outputs)await rm(resolve(root,path),{force:true});
+try {
 const allow = await json('content/release/allowlist.json');
 const denied = uniqueStrings(await json('content/release/denylist.json'),'denylist');
 const sourceIds = uniqueStrings(await json('content/release/verified-sources.json'),'verified sources');
@@ -29,7 +33,11 @@ for(const file of (await readdir(directory,{withFileTypes:true})).sort((a,b)=>a.
 }
 if(used.size!==entries.size)throw new Error('Allowlist references missing content');
 const output=JSON.stringify({schemaVersion:1,scenarios:pack},null,2)+'\n';
-for(const path of ['apps/web/src/generated/catalog.json','apps/api/generated/catalog.json']){
+for(const path of outputs){
  const dest=resolve(root,path);await mkdir(dirname(dest),{recursive:true});await writeFile(dest,output,'utf8');
 }
 console.log('Content gate PASS: '+pack.length+' approved-by-register scenario(s); human review evidence still required.');
+}catch(error){
+ for(const path of outputs)await rm(resolve(root,path),{force:true});
+ throw error;
+}

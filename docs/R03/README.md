@@ -27,3 +27,7 @@ Catalog chính thức rỗng vì chưa có reviewer thật. Dữ liệu hình h�
 ## R03.01 stabilization
 
 See [technical QA evidence](R03.01-QA.md). The static export is prepared with .nojekyll and tested on the /em-an-toan base path separately from dev. On Windows run `$env:EAT_BASE_PATH='/em-an-toan'; npm run build; npm run verify:export; $env:EAT_TEST_EXPORT='1'; npm run test:e2e:export` after installation and Chromium setup. Clear both environment variables afterwards. The lockfile is still required before acceptance; do not replace gh-pages automatically.
+
+## R03.02 database and runtime QA
+
+See [R03.02 QA](R03.02-QA.md). Use npm ci with the recovered exact lockfile. MariaDB tests run in an ephemeral CI service with a separate reader. Never run destructive test:db against eat_dev or production. Official catalog remains empty.

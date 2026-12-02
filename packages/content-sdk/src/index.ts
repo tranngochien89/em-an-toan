@@ -18,7 +18,7 @@ export type ReleaseEntry = { id: string; revision: number; sha256: string; revie
 const rec = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const str = (x: unknown): x is string => typeof x === 'string' && x.trim().length > 0 && x.length <= 4000;
 const token = (x: unknown): x is string => typeof x === 'string' && /^[A-Za-z0-9_-]{1,80}$/.test(x);
-const int = (x: unknown): x is number => Number.isSafeInteger(x) && Number(x) > 0;
+const int = (x: unknown): x is number => Number.isSafeInteger(x) && Number(x) > 0 && Number(x) <= 4294967295;
 const member = (x: unknown, values: readonly string[]) => typeof x === 'string' && values.includes(x);
 function need(condition: unknown, message: string): asserts condition {
   if (!condition) throw new Error(message);
@@ -29,7 +29,7 @@ function exactKeys(x: Record<string, unknown>, keys: readonly string[], message:
 export function parseScenario(input: unknown): Scenario {
   need(rec(input), 'Scenario must be an object');
   exactKeys(input,['schemaVersion','id','revision','locale','topic','grade','title','objective','gameKind','status','start','nodes','sources'],'Scenario fields');
-  need(input.schemaVersion === 1 && typeof input.id === 'string' && /^[A-Z]+-[0-9]{3}$/.test(input.id) && int(input.revision),'Scenario identity');
+  need(input.schemaVersion === 1 && typeof input.id === 'string' && input.id.length <= 80 && /^[A-Z]+-[0-9]{3}$/.test(input.id) && int(input.revision),'Scenario identity');
   need(input.locale === 'vi-VN' && member(input.topic,topics) && member(input.grade,grades) && member(input.gameKind,gameKinds),'Scenario classification');
   need(str(input.title) && str(input.objective) && member(input.status,['draft','published']) && token(input.start),'Scenario metadata');
   need(Array.isArray(input.sources) && input.sources.length <= 50,'Sources');
@@ -72,7 +72,8 @@ export function parseScenario(input: unknown): Scenario {
   return input as Scenario;
 }
 /** No cryptographic identity claim: trusted repository maintainers must verify review evidence. */
-export function verifyReleaseEntry(entry: unknown, scenario: Scenario, sha256: string, denied: ReadonlySet<string>, sourceIds: ReadonlySet<string>) {
+export function verifyReleaseEntry(entry: unknown, rawScenario: unknown, sha256: string, denied: ReadonlySet<string>, sourceIds: ReadonlySet<string>) {
+  const scenario=parseScenario(rawScenario);
   need(rec(entry),'Invalid release entry');
   exactKeys(entry,['id','revision','sha256','reviews'],'Release entry fields');
   need(scenario.status === 'published' && entry.id === scenario.id && entry.revision === scenario.revision,'Not an approved revision');
@@ -84,7 +85,7 @@ export function verifyReleaseEntry(entry: unknown, scenario: Scenario, sha256: s
   for (const r of entry.reviews) {
     need(rec(r) && member(r.role,['expert','pedagogy','rights']) && token(r.reviewerId) && str(r.evidence) && r.revision === scenario.revision && r.sha256 === sha256,'Invalid review evidence');
     exactKeys(r,['role','reviewerId','evidence','revision','sha256'],'Review fields');
-    roles.add(r.role as string); reviewers.add(r.reviewerId);
+    roles.add(r.role as string); reviewers.add(r.reviewerId.toLowerCase());
   }
   need(roles.size === 3 && reviewers.size === 3,'Independent role reviews required');
   return entry as ReleaseEntry;

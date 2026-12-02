@@ -15,3 +15,5 @@
 R03.01: chạy CI, khắc phục lỗi, commit lockfile đã kiểm tra; R03.02: QA MariaDB trên schema chuyên dụng, mở rộng kiểm thử release gate và game; R03.03: hoàn thiện thiết kế, adapter thật, admin CMS/auth nếu chốt phạm vi; R01/R02 song song: nguồn, thẩm định 12 bài, review với người lớn trước pilot trẻ. Chỉ đề xuất thay demo sau nghiệm thu. Không tuyên bố R03 hoàn thành hoặc học liệu đã duyệt khi chưa đủ bằng chứng.
 
 R03.01 reconciliation: baseline CI #46911825668 is PASS for its commit; the stabilization candidate and remaining gates are tracked in [R03.01-QA.md](R03.01-QA.md). This supersedes the earlier pending baseline entries without declaring overall acceptance.
+
+R03.02: R03.01 CI #46913578039 completed PASS; exact lockfile recovered and included. New MariaDB, content-build, runtime and audit acceptance is tracked in [R03.02-QA.md](R03.02-QA.md). Overall HOLD until exact-commit CI and review.

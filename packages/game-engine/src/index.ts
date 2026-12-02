@@ -11,7 +11,7 @@ export function toggle(values: readonly string[], item: string): string[] {
 }
 export function move(values: readonly string[], index: number, delta: -1|1): string[] {
   const result=[...values], target=index+delta;
-  if (!Number.isInteger(index)||index<0||index>=result.length||target<0||target>=result.length) return result;
+  if ((delta!==-1&&delta!==1)||!Number.isInteger(index)||index<0||index>=result.length||target<0||target>=result.length) return result;
   [result[index],result[target]]=[result[target]!,result[index]!];
   return result;
 }

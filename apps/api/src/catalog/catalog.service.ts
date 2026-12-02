@@ -9,8 +9,10 @@ export class CatalogService implements OnModuleInit {
   // Built by the content gate before API startup. Never read content/drafts.
   const data:unknown=JSON.parse(readFileSync(resolve(process.cwd(),'generated/catalog.json'),'utf8'));
   if(!data||typeof data!=='object'||!('schemaVersion' in data)||data.schemaVersion!==1||!('scenarios' in data)||!Array.isArray(data.scenarios))throw new Error('Invalid generated catalog');
+  const ids=new Set<string>();
   for(const item of data.scenarios){
-   if(!item||typeof item!=='object'||item.status!=='published'||typeof item.id!=='string'||!Number.isSafeInteger(item.revision))throw new Error('Unpublished or malformed catalog');
+   if(!item||typeof item!=='object'||Array.isArray(item)||item.status!=='published'||typeof item.id!=='string'||item.id.length>80||!/^[A-Z]+-[0-9]{3}$/.test(item.id)||!Number.isSafeInteger(item.revision)||item.revision<1||item.revision>4294967295||typeof item.title!=='string'||!item.title.trim()||!['water-safety','fire-safety','personal-safety','road-safety'].includes(item.topic)||!['primary-early','primary-late','lower-secondary'].includes(item.grade)||ids.has(item.id))throw new Error('Unpublished, duplicate or malformed catalog');
+   ids.add(item.id);
   }
   this.scenarios=data.scenarios as PublishedScenario[];
  }

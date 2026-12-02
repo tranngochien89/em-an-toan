@@ -1,0 +1,66 @@
+// Destructive migration regression: exclusively for a NEW disposable loopback schema.
+import assert from 'node:assert/strict';
+import {readFile} from 'node:fs/promises';
+import {spawn} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+import {setTimeout as sleep} from 'node:timers/promises';
+const env=process.env;
+assert.equal(env.EAT_DB_QA,'1','Explicit EAT_DB_QA=1 required');
+assert.equal(env.EAT_DB_ENABLED,'true');
+assert.equal(env.DB_HOST,'127.0.0.1','Loopback only');
+assert.match(env.DB_NAME||'',/^eat_(ci|test_[a-z0-9_]+)$/,'Disposable schema only; never eat_dev');
+assert.ok(env.DB_USER&&env.DB_PASSWORD&&env.DB_QA_READER_USER&&env.DB_QA_READER_PASSWORD,'Separate DDL and read-only credentials required');
+assert.notEqual(env.DB_USER,env.DB_QA_READER_USER);
+assert.notEqual(env.DB_USER.toLowerCase(),'root');assert.notEqual(env.DB_QA_READER_USER.toLowerCase(),'root');
+const port=Number(env.DB_PORT);assert.ok(Number.isInteger(port)&&port>0&&port<=65535);
+const apiDir=fileURLToPath(new URL('../apps/api/',import.meta.url));
+const pack=JSON.parse(await readFile(new URL('../apps/api/generated/catalog.json',import.meta.url),'utf8'));
+assert.equal(pack.schemaVersion,1);assert.deepEqual(pack.scenarios,[],'This R03.02 regression requires empty official catalog');
+const {default:source}=await import('../apps/api/dist/db/data-source.js');
+const mysql=await import('mysql2/promise');
+const readerConfig={host:env.DB_HOST,port,database:env.DB_NAME,user:env.DB_QA_READER_USER,password:env.DB_QA_READER_PASSWORD};
+let reader,child;
+const checkTable=async(name)=>{const rows=await source.query('SELECT TABLE_NAME AS name FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE() AND TABLE_NAME=?',[name]);return rows.length===1};
+const rejectedConstraint=async(sql,params,code)=>assert.rejects(source.query(sql,params),e=>Number(e?.errno)===code||Number(e?.driverError?.errno)===code);
+const insert='INSERT INTO eat_content_revision (scenario_id,revision,content_sha256,state) VALUES (?,?,?,?)';
+try{
+ await source.initialize();
+ const [identity]=await source.query('SELECT DATABASE() AS db, VERSION() AS version');
+ assert.equal(identity.db,env.DB_NAME);assert.match(identity.version,/MariaDB/i);
+ const tables=await source.query('SELECT TABLE_NAME FROM information_schema.TABLES WHERE TABLE_SCHEMA=DATABASE()');
+ assert.equal(tables.length,0,'Refusing nonempty schema; provision a fresh disposable schema');
+ console.log('DB identity verified: '+identity.db+' / '+identity.version);
+ const applied=await source.runMigrations({transaction:'none'});assert.deepEqual(applied.map(x=>x.name),['CreateContentRegistry1764700000000','EnforceContentRevision1764700001000']);
+ assert.equal(await checkTable('eat_content_revision'),true);assert.equal((await source.runMigrations({transaction:'none'})).length,0);
+ const hash='a'.repeat(64);
+ await source.query(insert,['QA-001',1,hash,'draft']);
+ await source.query(insert,['QA-001',2,hash,'withdrawn']);
+ await rejectedConstraint(insert,['QA-001',1,hash,'draft'],1062);
+ for(const params of [['QA-002',0,hash,'draft'],['QA-002',1,'z'.repeat(64),'draft'],['QA-002',1,'A'.repeat(64),'draft'],['qa-002',1,hash,'draft'],['QA-002',1,hash,'PUBLISHED'],['QA-002',1,hash,'unknown']])await rejectedConstraint(insert,params,4025);
+ reader=await mysql.createConnection(readerConfig);
+ const [rows]=await reader.query('SELECT scenario_id,revision FROM eat_content_revision ORDER BY revision');
+ assert.equal(rows.length,2);
+ await assert.rejects(reader.query(insert,['QA-003',1,hash,'draft']),e=>Number(e?.errno)===1142||Number(e?.errno)===1143);
+ await assert.rejects(reader.query('CREATE TABLE eat_qa_forbidden (id INT)'),e=>Number(e?.errno)===1142||Number(e?.errno)===1044);
+ await assert.rejects(reader.query('SELECT User FROM mysql.user'),e=>[1142,1143,1044].includes(Number(e?.errno)));
+ console.log('Migration, constraint and read-only grants PASS.');
+ // The API must use the restricted account, never the DDL credentials.
+ const apiPort=Number(env.EAT_DB_QA_API_PORT||'3003');
+ assert.ok(Number.isInteger(apiPort)&&apiPort>0&&apiPort<=65535);
+ child=spawn(process.execPath,['dist/main.js'],{cwd:apiDir,env:{...env,HOST:'127.0.0.1',PORT:String(apiPort),DB_USER:readerConfig.user,DB_PASSWORD:readerConfig.password},stdio:'inherit'});
+ const origin='http://127.0.0.1:'+apiPort+'/api/v1';
+ let health;
+ for(let i=0;i<40;i++){if(child.exitCode!==null)break;try{const r=await fetch(origin+'/health',{signal:AbortSignal.timeout(1000)});if(r.ok){health=await r.json();break}}catch{/* startup */}await sleep(500)}
+ assert.deepEqual(health,{status:'ok',database:'connected'});
+ const catalog=await fetch(origin+'/catalog');assert.equal(catalog.status,200);assert.deepEqual(await catalog.json(),{schemaVersion:1,scenarios:[]});
+ for(const path of ['/catalog/QA-001','/catalog/invalid'])assert.equal((await fetch(origin+path)).status,404);
+ assert.equal((await fetch(origin+'/catalog',{method:'POST',headers:{'Content-Type':'application/json'},body:'{}'})).status,404);
+ console.log('DB-enabled API health, empty catalog and read-only HTTP boundary PASS.');
+ child.kill();await new Promise(resolve=>{if(child.exitCode!==null||child.signalCode!==null)resolve();else child.once('exit',resolve)});child=undefined;
+ await reader.end();reader=undefined;
+ await source.undoLastMigration({transaction:'none'});assert.equal(await checkTable('eat_content_revision'),true);
+ await source.undoLastMigration({transaction:'none'});assert.equal(await checkTable('eat_content_revision'),false);
+ const reapplied=await source.runMigrations({transaction:'none'});assert.equal(reapplied.length,2);assert.equal(await checkTable('eat_content_revision'),true);
+ const [count]=await source.query('SELECT COUNT(*) AS n FROM eat_content_revision');assert.equal(Number(count.n),0);
+ console.log('Migration revert and re-apply PASS. Disposable schema retained; do not reuse for this test.');
+}finally{if(child&&child.exitCode===null)child.kill();if(reader)await reader.end();if(source.isInitialized)await source.destroy()}

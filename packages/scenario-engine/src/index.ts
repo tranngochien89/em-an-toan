@@ -12,6 +12,7 @@ export function current(s: Scenario, session: Session): ScenarioNode {
 }
 export function answer(s: Scenario, session: Session, optionId: string) {
   if (session.complete) throw new Error('Session completed');
+  if (!Number.isSafeInteger(session.attempts)||session.attempts<0||session.attempts===Number.MAX_SAFE_INTEGER) throw new Error('Invalid attempt count');
   const option = current(s,session).options.find(o=>o.id===optionId);
   if (!option) throw new Error('Unknown option');
   const next: Session = {...session,attempts:session.attempts+1,nodeId:option.correct && option.next!==null?option.next:session.nodeId,complete:option.correct && option.next===null};

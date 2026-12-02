@@ -1,0 +1,98 @@
+{
+  "version": "0.1",
+  "status": "research_draft",
+  "sources": [
+    {
+      "id": "VN-WATER-04",
+      "publisher": "Bộ Công an",
+      "title": "Các kỹ năng phòng tránh đuối nước cho người dân, đặc biệt là trẻ em?",
+      "date": "2026-05-27",
+      "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/chi-tiet-cau-hoi/0f393b89-018a-4007-ba37-425963bf4090",
+      "locator": "Mục 2, 3",
+      "access": "relevant_html_checked",
+      "scope": "Giám sát trẻ, biển cảnh báo, báo người lớn khi xảy ra sự cố; có điểm diễn đạt về bơi không giám sát cần chuyên gia làm rõ; không chuyển hướng dẫn cứu hộ người lớn thành bài tự thực hành cho trẻ.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-FIRE-03",
+      "publisher": "Bộ Công an",
+      "title": "Trang bị kiến thức PCCC trong học đường: Vì sự an toàn của trẻ nhỏ",
+      "date": "2026-11-18",
+      "url": "https://www.bocongan.gov.vn/bai-viet/trang-bi-kien-thuc-pccc-trong-hoc-duong-vi-su-an-toan-cua-tre-nho-1795000500",
+      "locator": "Phần Chung tay xây dựng môi trường học đường an toàn",
+      "access": "search_excerpt_checked_direct_reopen_failed",
+      "scope": "Phân nhóm tuổi, báo người lớn, sơ tán theo hướng dẫn, không quay lại lấy đồ; mở lại bản gốc trước khi chốt.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-FIRE-04",
+      "publisher": "Bộ Công an",
+      "title": "Bắc Ninh: Trang bị kỹ năng phòng cháy, chữa cháy cho giáo viên, học sinh từ thực tiễn",
+      "date": null,
+      "url": "https://www.bocongan.gov.vn/bai-viet/bac-ninh-trang-bi-ky-nang-phong-chay-chua-chay-cho-giao-vien-hoc-sinh-tu-thuc-tien-1794985647",
+      "locator": "Đoạn hướng dẫn nhà trường khi phát hiện cháy",
+      "access": "search_excerpt_checked",
+      "scope": "Trách nhiệm giáo viên, lối thoát phù hợp, không quay lại lấy đồ; cần truy cập bản gốc và chuyên gia duyệt.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-PERSONAL-02",
+      "publisher": "Tổng đài quốc gia bảo vệ trẻ em",
+      "title": "Giới thiệu Tổng đài 111",
+      "date": null,
+      "url": "https://tongdai111.vn/sites/gioi-thieu",
+      "locator": "Nhiệm vụ 1–7 và phần liên hệ",
+      "access": "relevant_html_checked",
+      "scope": "Kênh tiếp nhận và hỗ trợ trẻ em, miễn phí 24/7; không phải hướng dẫn đầy đủ mọi tình huống cá nhân.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-PERSONAL-01",
+      "publisher": "Cục Bà mẹ và Trẻ em / Tổng đài 111",
+      "title": "Hướng dẫn kiến thức, kỹ năng phòng chống xâm hại tình dục (tài liệu dành cho trẻ em)",
+      "date": null,
+      "url": "https://tongdai111.vn/tin/huong-dan-kien-thuc-ky-nang-phong-chong-xam-hai-tinh-duc-tai-lieu-danh-cho-tre-em",
+      "locator": "Trang giới thiệu; tài liệu nhúng chưa đọc",
+      "access": "landing_only",
+      "scope": "Chỉ xác nhận tồn tại tài liệu và kênh 111; không dùng để chốt nội dung về ranh giới cơ thể hoặc bí mật.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-ROAD-04",
+      "publisher": "Văn phòng Quốc hội",
+      "title": "55/VBHN-VPQH — Luật Trật tự, an toàn giao thông đường bộ",
+      "date": "2026-03-23",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+      "registry": "https://vanban.chinhphu.vn/?docid=217295&pageid=27160",
+      "locator": "Trang in 22–23, Điều 30 và Điều 31; phần mở đầu nêu Luật 118/2025/QH15 có hiệu lực 01/07/2026",
+      "access": "relevant_pdf_pages_text_and_image_checked",
+      "scope": "Đi bộ, sang đường, trẻ dưới 7 tuổi và mũ bảo hiểm khi tham gia giao thông bằng xe đạp máy. Chưa kiểm tra toàn bộ luật hoặc mọi sửa đổi tiếp sau.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    },
+    {
+      "id": "VN-ROAD-05",
+      "publisher": "Chính phủ",
+      "title": "Nghị định 236/2026/NĐ-CP",
+      "date": "2026-06-26",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-236-2026-nd-cp-sua-doi-cac-nghi-dinh-quy-dinh-chi-tiet-luat-trat-tu-an-toan-giao-thong-duong-bo-119260629195808271.htm",
+      "locator": "Thông tin sửa đổi Nghị định 151/2024/NĐ-CP đã được sửa bởi 184/2025/NĐ-CP; hiệu lực 01/07/2026",
+      "access": "official_summary_checked",
+      "scope": "Cảnh báo không dùng riêng bản 151/2024 làm căn cứ hiện hành; chưa kiểm tra toàn văn nghị định.",
+      "checkedOn": "2026-12-02",
+      "rightsStatus": "reference_only_until_cleared",
+      "reviewStatus": "not_reviewed"
+    }
+  ]
+}

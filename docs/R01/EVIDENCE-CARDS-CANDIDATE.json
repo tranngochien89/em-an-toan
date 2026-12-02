@@ -1,0 +1,106 @@
+{
+  "version": "0.1",
+  "status": "research_draft",
+  "cards": [
+    {
+      "id": "EV-WATER-01",
+      "scenarios": [
+        "WATER-001",
+        "WATER-009"
+      ],
+      "source": "VN-WATER-04",
+      "locator": "Mục 2, 3",
+      "claim": "Trẻ cần được người lớn giám sát ở gần nguồn nước; biển cấm/cảnh báo và điều kiện nước nguy hiểm là căn cứ không đi vào khu vực đó.",
+      "limits": "Không diễn giải rằng biết bơi thì trẻ có thể tự bơi không giám sát. Đoạn hướng dẫn của nguồn về bơi thành thạo cần chuyên gia xác định phạm vi; ứng dụng chọn nguyên tắc phòng ngừa bảo thủ, chờ duyệt.",
+      "question": "Tranh bờ ao hư cấu có biển cảnh báo và nhóm bạn rủ bơi. Nhận diện điều cần tránh; không có thao tác bơi hoặc cứu người.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-WATER-02",
+      "scenarios": [
+        "WATER-007"
+      ],
+      "source": "VN-WATER-04",
+      "locator": "Mục 3",
+      "claim": "Khi thấy người gặp nạn dưới nước, ưu tiên báo người lớn ngay từ nơi an toàn; không tự xuống nước cứu.",
+      "limits": "Không dạy thao tác cứu đuối hoặc tự tiếp cận mép nước; chuyên gia duyệt cách gọi trợ giúp phù hợp lứa tuổi và trường hợp không có người lớn ở gần.",
+      "question": "Câu chuyện phân nhánh đứng ở bờ an toàn; luyện nhận biết và tìm hỗ trợ.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-FIRE-01",
+      "scenarios": [
+        "FIRE-001"
+      ],
+      "source": "VN-FIRE-03",
+      "locator": "Chung tay xây dựng môi trường học đường an toàn",
+      "claim": "Với học sinh nhỏ, nội dung tập trung nhận diện nguy cơ và báo người lớn, tránh tự xử lý nguồn lửa.",
+      "limits": "Bản trích đoạn tìm kiếm đọc được nhưng mở lại trực tiếp thất bại. Cần kiểm tra toàn văn, loại nguy cơ, hình ảnh và hướng dẫn theo bối cảnh.",
+      "question": "Nhận diện tình huống cần báo giáo viên; không tạo khói hoặc yêu cầu thử lửa.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-FIRE-02",
+      "scenarios": [
+        "FIRE-007",
+        "FIRE-009"
+      ],
+      "source": "VN-FIRE-04",
+      "locator": "Hướng dẫn nhà trường khi phát hiện cháy",
+      "claim": "Trong diễn tập và sự cố tại trường, giáo viên hướng dẫn học sinh ra nơi an toàn; không chen lấn hoặc quay lại lấy đồ.",
+      "limits": "Cần kiểm tra bản gốc; không suy ra một tuyến thoát hiểm đúng cho mọi công trình hoặc tình huống khói; người lớn chịu trách nhiệm kế hoạch.",
+      "question": "Sơ đồ trường hư cấu dùng để đọc chỉ dẫn, không dùng làm hướng dẫn tòa nhà thật.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-PERSONAL-01",
+      "scenarios": [
+        "PERSONAL-013"
+      ],
+      "source": "VN-PERSONAL-02",
+      "locator": "Nhiệm vụ và phần liên hệ",
+      "claim": "Tổng đài 111 là kênh hỗ trợ, tư vấn và tiếp nhận thông tin bảo vệ trẻ em miễn phí, hoạt động cả ngày.",
+      "limits": "Không yêu cầu trẻ kể trải nghiệm thật, nhập thông tin hay gọi thử. Chuyên gia xác nhận cách trình bày, người lớn tin cậy và kênh khẩn cấp phù hợp. PERSONAL-001 và PERSONAL-006 còn thiếu nội dung nguồn nhúng nên không chốt đáp án.",
+      "question": "Ghép các vai trò hỗ trợ hư cấu với mục đích; nêu 111 ở góc người lớn.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-ROAD-01",
+      "scenarios": [
+        "ROAD-001"
+      ],
+      "source": "VN-ROAD-04",
+      "locator": "Điều 30 khoản 1 điểm b, khoản 2 điểm a, trang in 22",
+      "claim": "Ưu tiên vị trí sang đường có báo hiệu dành cho người đi bộ, tuân thủ báo hiệu; trẻ chưa đủ 7 tuổi phải được người lớn dẫn qua đường.",
+      "limits": "Nhóm lớp 1–2 không đồng nhất tuổi pháp lý. Tình huống trẻ dưới 7 tuổi phải nói rõ tuổi của nhân vật hư cấu, không thu tuổi thật; không coi vạch kẻ là bảo đảm an toàn tuyệt đối.",
+      "question": "Tranh cổng trường hư cấu, nhận diện vạch sang đường và người lớn đi cùng.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    },
+    {
+      "id": "EV-ROAD-02",
+      "scenarios": [
+        "ROAD-004"
+      ],
+      "source": "VN-ROAD-04",
+      "locator": "Điều 31 khoản 3, trang in 23",
+      "claim": "Người đi xe đạp máy, kể cả người được chở, phải dùng mũ bảo hiểm đạt quy chuẩn và cài quai đúng.",
+      "limits": "Chỉ căn cứ cho xe đạp máy; muốn mở rộng xe mô tô/xe gắn máy cần đối chiếu riêng Điều 33. Chuyên gia duyệt minh họa cài quai, không tự suy ra điều kiện độ tuổi lái xe.",
+      "question": "Nhân vật chuẩn bị được người lớn chở trên xe đạp máy; chọn trang bị phù hợp.",
+      "status": "draft_needs_expert_review",
+      "checkedOn": "2026-12-02",
+      "reviewRefs": []
+    }
+  ]
+}

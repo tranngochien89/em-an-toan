@@ -39,3 +39,7 @@ See [visual foundation](R03.03A-ART-UX.md), [master roadmap](../PM/MASTER-ROADMA
 ## R03.03B–D game rehearsal
 
 See [candidate notes](R03.03BCD-CANDIDATE.md). New neutral adventure preview is separate from published content; original geometry labs remain for regression. All real learning content remains gated.
+
+## R03.04 authoring
+
+[Local draft-only toolkit](R03.04-AUTHORING.md) supports validation, HTML review preview, hash-based review requests and revision copies. No draft-to-published action. Run `npm run authoring:validate`.

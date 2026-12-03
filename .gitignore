@@ -15,3 +15,6 @@ apps/api/generated/
 *.log
 
 apps/web/next-env.d.ts
+
+# Local review material, never part of Pages
+.eat-review/

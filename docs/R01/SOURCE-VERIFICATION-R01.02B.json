@@ -1,0 +1,103 @@
+{
+  "version": "0.2",
+  "status": "research_draft",
+  "checkedOn": "2026-12-03",
+  "sources": [
+    {
+      "id": "VN-WATER-04",
+      "title": "Các kỹ năng phòng tránh đuối nước cho người dân, đặc biệt là trẻ em?",
+      "publisher": "Bộ Công an",
+      "url": "https://bocongan.gov.vn/chinh-sach-phap-luat/chi-tiet-cau-hoi/0f393b89-018a-4007-ba37-425963bf4090",
+      "locator": "Mục 2–3",
+      "access": "relevant_html_checked",
+      "scope": "Giám sát, biển cảnh báo, báo người lớn, áo phao; có câu về bơi không giám sát cần giải thích. Không dùng phần thao tác cứu hộ cho trẻ.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-WATER-02",
+      "title": "Bộ GDĐT phê duyệt Chương trình hướng dẫn dạy bơi an toàn cho học sinh",
+      "publisher": "Báo Điện tử Chính phủ",
+      "url": "https://baochinhphu.vn/bo-gddt-phe-duyet-chuong-trinh-huong-dan-day-boi-an-toan-cho-hoc-sinh-102251101134413584.htm",
+      "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+      "access": "official_summary_checked",
+      "scope": "Căn cứ phạm vi chương trình; chưa đọc bản gốc, không dùng một mình để xác định đáp án.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-FIRE-03",
+      "title": "Trang bị kiến thức PCCC trong học đường: Vì sự an toàn của trẻ nhỏ",
+      "publisher": "Bộ Công an",
+      "url": "https://www.bocongan.gov.vn/bai-viet/trang-bi-kien-thuc-pccc-trong-hoc-duong-vi-su-an-toan-cua-tre-nho-1795000500",
+      "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+      "access": "relevant_html_search_text_checked",
+      "scope": "Nhận diện, báo người lớn, theo hướng dẫn, không quay lại; không dùng như chỉ dẫn cho mọi công trình.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-PERSONAL-02",
+      "title": "Giới thiệu Tổng đài quốc gia bảo vệ trẻ em",
+      "publisher": "Tổng đài 111",
+      "url": "https://tongdai111.vn/sites/gioi-thieu",
+      "locator": "Nhiệm vụ, liên hệ",
+      "access": "official_html_checked",
+      "scope": "Kênh hỗ trợ 111; không đủ để chốt nội dung ranh giới hoặc xử lý nguy hiểm tức thời.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-PERSONAL-04",
+      "title": "Không Ai Hoàn Hảo — Sức khỏe, ấn bản thí điểm 2019",
+      "publisher": "UNICEF Việt Nam / Tổ chức Y tế Công cộng Canada",
+      "url": "https://www.unicef.org/vietnam/media/3231/file/S%E1%BB%A9c%20kh%E1%BB%8Fe%20-%20Kh%C3%B4ng%20ai%20ho%C3%A0n%20h%E1%BA%A3o.pdf",
+      "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+      "access": "pdf_text_excerpt_checked_screenshot_unavailable",
+      "scope": "Tài liệu dành cho người chăm sóc trẻ 0–8 tuổi. Chỉ tham khảo nguyên tắc chung; bản quyền cấm chỉnh sửa/dịch tài liệu nếu chưa chấp thuận. Không chép, chuyển thể tranh/câu chữ hoặc coi là giấy phép mở. Khoảng tuổi lớp 3–5 cần nguồn bổ sung.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-PERSONAL-05",
+      "title": "Chuyên đề 7 — Tài liệu hướng dẫn bảo vệ trẻ em dành cho học sinh THCS",
+      "publisher": "ChildFund Việt Nam, NXB Lao Động; lưu trên Tổng đài 111",
+      "url": "https://tongdai111.vn/uploads/files/07_A5_TLHD%20BVTE%20cho%20hocsinh_44T.pdf",
+      "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+      "access": "pdf_text_excerpt_checked_screenshot_unavailable",
+      "scope": "Mục tiêu tìm người/cơ quan hỗ trợ cho THCS; chưa kiểm tra tất cả nội dung hoặc quyền; hình ảnh có chủ thể quyền riêng.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-ROAD-04",
+      "title": "55/VBHN-VPQH — Luật Trật tự, an toàn giao thông đường bộ, 23/03/2026",
+      "publisher": "Văn phòng Quốc hội",
+      "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+      "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+      "access": "targeted_pdf_text_and_screenshots_checked",
+      "scope": "Đèn, người đi bộ, người được chở trên xe đạp máy. Chưa rà toàn bộ sửa đổi sau văn bản hợp nhất; không dùng cho loại xe khác khi chưa đối chiếu.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-ROAD-05",
+      "title": "Nghị định 236/2026/NĐ-CP sửa đổi các nghị định chi tiết luật giao thông",
+      "publisher": "Chính phủ",
+      "url": "https://xaydungchinhsach.chinhphu.vn/nghi-dinh-so-236-2026-nd-cp-sua-doi-cac-nghi-dinh-quy-dinh-chi-tiet-luat-trat-tu-an-toan-giao-thong-duong-bo-119260629195808271.htm",
+      "locator": "Giới thiệu hiệu lực 01/07/2026",
+      "access": "official_summary_checked",
+      "scope": "Cảnh báo về thay đổi văn bản hướng dẫn; không dùng làm đáp án cụ thể.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    }
+  ]
+}

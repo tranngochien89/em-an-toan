@@ -1,88 +1,40 @@
-name: Stage exact UX02 HF02 adult technical preview
+name: Verify live UX02 HF02 preview
 on:
   push:
     branches: ['deploy/eat-ux02-hf02-20261203']
 permissions:
-  contents: write
-  actions: read
-concurrency:
-  group: eat-ux02-hf02-stage
-  cancel-in-progress: false
+  contents: read
 jobs:
-  stage:
+  smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 6
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: 'deploy/eat-ux02-hf02-pages-stage'
-          fetch-depth: 1
-      - name: Verify exact accepted CI artifact
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Compare live public responses to staged Git blob hashes
         shell: bash
         run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "06127491a1b40268aa13ebf7f55bc1794997f46e"
-          for attempt in $(seq 1 48); do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47025385727" > "$RUNNER_TEMP/eat-run.json"
-            test "$(jq -r .head_sha "$RUNNER_TEMP/eat-run.json")" = "945a44f6a235e8764a66c02028f7bd75e1688da9"
-            if test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed; then break; fi
-            sleep 5
-          done
-          test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed
-          test "$(jq -r .conclusion "$RUNNER_TEMP/eat-run.json")" = success
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47025385727/artifacts" > "$RUNNER_TEMP/eat-artifacts.json"
           python - <<'PY'
-          import json,os,re
-          from pathlib import Path
-          p=Path(os.environ["RUNNER_TEMP"])
-          items=[a for a in json.loads((p/"eat-artifacts.json").read_text())["artifacts"] if a["name"]=="r03-pages-candidate" and not a["expired"]]
-          assert len(items)==1
-          a=items[0]
-          assert a["workflow_run"]["id"]==47025385727 and a["workflow_run"]["head_sha"]=="945a44f6a235e8764a66c02028f7bd75e1688da9"
-          assert re.fullmatch(r"sha256:[a-f0-9]{64}",a["digest"])
-          (p/"eat-id").write_text(str(a["id"]))
-          (p/"eat-digest").write_text(a["digest"].split(":")[1])
+          import concurrent.futures,hashlib,json,time,urllib.request
+          root="https://tranngochien89.github.io/em-an-toan/"
+          files=[["_next/static/chunks/0cz1d0mv5g_q7.js","ab422b94a4fbe76275d31c0bf7ef334768b39cae",112594],["_next/static/chunks/1_6pd6zt1-4c7.js","76316e9c656cf00b594275156338ac7b29ffb466",72813],["_next/static/chunks/1__wzkx51q0hp.js","d70b822868b9b6c02a54884f7bc3b98f392c20f6",215],["_next/static/chunks/1mp7-4t-bazhz.js","f080e6d0f5a185d07108eb8fc3f0faa92e7ddac3",22700],["_next/static/chunks/1obt1hkzin-mq.css","7d82b1d7c7ddf6035e0608bf7ea3cf48c7978993",24763],["_next/static/chunks/1wnov70f88xjy.js","7419b8e3535679cfb6d0b92da4df66bd895f7b2b",29127],["_next/static/chunks/29cootvis0py8.css","41fde949a0fdf0fa4a25f333baed8e403833d8c1",22803],["_next/static/chunks/3-nd9eya02h6k.js","2a2b556b8c540f9ed16ffb34f4105e5d119c17a9",39216],["_next/static/chunks/310vm2bl3xxpt.js","f91d76bd787c10f6b7c0d6da456c187dcb8174ce",5364],["_next/static/chunks/39_j1bdzreq0m.js","73b1cc34efa7d8d08e38589ba410a6d5c25d47ca",229288],["_next/static/chunks/3la9ns-hn1wi7.js","6b92fbb2426bb626d9e8380ba08ae411c81d1d11",170080],["_next/static/chunks/3n3_mwf59wjdv.js","6f1274cfd49af025fd1e4d9551c88aef004cf6de",1191645],["_next/static/chunks/3qfy96eoyh-ek.js","b69c2ac9d9c33b1802262e89a8db473f8b0fb39a",13994],["_next/static/chunks/turbopack-3xi44dubnxftn.js","87f355291270e0c2e6eeb8a949766f111df67330",9985],["index.html","899b62b75f20982c240c5993c326729b3aa0a1b6",9505],["manifest.webmanifest","32f53ac61effbe0e8b24f3810e14895660748772",350],["offline/catalog.json","224ee888038d13b3e0e73cc26a08d3b80caf2c2b",44],["offline/index.html","90035b5428b9e72c80e24f6b033592c495473346",2127],["offline/manifest.json","a33d36d89fe6307c5162dc1ea807a3ee1a4e2198",249],["ux02-art/characters/an.webp","b738f4060fb01030ab8090ba54aa436dbc17d595",20688],["ux02-art/characters/linh.webp","781f885b9c601062dbc6f5ac15061b076d91f001",16848],["ux02-art/characters/minh.webp","af70753b4534a4a5bfd5b74e86879ad49f128340",18220],["ux02-art/characters/star.webp","c34c29f782b5198ae856b5d9a8d7550d3753c0cf",16126],["ux02-art/home.webp","9a7170de135bdf084db751087a0ac3710c0b2fac",44754],["ux02-art/neighborhood.webp","5211f1faf17c5bf8fa0d26f035e61b69e4cb79c3",90546],["ux02-art/park.webp","5a1dbe175a1cf9338adac646a47b8aeb540c6d4b",85376],["ux02-art/school.webp","b4eeb28788c705f6d7f18ebd9765ca38668372d6",81564],["ux02/index.html","ae9909436fe2a5e6e43b7c6e4641b28d47255ddd",23878]]
+          def verify(item):
+              path,expected,size=item
+              path_url=path.replace("index.html","") if path in ("index.html","ux02/index.html") else path
+              for attempt in range(12):
+                  try:
+                      req=urllib.request.Request(root+path_url+"?eat-hf02=945a44f-"+str(attempt),headers={"Cache-Control":"no-cache","User-Agent":"EAT-HF02-live-smoke/1.0"})
+                      with urllib.request.urlopen(req,timeout=10) as response:
+                          assert response.status==200 and response.url.startswith(root)
+                          data=response.read(size+1)
+                      assert len(data)==size, "size mismatch"
+                      assert hashlib.sha1(("blob "+str(size)+"\0").encode()+data).hexdigest()==expected, "Git blob hash mismatch"
+                      if path=="offline/catalog.json":
+                          assert json.loads(data)=={"schemaVersion":1,"scenarios":[]}
+                      return path
+                  except Exception:
+                      if attempt==11: raise
+                      time.sleep(5)
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              for path in pool.map(verify,files):
+                  print("HTTP 200 + Git blob PASS:",path,flush=True)
+          print("LIVE PASS:",len(files),"resources from exact HF02 stage commit")
           PY
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$(cat "$RUNNER_TEMP/eat-id")/zip" > "$RUNNER_TEMP/eat-preview.zip"
-          echo "$(cat "$RUNNER_TEMP/eat-digest")  $RUNNER_TEMP/eat-preview.zip" | sha256sum --check
-      - name: Validate exact export and stage without publishing
-        shell: bash
-        run: |
-          set -euo pipefail
-          git rm -r --ignore-unmatch .
-          python - <<'PY'
-          import hashlib,json,os,stat,zipfile
-          from pathlib import Path,PurePosixPath
-          expected={"school.webp":"a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d","park.webp":"37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f","home.webp":"75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce","neighborhood.webp":"6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4","characters/star.webp":"16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394","characters/an.webp":"26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728","characters/minh.webp":"24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971","characters/linh.webp":"8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5"}
-          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"])/"eat-preview.zip") as z:
-              names=z.namelist()
-              assert 40<=len(names)<=140 and len(set(names))==len(names)
-              for info in z.infolist():
-                  p=PurePosixPath(info.filename)
-                  assert not p.is_absolute() and ".." not in p.parts and "\\" not in info.filename
-                  assert not any(part.startswith(".") for part in p.parts) or p.as_posix()==".nojekyll"
-                  assert not stat.S_ISLNK(info.external_attr >> 16)
-                  assert not any(part in {"content","node_modules","apps","packages","docs","src","references","authoring"} for part in p.parts)
-              assert json.loads(z.read("offline/catalog.json"))=={"schemaVersion":1,"scenarios":[]}
-              m=json.loads(z.read("offline/manifest.json"))
-              assert m["scenarioCount"]==0 and m["sha256"]==hashlib.sha256(z.read("offline/catalog.json")).hexdigest()
-              h=z.read("index.html").decode()
-              ux=z.read("ux02/index.html").decode()
-              assert "noindex" in h and "/em-an-toan/ux02/" in h
-              assert "noindex" in ux and "Bản duyệt UX02 dành cho người lớn" in ux and "/em-an-toan/ux02-art/characters/star.webp" in ux
-              assert ".nojekyll" in names
-              for n,d in expected.items(): assert hashlib.sha256(z.read("ux02-art/"+n)).hexdigest()==d
-              z.extractall(Path.cwd())
-              print("Verified",len(names),"files, eight exact art assets, empty catalog")
-          PY
-          git -c core.autocrlf=false add -f --all
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "deploy: UX02 HF02 adult technical preview 945a44f"
-          git push origin HEAD:refs/heads/deploy/eat-ux02-hf02-pages-stage
-          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
-          echo "STAGED_TREE=$(git rev-parse HEAD^{tree})"
-          echo "ARTIFACT_ID=$(cat "$RUNNER_TEMP/eat-id")"
-          echo "ARTIFACT_SHA256=$(cat "$RUNNER_TEMP/eat-digest")"

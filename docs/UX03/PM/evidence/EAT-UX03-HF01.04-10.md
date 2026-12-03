@@ -9,7 +9,7 @@ Base: `6b67c0a10df7a62958ceadad9b2c4bbe8a3f03` (`origin/feature/ux03-premium`). 
 - HF01.09: 44 named typed exports; registry validator PASS including 3 negative cases; local development-only React gallery 44/44; keyboard open and ChoiceTile selected interaction PASS. Gallery is not rendered by production server branch.
 - HF01.10: packet and 30 references prepared; owner fields remain null, decision is PENDING_OWNER_APPROVAL. No gates changed.
 
-Landscape: original contract test ran 15 screens × 9 configured viewports = 135 checks; report PASS with 0 overflow, undersized targets, blocked hits, broken images or page errors. Portrait: 75 checks PASS. Component gallery and dialogue E2E PASS. Exact full local command suite, CI, export/PWA verification, and app URL are appended after they complete.
+Landscape: re-ran `tests/e2e/ux03-layout-contracts.spec.ts --project=desktop --grep "contracts render"`: 15 screens × 7 landscape viewports = 105/105 contract cases PASS. The committed report also records 30 portrait regressions, 135 total, with 0 overflow, undersized targets, blocked hits, broken images or page errors. Portrait: 75/75 screen×viewport cases PASS across 320×640, 390×844, 412×915, 430×932, 768×1024. Component gallery, dialogue and 195×422 narrow viewport E2E PASS.
 
 Limits: Chromium desktop/mobile emulation only, no physical-device or screen-reader approval. Rights, educational approval, child safety and release remain independent. No production deployment or main merge.
 
@@ -21,10 +21,10 @@ Limits: Chromium desktop/mobile emulation only, no physical-device or screen-rea
 - `EAT_BASE_PATH=/em-an-toan npm run build`: PASS; static routes are `/`, `/ux02`, `/ux03`, `/ux03/showcase`; generated Pages/offline output has 0 approved lessons (44 bytes).
 - `EAT_BASE_PATH=/em-an-toan npm run verify:export`: PASS; base path, assets/manifests, offline/draft isolation, matching catalog hashes and asset budgets.
 - Export scan of `apps/web/out` for gallery label, portrait artboards, freeze packet and registry: PASS, no review material exposed.
-- `EAT_TEST_PORT=3147 npm run test:e2e`: 45 passed, 7 skipped (existing conditional offline/export scenarios and project-specific skips); UX03 portrait (75 per project), landscape (135 per project), dialogue and gallery all passed in desktop/mobile projects.
-- `EAT_BASE_PATH=/em-an-toan EAT_TEST_EXPORT=1 npm run test:e2e:export`: 49 passed, 3 skipped (two development-only gallery cases and one project-specific viewport); offline/export checks executed. Portrait export subset: 6 passed, 2 development-only skips.
+- Full local development E2E before the final showcase-only narrow-label CSS refinement: 47 passed, 7 skipped. After that CSS refinement, the 6 focused UX03 browser tests passed locally, including 75 portrait cases, dialogue, 44-component gallery and narrow viewport; landscape 105/105 was rerun separately. GitHub CI run 47118484390 subsequently passed the complete development and exact static export browser regression on candidate `6dbf0bd2d40251de9cdf43f810a681e7017005f6`.
+- Static export E2E before the final showcase-only CSS refinement: 51 passed, 3 skipped (gallery is intentionally development-only and one project-specific viewport). The final exact export browser suite also passed in CI run 47118484390; offline/export checks were included.
 - Additional short-height/200%-zoom-equivalent narrow viewport (195×422 CSS px) and S15 scroll-reachability test: PASS. This is browser viewport emulation, not physical-device validation.
 - Runtime captures: desktop 1440×900 and portrait dialogue 390×844; both HTTP 200, no console or failed-request errors, SHA-256 recorded in HF01.10 runtime manifest.
 - Local preview currently responds HTTP 200 at `http://127.0.0.1:3147/ux03/` and `/ux03/showcase/`.
 
-Build/test outputs are from the current worktree. GitHub CI, source commit SHA and PR URL are appended after push and workflow completion. HF01.10 owner decision remains pending.
+Build/test outputs are from the current worktree. Candidate source: `6dbf0bd2d40251de9cdf43f810a681e7017005f6`; exact GitHub CI run 47118484390 SUCCESS (mariadb, dependency-audit, verify including development and static export browser regression); draft PR #95 targets `feature/ux03-premium`: https://github.com/tranngochien89/em-an-toan/pull/95. Local app responds HTTP 200 at `http://127.0.0.1:3147/ux03/` and `/ux03/showcase/`. HF01.10 owner decision remains pending; no approval is inferred from CI.

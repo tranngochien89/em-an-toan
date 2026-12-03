@@ -6,7 +6,9 @@
 
 ## Candidate evidence
 
-Links below include inherited 15 landscape references and HF01.04's 15 separate portrait references with per-file SHA-256, HUD, dialogue, navigation and component registry. Exact source SHA/CI must be recorded after evidence commit and CI.
+Links below include inherited 15 landscape references and HF01.04's 15 separate portrait references with per-file SHA-256, HUD, dialogue, navigation and component registry. The tested source candidate is `6dbf0bd2d40251de9cdf43f810a681e7017005f6`; exact successful GitHub Actions run is [47118484390](https://github.com/tranngochien89/em-an-toan/actions/runs/47118484390). This is technical evidence only and does not grant the owner decision.
+
+Local verification: 62 unit/regression tests, lint, typecheck, production build/export checks passed; 75 portrait screen×viewport cases passed; 105 landscape contract cases passed (plus 30 portrait regressions in the 135-case report); narrow 195×422 and HUD/dialogue/gallery browser checks passed. Local app: `http://127.0.0.1:3147/ux03/` and `/ux03/showcase/`.
 
 ## Known limitations
 

@@ -3,8 +3,8 @@
   "task": "EAT-UX03-HF01.10",
   "status": "PREPARED_FOR_OWNER",
   "decision": "PENDING_OWNER_APPROVAL",
-  "candidateSha": null,
-  "ciRunId": null,
+  "candidateSha": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
+  "ciRunId": 47118484390,
   "approvedBy": null,
   "approvedAt": null,
   "approvalEvidence": null,
@@ -224,7 +224,7 @@
   "runtimeScreenshots": [
     {
       "name": "ux03-welcome-desktop",
-      "path": "docs\\UX03\\design-review\\HF01.10\\runtime\\ux03-welcome-desktop.png",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-welcome-desktop.png",
       "width": 1440,
       "height": 900,
       "bytes": 1325589,
@@ -232,7 +232,7 @@
     },
     {
       "name": "ux03-dialogue-runtime-portrait",
-      "path": "docs\\UX03\\design-review\\HF01.10\\runtime\\ux03-dialogue-runtime-portrait.png",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-dialogue-runtime-portrait.png",
       "width": 390,
       "height": 844,
       "bytes": 249238,

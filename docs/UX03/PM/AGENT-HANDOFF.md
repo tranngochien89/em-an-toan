@@ -31,3 +31,6 @@ Issue number; task ID; role; input/base SHA; changed files; output SHA and PR; t
 
 ## Phase order
 HF01 visual design, phase review and actual owner freeze → HF02 production assets → HF03 engine → HF04 games → HF05 journey → HF06 approved-content review (draft review can run independently) → HF07 QA/release. Actual DAG in registry overrides simplified phase sequence. HF02 existing preview remains live until approval.
+
+## Local Windows lane — 2026-12-03
+Owner has cloned `C:\project\ai\my\em-an-toan` and requested a Codex task spec for exact HF01.02 ZIP synchronization and HF01.03. [Executable local task spec](../tasks/EAT-UX03-HF01.02-SYNC-HF01.03-WINDOWS.md). Treat #19 and #20 as a coordinated local handoff: check issue/PR for actual claim and avoid duplicate implementation while the Windows lane is active. The handoff does not establish an agent session, alter task acceptance or waive any gate. Other eligible disjoint work may continue. Integration coordinator uses expected SHA, current registry and exact CI to reconcile the local PR, not a stale copy.

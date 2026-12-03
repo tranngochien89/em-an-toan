@@ -15,3 +15,13 @@
 .ux03-component-grid button,.ux03-component-grid a{min-height:44px;padding:8px;border:1px solid #6f8e65;border-radius:6px;background:#f9f3df;color:#284b36;font:600 .9rem system-ui}
 .ux03-component-grid [data-ux03-component]{padding:8px;border:1px solid #aebc96;border-radius:6px;background:#fff9e8}
 @media(max-width:360px){.u3-grade-select{grid-template-columns:1fr}.u3-grade-select .u3-character-card{display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;min-height:72px;text-align:left;justify-items:start;align-items:center}.u3-grade-select .u3-character-card img{grid-row:span 2;height:58px;max-width:60px}}
+@media(max-width:220px){
+ .u3,.u3-showcase,.u3-review,.u3-content,.u3-title,.u3-split,.u3-story-panel,.u3-notebook,.u3-adult{min-width:0;max-width:100%}
+ .u3-logo{min-width:0;white-space:normal;overflow-wrap:anywhere}
+ .u3-hud{align-items:flex-start}
+ .u3-hud nav button,.u3-contract-nav button{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere}
+ .u3-contract-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));min-width:0}
+ .u3-title{display:block}
+ .u3-passport{width:max-content;max-width:100%;margin-top:8px;white-space:normal}
+ .u3-story-panel{flex-direction:column}
+}

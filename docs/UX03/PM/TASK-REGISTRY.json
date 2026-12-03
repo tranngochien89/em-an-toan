@@ -94,7 +94,7 @@
       ],
       "acceptance": "15 separately rendered image files with correct Vietnamese, no baked unsafe instructions; reviewer records discrepancies.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 19,
       "evidence": [
         {
@@ -115,9 +115,29 @@
           "localRenderChecks": "PASS",
           "reviewer": "pending",
           "limits": "Static HTML/CSS concepts using inherited art; ZIP delivered in chat, PNGs and five higher-resolution WebPs not committed; exact integration CI pending."
+        },
+        {
+          "kind": "local-sync-and-original-archive-reconciliation",
+          "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+          "ciRun": 47098338248,
+          "ciConclusion": "success",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.02-ORIGINAL-ZIP-VERIFICATION.json",
+          "matchedArchiveFiles": 48,
+          "verifiedPngs": 15,
+          "verifiedWebps": 9,
+          "reviewer": "phase review pending"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19",
+      "provisionalAcceptance": {
+        "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+        "ciRun": 47098338248,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.02-ORIGINAL-ZIP-VERIFICATION.json",
+        "scope": "Exact original ZIP 48/48 Git blobs, 15 PNG + 9 WebP, Windows visual inspection; S12 decorative edge crossing noted. Final phase/art/rights pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF01.03",
@@ -131,10 +151,31 @@
       ],
       "acceptance": "15 landscape layout contracts; full scene, safe viewport and controls, no overlapping hotspots.",
       "externalGate": false,
-      "status": "READY",
+      "status": "PROVISIONAL_PASS",
       "issue": 20,
-      "evidence": [],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/20"
+      "evidence": [
+        {
+          "kind": "landscape-contracts-and-browser-regression",
+          "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+          "ciRun": 47098338248,
+          "ciConclusion": "success",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.03.md",
+          "contracts": "docs/UX03/design-review/HF01.03/landscape-contracts.json",
+          "browserSummary": "docs/UX03/design-review/HF01.03/landscape-browser-summary.json",
+          "cases": 135,
+          "reviewer": "phase review pending"
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/20",
+      "provisionalAcceptance": {
+        "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+        "ciRun": 47098338248,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.03.md",
+        "scope": "15 runtime contracts, 105 landscape + 30 portrait regression cases, exact CI PASS; portrait-specific design, physical devices and phase review pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF01.04",
@@ -148,7 +189,7 @@
       ],
       "acceptance": "15 portrait adaptation contracts, 320/390px and touch controls; no forced landscape.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 21,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21"
@@ -216,7 +257,7 @@
       ],
       "acceptance": "HUD spec and interactive component states; no score pressure, account or monetization.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 23,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23"
@@ -234,7 +275,7 @@
       ],
       "acceptance": "Dialogue, speaker/voice, skip/replay and keyboard alternatives with Vietnamese examples.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 24,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24"
@@ -1541,7 +1582,7 @@
     "dependencyGraph": "acyclic",
     "actualAgentSessions": 0,
     "verifiedCompleted": 0,
-    "provisionalPassed": 3,
+    "provisionalPassed": 5,
     "phaseReviewsAccepted": 0
   },
   "executionPolicy": {

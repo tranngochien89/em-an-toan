@@ -34,3 +34,7 @@ HF01 visual design, phase review and actual owner freeze → HF02 production ass
 
 ## Local Windows lane — 2026-12-03
 Owner has cloned `C:\project\ai\my\em-an-toan` and requested a Codex task spec for exact HF01.02 ZIP synchronization and HF01.03. [Executable local task spec](../tasks/EAT-UX03-HF01.02-SYNC-HF01.03-WINDOWS.md). Treat #19 and #20 as a coordinated local handoff: check issue/PR for actual claim and avoid duplicate implementation while the Windows lane is active. The handoff does not establish an agent session, alter task acceptance or waive any gate. Other eligible disjoint work may continue. Integration coordinator uses expected SHA, current registry and exact CI to reconcile the local PR, not a stale copy.
+
+## Local Windows lane — remaining HF01
+
+HF01.02/03 exact candidate 5e5966554a632a4567d20b33b68018f68e8758cb integrated; 48/48 source archive matches and CI #47098338248 SUCCESS. Both technical PROVISIONAL_PASS. [New local task spec](../tasks/EAT-UX03-HF01.04-06-07-08-09-10-WINDOWS.md). Owner requested remaining HF01 batch; coordinate #21/#23–#27 with actual Windows executor claim to avoid duplicated work. No need repeat ZIP import. HF01.10 preparation only; actual owner decision remains required. No agent execution claimed or release gate waived.

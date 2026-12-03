@@ -1,26 +1,26 @@
-# UX03 task index — PM-HOTFIX
+# UX03 task index — PM-HOTFIX v2
 
-Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). 76 tasks; 3 provisional, 1 REVIEW (HF01.02), 2 READY, 70 waiting; 0 VERIFIED, 0 independent agent sessions. Seven external gates unchanged. See [execution policy](EXECUTION-POLICY.md).
+Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). 76 tasks; 5 PROVISIONAL_PASS, 4 READY, 67 WAITING_DEPENDENCY; 0 VERIFIED. Seven protected external gates retained. Exact integration source 5e5966554a632a4567d20b33b68018f68e8758cb, CI #47098338248 SUCCESS. Final phase review pending.
 
-| Phase | Scope | Tasks | Issues | Provisional | Verified | Ready |
-|---|---|---:|---|---:|---:|---:|
-| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 2 | 0 | 1 |
-| HF02 | Professional Game Asset Production | 12 | #28–#39 | 0 | 0 | 1 |
-| HF03 | Phaser Game Engine | 14 | #40–#53 | 0 | 0 | 0 |
-| HF04 | Redesign Gameplay | 12 | #54–#65 | 0 | 0 | 0 |
-| HF05 | Adventure & Role-playing | 10 | #66–#75 | 0 | 0 | 0 |
-| HF06 | Educational Content Integration | 8 | #76–#83 | 1 | 0 | 0 |
-| HF07 | Quality Assurance & Release Preview | 10 | #84–#93 | 0 | 0 | 0 |
+| Phase | Scope | Tasks | Provisional | Verified | Ready |
+|---|---|---:|---:|---:|---:|
+| HF01 | Premium Art & Visual Design | 10 | 4 | 0 | 3 |
+| HF02 | Professional Game Asset Production | 12 | 0 | 0 | 1 |
+| HF03 | Phaser Game Engine | 14 | 0 | 0 | 0 |
+| HF04 | Redesign Gameplay | 12 | 0 | 0 | 0 |
+| HF05 | Adventure & Role-playing | 10 | 0 | 0 | 0 |
+| HF06 | Educational Content Integration | 8 | 1 | 0 | 0 |
+| HF07 | Quality Assurance & Release Preview | 10 | 0 | 0 | 0 |
 
-| Task | Issue | Role | Priority | State | Dependency issues | Human gate |
+| Task | Issue | Role | Priority | State | Dependencies | Human gate |
 |---|---|---|---|---|---|---|
 | EAT-UX03-HF01.01 — Visual Audit 15 màn hình hiện tại | [#18](https://github.com/tranngochien89/em-an-toan/issues/18) | QA | P0 | PROVISIONAL_PASS | — | — |
-| EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | REVIEW | #18 | — |
-| EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | READY | #18 | — |
-| EAT-UX03-HF01.04 — Thiết kế portrait dành riêng cho mobile | [#21](https://github.com/tranngochien89/em-an-toan/issues/21) | UX | P0 | WAITING_DEPENDENCY | #20 | — |
+| EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | PROVISIONAL_PASS | #18 | — |
+| EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | PROVISIONAL_PASS | #18 | — |
+| EAT-UX03-HF01.04 — Thiết kế portrait dành riêng cho mobile | [#21](https://github.com/tranngochien89/em-an-toan/issues/21) | UX | P0 | READY | #20 | — |
 | EAT-UX03-HF01.05 — Chuẩn hóa logo và nhận diện game | [#22](https://github.com/tranngochien89/em-an-toan/issues/22) | ART | P0 | PROVISIONAL_PASS | #18 | — |
-| EAT-UX03-HF01.06 — Game HUD Design | [#23](https://github.com/tranngochien89/em-an-toan/issues/23) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
-| EAT-UX03-HF01.07 — Dialogue & Storytelling UI | [#24](https://github.com/tranngochien89/em-an-toan/issues/24) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
+| EAT-UX03-HF01.06 — Game HUD Design | [#23](https://github.com/tranngochien89/em-an-toan/issues/23) | UX | P0 | READY | #20, #22 | — |
+| EAT-UX03-HF01.07 — Dialogue & Storytelling UI | [#24](https://github.com/tranngochien89/em-an-toan/issues/24) | UX | P0 | READY | #20, #22 | — |
 | EAT-UX03-HF01.08 — Navigation & Transition Design | [#25](https://github.com/tranngochien89/em-an-toan/issues/25) | UX | P1 | WAITING_DEPENDENCY | #21, #23 | — |
 | EAT-UX03-HF01.09 — Design System 40+ components | [#26](https://github.com/tranngochien89/em-an-toan/issues/26) | UX | P0 | WAITING_DEPENDENCY | #23, #24, #25 | — |
 | EAT-UX03-HF01.10 — Visual Design Freeze | [#27](https://github.com/tranngochien89/em-an-toan/issues/27) | PM | P0 | WAITING_DEPENDENCY | #19, #21, #26 | Required |

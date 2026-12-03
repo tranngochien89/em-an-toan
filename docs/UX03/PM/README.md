@@ -1,5 +1,5 @@
-# UX03 — execution governance
+# UX03 execution governance
 
-[Task registry](TASK-REGISTRY.json) · [Task index](TASK-INDEX.md) · [Agent handoff](AGENT-HANDOFF.md) · [Execution policy](EXECUTION-POLICY.md) · [Master #17](https://github.com/tranngochien89/em-an-toan/issues/17)
+[Registry](TASK-REGISTRY.json) · [Task index](TASK-INDEX.md) · [Policy](EXECUTION-POLICY.md) · [Handoff](AGENT-HANDOFF.md) · [HF01 remaining local spec](../tasks/EAT-UX03-HF01.04-06-07-08-09-10-WINDOWS.md)
 
-PM-HOTFIX v2. 76 tasks. Three PROVISIONAL_PASS, one REVIEW (HF01.02), two READY (#20, #28), 70 WAITING_DEPENDENCY. Zero VERIFIED and zero independent agent sessions. Seven external gates unchanged. Run npm run ux03:queue for eligible work. No main/Pages changes.
+76 tasks: 5 PROVISIONAL_PASS, 4 READY, 67 waiting, 0 VERIFIED. All seven external gates unchanged. HF01.02/03 exact tested candidate integrated; final phase review pending. Run npm run ux03:queue for current eligibility.

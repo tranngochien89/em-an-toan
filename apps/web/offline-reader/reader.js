@@ -28,15 +28,16 @@ function show(catalog,manifest,lastSeen){
 function richNode(node,respond){
  const a=node.activity,container=el('options');let selected=[],order=a.items.map(i=>i.id),pairs={},choice='',path=a.kind==='G05'?[a.start]:[],seen=false,revealed=false;
  const label=id=>a.items.find(i=>i.id===id)?.label||id;
- const draw=()=>{
+ const draw=(focusLabel)=>{
   container.replaceChildren();
   const btn=(text,fn,disabled=false,pressed)=>{const b=document.createElement('button');b.textContent=text;b.disabled=disabled;if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));b.addEventListener('click',()=>{if(!fresh())return;fn()});container.append(b);return b};
-  if(a.kind==='G02')for(const i of a.items)btn(i.label,()=>{selected=selected.includes(i.id)?selected.filter(x=>x!==i.id):[...selected,i.id];draw()},false,selected.includes(i.id));
+  if(a.kind==='G02')for(const i of a.items)btn(i.label,()=>{selected=selected.includes(i.id)?selected.filter(x=>x!==i.id):[...selected,i.id];draw(i.label)},false,selected.includes(i.id));
   if(a.kind==='G03')for(const i of a.items){const l=document.createElement('label');l.textContent=i.label;const s=document.createElement('select');s.setAttribute('aria-label','Ghép '+i.label);const empty=document.createElement('option');empty.value='';empty.textContent='Chọn cặp';s.append(empty);for(const t of a.targets){const o=document.createElement('option');o.value=t.id;o.textContent=t.label;s.append(o)}s.value=pairs[i.id]||'';s.addEventListener('change',()=>{if(fresh())pairs[i.id]=s.value});l.append(s);container.append(l)}
-  if(a.kind==='G04')order.forEach((id,index)=>{const p=document.createElement('p');p.textContent=(index+1)+'. '+label(id);container.append(p);for(const [delta,word] of [[-1,'lên'],[1,'xuống']])btn('Đưa '+label(id)+' '+word,()=>{const target=index+delta;if(target>=0&&target<order.length){[order[index],order[target]]=[order[target],order[index]];draw()}},index+delta<0||index+delta>=order.length)});
-  if(a.kind==='G05'){const p=document.createElement('p');p.textContent='Tuyến: '+path.map(label).join(' → ');container.append(p);for(const id of richRouteNext(a,path))btn(label(id),()=>{path=[...path,id];draw()});btn('Lùi một điểm',()=>{path=path.slice(0,-1);draw()},path.length<2)}
-  if(a.kind==='G06'){btn(revealed?'Úp thẻ':'Lật thẻ',()=>{seen=true;revealed=!revealed;draw()});if(revealed){const p=document.createElement('p');p.textContent=a.reveal;container.append(p)}for(const i of a.items)btn(i.label,()=>{choice=i.id;draw()},!seen||revealed,choice===i.id)}
+  if(a.kind==='G04')order.forEach((id,index)=>{const p=document.createElement('p');p.textContent=(index+1)+'. '+label(id);container.append(p);for(const [delta,word] of [[-1,'lên'],[1,'xuống']])btn('Đưa '+label(id)+' '+word,()=>{const target=index+delta;if(target>=0&&target<order.length){[order[index],order[target]]=[order[target],order[index]];draw('Đưa '+label(id)+' '+word)}},index+delta<0||index+delta>=order.length)});
+  if(a.kind==='G05'){const p=document.createElement('p');p.textContent='Tuyến: '+path.map(label).join(' → ');container.append(p);for(const id of richRouteNext(a,path))btn(label(id),()=>{path=[...path,id];draw('')});btn('Lùi một điểm',()=>{path=path.slice(0,-1);draw('')},path.length<2)}
+  if(a.kind==='G06'){btn(revealed?'Úp thẻ':'Lật thẻ',()=>{seen=true;revealed=!revealed;draw(revealed?'Úp thẻ':'Lật thẻ')});if(revealed){const p=document.createElement('p');p.textContent=a.reveal;container.append(p)}for(const i of a.items)btn(i.label,()=>{choice=i.id;draw(i.label)},!seen||revealed,choice===i.id)}
   btn('Kiểm tra nhiệm vụ',()=>{const response=a.kind==='G02'?selected:a.kind==='G03'?pairs:a.kind==='G04'?order:a.kind==='G05'?path:choice;const correct=evaluateRichActivity(a,response);respond(node.options.find(o=>o.correct===correct));},a.kind==='G06'&&(!seen||revealed));
+  if(focusLabel!==undefined){const available=[...container.querySelectorAll('button:not(:disabled),select:not(:disabled)')];(available.find(b=>b.textContent===focusLabel)||available[0])?.focus()}
  };
  draw();
 }

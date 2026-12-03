@@ -1,0 +1,21 @@
+import {readFile,mkdir,writeFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {validateDraftBundle,renderReviewHtml} from './authoring-core.mjs';
+import {buildRuntimeDraft} from './runtime-draft-core.mjs';
+const root=new URL('../',import.meta.url),json=async p=>JSON.parse(await readFile(new URL(p,root),'utf8'));
+const bundle=await json('content/authoring/scenarios.json'),register=await json('docs/R01/SOURCE-VERIFICATION-R01.02B.json');
+validateDraftBundle(bundle,register);
+const sha=value=>createHash('sha256').update(value).digest('hex');
+const dir=new URL('.eat-review/batch/',root);
+await mkdir(new URL('.eat-review/',root),{recursive:true});await mkdir(dir); // never overwrite existing packet
+const rows=[];
+for(const s of bundle.scenarios){
+ const art=await readFile(new URL('content/authoring/art-drafts/'+s.id+'.svg',root));
+ const runtime=buildRuntimeDraft(s),bytes=JSON.stringify(runtime,null,2)+'\n',sourceSnapshot=JSON.stringify(register.sources.filter(r=>s.sourceRefs.some(v=>v.id===r.id)));
+ const name=s.id+'@'+s.revision;
+ await writeFile(new URL(name+'.html',dir),renderReviewHtml(s,art.toString('base64')),{flag:'wx'});
+ await writeFile(new URL(name+'.runtime-draft.json',dir),bytes,{flag:'wx'});
+ rows.push({id:s.id,revision:s.revision,draftSha256:sha(JSON.stringify(s)),runtimeDraftSha256:sha(bytes),sourceSnapshotSha256:sha(sourceSnapshot),artConceptSha256:sha(art),reviewRoles:['expert','pedagogy','rights'],reviews:[],status:'pending',releaseBlocked:true});
+}
+await writeFile(new URL('REVIEW-REQUESTS.json',dir),JSON.stringify({status:'pending',purpose:'Adult review only; not a release manifest',records:rows},null,2)+'\n',{flag:'wx'});
+console.log('Prepared '+rows.length+' local review packets in .eat-review/batch (HTML + runtime draft + review request hashes). Never publish this folder.');

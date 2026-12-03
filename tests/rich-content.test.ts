@@ -16,7 +16,7 @@ test('rich schema v2 and adapter results use shared validated data',()=>{
  assert.deepEqual(richRouteNext(cases[3]!.activity,['a']),['b','c']);assert.deepEqual(richRouteNext(cases[3]!.activity,['a','c']),[]);
 });
 test('published legacy rich metadata is rejected; v2 requires matching bounded payload',()=>{
- const raw=fixture(cases[0]!.activity),legacy={...raw,schemaVersion:1,nodes:raw.nodes.map(({activity,...n})=>n)};
+ const raw=fixture(cases[0]!.activity),legacy={...raw,schemaVersion:1,nodes:raw.nodes.map(n=>({id:n.id,prompt:n.prompt,options:n.options}))};
  assert.throws(()=>parseScenario(legacy));assert.doesNotThrow(()=>parseScenario({...legacy,gameKind:'G01'}));
  for(const bad of [{...raw,gameKind:'G03'},{...raw,nodes:legacy.nodes},{...raw,gameKind:'G01'},{...raw,nodes:[{...raw.nodes[0],activity:{...cases[0]!.activity,html:'<script>'}}]},{...raw,nodes:[{...raw.nodes[0],options:[...raw.nodes[0]!.options,{id:'extra',label:'x',feedback:'x',correct:true,next:null}]}]}])assert.throws(()=>parseScenario(bad));
  assert.throws(()=>parseRichActivity({...cases[3]!.activity,answer:['a','c']}));

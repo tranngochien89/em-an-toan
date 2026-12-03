@@ -1,0 +1,1651 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.03",
+  "baseCommit": "5794252b9e68df0b0de74fa82aef2f6fb52733549",
+  "sourceStatus": "archive-unverified",
+  "coordinateSystem": {
+    "width": 1440,
+    "height": 810,
+    "safeMargin": 32,
+    "fit": "contain-centered",
+    "viewportTransform": "min(viewport.width/world.width,viewport.height/world.height)"
+  },
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1440,
+      810
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      844,
+      390
+    ]
+  ],
+  "screens": [
+    {
+      "id": "S01",
+      "title": "Chào mừng cinematic",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/01-welcome.png",
+      "sourceSha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "world": [
+          32,
+          112,
+          1376,
+          488
+        ],
+        "dialogue": [
+          32,
+          600,
+          1376,
+          160
+        ],
+        "adultPreview": [
+          32,
+          760,
+          1376,
+          32
+        ]
+      },
+      "actions": [
+        {
+          "event": "START",
+          "target": "S02",
+          "anchor": [
+            0.78,
+            0.72
+          ],
+          "rect": [
+            0.68,
+            0.66,
+            0.2,
+            0.1
+          ],
+          "label": "Bắt đầu hành trình"
+        },
+        {
+          "event": "ADULT",
+          "target": "S15",
+          "anchor": [
+            0.92,
+            0.04
+          ],
+          "rect": [
+            0.82,
+            0.01,
+            0.16,
+            0.08
+          ],
+          "label": "Góc người lớn"
+        }
+      ],
+      "zOrder": [
+        "decorative-background",
+        "world-art",
+        "characters",
+        "hotspots",
+        "hud",
+        "dialogue",
+        "preview-notice",
+        "modal"
+      ],
+      "focusOrder": [
+        "logo",
+        "adult",
+        "start"
+      ],
+      "textPolicy": "Vietnamese wraps naturally; never overlap faces or CTA; compact flow when stage is short",
+      "states": [
+        "default",
+        "long-copy",
+        "reduced-motion",
+        "adult-preview"
+      ],
+      "data": "neutral fixture; no identity or account"
+    },
+    {
+      "id": "S02",
+      "title": "Bạn đồng hành",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/02-companion.png",
+      "sourceSha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "choices": [
+          32,
+          130,
+          1376,
+          450
+        ],
+        "actions": [
+          32,
+          600,
+          1376,
+          160
+        ]
+      },
+      "actions": [
+        {
+          "event": "COMPANION",
+          "target": "selected-companion",
+          "anchor": [
+            0.5,
+            0.42
+          ],
+          "rect": [
+            0.08,
+            0.2,
+            0.84,
+            0.44
+          ],
+          "label": "Chọn một trong bốn bạn"
+        },
+        {
+          "event": "BACK",
+          "target": "S01",
+          "anchor": [
+            0.05,
+            0.06
+          ],
+          "rect": [
+            0.01,
+            0.01,
+            0.12,
+            0.08
+          ],
+          "label": "Quay lại"
+        },
+        {
+          "event": "GRADE_PAGE",
+          "target": "S03",
+          "anchor": [
+            0.82,
+            0.84
+          ],
+          "rect": [
+            0.68,
+            0.78,
+            0.25,
+            0.1
+          ],
+          "label": "Tiếp tục"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "character-art",
+        "choice-controls",
+        "hud",
+        "actions",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "back",
+        "star",
+        "an",
+        "minh",
+        "linh",
+        "continue"
+      ],
+      "textPolicy": "Four proportional cards reflow to two-column list; no personal data",
+      "states": [
+        "empty-selection",
+        "selected",
+        "keyboard",
+        "reduced-motion"
+      ],
+      "data": "four runtime companion IDs"
+    },
+    {
+      "id": "S03",
+      "title": "Chọn nhóm lớp",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/03-grade.png",
+      "sourceSha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "choices": [
+          32,
+          130,
+          1376,
+          450
+        ],
+        "actions": [
+          32,
+          600,
+          1376,
+          160
+        ]
+      },
+      "actions": [
+        {
+          "event": "GRADE",
+          "target": "selected-grade",
+          "anchor": [
+            0.5,
+            0.42
+          ],
+          "rect": [
+            0.12,
+            0.2,
+            0.76,
+            0.44
+          ],
+          "label": "Lớp 1–2, 3–5 hoặc 6–9"
+        },
+        {
+          "event": "MAP",
+          "target": "S04",
+          "anchor": [
+            0.82,
+            0.84
+          ],
+          "rect": [
+            0.68,
+            0.78,
+            0.25,
+            0.1
+          ],
+          "label": "Mở bản đồ"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "character-art",
+        "grade-controls",
+        "hud",
+        "actions",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "grade-1-2",
+        "grade-3-5",
+        "grade-6-9",
+        "map"
+      ],
+      "textPolicy": "Visible grade labels; selection remains changeable; list fallback",
+      "states": [
+        "no-grade",
+        "each-grade-selected",
+        "keyboard",
+        "reduced-motion"
+      ],
+      "data": "three runtime grade IDs"
+    },
+    {
+      "id": "S04",
+      "title": "Bản đồ thế giới",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/04-world-map.png",
+      "sourceSha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "world": [
+          32,
+          112,
+          1376,
+          488
+        ],
+        "story": [
+          32,
+          600,
+          1376,
+          160
+        ]
+      },
+      "actions": [
+        {
+          "event": "PLACE",
+          "target": "water-safety",
+          "anchor": [
+            0.23,
+            0.36
+          ],
+          "rect": [
+            0.16,
+            0.29,
+            0.14,
+            0.14
+          ],
+          "label": "Làng ven sông",
+          "collisionGroup": "map"
+        },
+        {
+          "event": "PLACE",
+          "target": "fire-safety",
+          "anchor": [
+            0.77,
+            0.36
+          ],
+          "rect": [
+            0.7,
+            0.29,
+            0.14,
+            0.14
+          ],
+          "label": "Ngôi nhà của em",
+          "collisionGroup": "map"
+        },
+        {
+          "event": "PLACE",
+          "target": "personal-safety",
+          "anchor": [
+            0.23,
+            0.82
+          ],
+          "rect": [
+            0.16,
+            0.75,
+            0.14,
+            0.14
+          ],
+          "label": "Khu phố thân thiện",
+          "collisionGroup": "map"
+        },
+        {
+          "event": "PLACE",
+          "target": "road-safety",
+          "anchor": [
+            0.77,
+            0.82
+          ],
+          "rect": [
+            0.7,
+            0.75,
+            0.14,
+            0.14
+          ],
+          "label": "Đường đến trường",
+          "collisionGroup": "map"
+        },
+        {
+          "event": "GAMES",
+          "target": "S11",
+          "anchor": [
+            0.82,
+            0.9
+          ],
+          "rect": [
+            0.68,
+            0.84,
+            0.25,
+            0.1
+          ],
+          "label": "Xưởng trò chơi",
+          "collisionGroup": "story"
+        }
+      ],
+      "zOrder": [
+        "decorative-background",
+        "map-art",
+        "landmark-hotspots",
+        "hud",
+        "story",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "water-safety",
+        "fire-safety",
+        "personal-safety",
+        "road-safety",
+        "games",
+        "collection",
+        "grade"
+      ],
+      "textPolicy": "All four places remain available; labels stay visible; native list fallback; visited only from session",
+      "states": [
+        "unvisited",
+        "visited-session",
+        "keyboard",
+        "compact-list"
+      ],
+      "data": "place IDs from ux03-model.ts"
+    },
+    {
+      "id": "S05",
+      "title": "Làng ven sông / công viên sân khô",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/05-riverside.png",
+      "sourceSha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "world": {
+        "width": 800,
+        "height": 540,
+        "fit": "contain"
+      },
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "story": [
+          950,
+          130,
+          458,
+          468
+        ]
+      },
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09",
+          "anchor": [
+            0.82,
+            0.72
+          ],
+          "rect": [
+            0.72,
+            0.66,
+            0.23,
+            0.1
+          ],
+          "label": "Mở câu chuyện"
+        },
+        {
+          "event": "GAMES",
+          "target": "S11",
+          "anchor": [
+            0.82,
+            0.86
+          ],
+          "rect": [
+            0.72,
+            0.8,
+            0.23,
+            0.1
+          ],
+          "label": "Xưởng trò chơi"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "companion",
+        "story-panel",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "story",
+        "games",
+        "back",
+        "map",
+        "journal",
+        "adult"
+      ],
+      "textPolicy": "Scene contain-fit; never crop/stretch interactive world; compact vertical scroll",
+      "states": [
+        "default",
+        "long-copy",
+        "reduced-motion"
+      ],
+      "data": "water-safety; neutral exploration"
+    },
+    {
+      "id": "S06",
+      "title": "Ngôi nhà / góc đọc sách",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/06-home.png",
+      "sourceSha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "world": {
+        "width": 800,
+        "height": 540,
+        "fit": "contain"
+      },
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "story": [
+          950,
+          130,
+          458,
+          468
+        ]
+      },
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09",
+          "anchor": [
+            0.82,
+            0.72
+          ],
+          "rect": [
+            0.72,
+            0.66,
+            0.23,
+            0.1
+          ],
+          "label": "Mở câu chuyện"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "furniture-placeholder",
+        "companion",
+        "story-panel",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "story",
+        "back",
+        "map",
+        "journal",
+        "adult"
+      ],
+      "textPolicy": "Furniture placeholders stay labeled; no unsafe instruction; short view scrolls",
+      "states": [
+        "default",
+        "long-copy",
+        "reduced-motion"
+      ],
+      "data": "fire-safety; reading-corner objects"
+    },
+    {
+      "id": "S07",
+      "title": "Khu phố / vườn cộng đồng",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/07-neighborhood.png",
+      "sourceSha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "world": {
+        "width": 800,
+        "height": 540,
+        "fit": "contain"
+      },
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "story": [
+          950,
+          130,
+          458,
+          468
+        ]
+      },
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09",
+          "anchor": [
+            0.82,
+            0.72
+          ],
+          "rect": [
+            0.72,
+            0.66,
+            0.23,
+            0.1
+          ],
+          "label": "Mở câu chuyện"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "companion",
+        "story-panel",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "story",
+        "back",
+        "map",
+        "journal",
+        "adult"
+      ],
+      "textPolicy": "Distinct scenery from other hubs; labels and text wrap without clipping",
+      "states": [
+        "default",
+        "long-copy",
+        "reduced-motion"
+      ],
+      "data": "personal-safety; neutral community garden exploration"
+    },
+    {
+      "id": "S08",
+      "title": "Sân trường",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/08-school.png",
+      "sourceSha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "world": {
+        "width": 800,
+        "height": 540,
+        "fit": "contain"
+      },
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "story": [
+          950,
+          130,
+          458,
+          468
+        ]
+      },
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09",
+          "anchor": [
+            0.82,
+            0.72
+          ],
+          "rect": [
+            0.72,
+            0.66,
+            0.23,
+            0.1
+          ],
+          "label": "Mở câu chuyện"
+        },
+        {
+          "event": "ROUTE",
+          "target": "S12",
+          "when": "region=road-safety && grade=lower-secondary",
+          "anchor": [
+            0.82,
+            0.84
+          ],
+          "rect": [
+            0.72,
+            0.78,
+            0.23,
+            0.1
+          ],
+          "label": "Lối đi tưởng tượng"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "companion",
+        "story-panel",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "story",
+        "route-if-allowed",
+        "games",
+        "back",
+        "map"
+      ],
+      "textPolicy": "Fictional route only when canonical model permits; no real-world emergency route",
+      "states": [
+        "route-hidden-unavailable",
+        "route-allowed",
+        "long-copy",
+        "reduced-motion"
+      ],
+      "data": "road-safety scene"
+    },
+    {
+      "id": "S09",
+      "title": "Hội thoại hai trang",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/09-dialogue.png",
+      "sourceSha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "dialogue": [
+          950,
+          130,
+          458,
+          468
+        ]
+      },
+      "actions": [
+        {
+          "event": "CHAPTER",
+          "target": "S09.chapter=1",
+          "anchor": [
+            0.82,
+            0.78
+          ],
+          "rect": [
+            0.72,
+            0.72,
+            0.23,
+            0.1
+          ],
+          "label": "Tiếp câu chuyện",
+          "when": "chapter=0"
+        },
+        {
+          "event": "OBSERVE",
+          "target": "S10",
+          "when": "chapter=1",
+          "anchor": [
+            0.82,
+            0.86
+          ],
+          "rect": [
+            0.72,
+            0.8,
+            0.23,
+            0.1
+          ],
+          "label": "Vào khám phá"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "actors",
+        "dialogue",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "speaker",
+        "listen-local",
+        "stop-local",
+        "continue",
+        "observe",
+        "back"
+      ],
+      "textPolicy": "Speaker and two pages; long copy wraps and scrolls; local voice optional; do not invent skip/replay controls",
+      "states": [
+        "page-1",
+        "page-2",
+        "voice-idle",
+        "voice-speaking",
+        "long-copy",
+        "reduced-motion"
+      ],
+      "data": "neutral runtime scene intro; no unreviewed lesson"
+    },
+    {
+      "id": "S10",
+      "title": "Khám phá vật thể",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/10-discovery.png",
+      "sourceSha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "world": {
+        "width": 800,
+        "height": 540,
+        "fit": "contain"
+      },
+      "regions": {
+        "scene": [
+          32,
+          130,
+          900,
+          468
+        ],
+        "story": [
+          950,
+          130,
+          458,
+          468
+        ],
+        "alternateList": [
+          32,
+          610,
+          1376,
+          130
+        ]
+      },
+      "regionHotspots": {
+        "water-safety": [
+          {
+            "id": "tree",
+            "x": 19,
+            "y": 64,
+            "hitRect": [
+              0.13,
+              0.56,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "bench",
+            "x": 79,
+            "y": 64,
+            "hitRect": [
+              0.73,
+              0.56,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "flower",
+            "x": 36,
+            "y": 83,
+            "hitRect": [
+              0.3,
+              0.75,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "kite",
+            "x": 77,
+            "y": 83,
+            "hitRect": [
+              0.71,
+              0.75,
+              0.12,
+              0.16
+            ]
+          }
+        ],
+        "fire-safety": [
+          {
+            "id": "clock",
+            "x": 49,
+            "y": 27,
+            "hitRect": [
+              0.43,
+              0.19,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "lamp",
+            "x": 74,
+            "y": 54,
+            "hitRect": [
+              0.68,
+              0.46,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "book",
+            "x": 37,
+            "y": 56,
+            "hitRect": [
+              0.31,
+              0.48,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "plant",
+            "x": 78,
+            "y": 81,
+            "hitRect": [
+              0.72,
+              0.73,
+              0.12,
+              0.16
+            ]
+          }
+        ],
+        "personal-safety": [
+          {
+            "id": "gazebo",
+            "x": 23,
+            "y": 44,
+            "hitRect": [
+              0.17,
+              0.36,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "notice",
+            "x": 76,
+            "y": 42,
+            "hitRect": [
+              0.7,
+              0.34,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "ball",
+            "x": 34,
+            "y": 79,
+            "hitRect": [
+              0.28,
+              0.71,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "flower",
+            "x": 77,
+            "y": 80,
+            "hitRect": [
+              0.71,
+              0.72,
+              0.12,
+              0.16
+            ]
+          }
+        ],
+        "road-safety": [
+          {
+            "id": "tree",
+            "x": 19,
+            "y": 48,
+            "hitRect": [
+              0.13,
+              0.4,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "notice",
+            "x": 78,
+            "y": 45,
+            "hitRect": [
+              0.72,
+              0.37,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "bag",
+            "x": 36,
+            "y": 77,
+            "hitRect": [
+              0.3,
+              0.69,
+              0.12,
+              0.16
+            ]
+          },
+          {
+            "id": "bench",
+            "x": 77,
+            "y": 79,
+            "hitRect": [
+              0.71,
+              0.71,
+              0.12,
+              0.16
+            ]
+          }
+        ]
+      },
+      "actions": [
+        {
+          "event": "INSPECT",
+          "target": "water-safety:tree",
+          "anchor": [
+            0.19,
+            0.64
+          ],
+          "rect": [
+            0.13,
+            0.56,
+            0.12,
+            0.16
+          ],
+          "label": "Cây xanh",
+          "collisionGroup": "scene"
+        },
+        {
+          "event": "INSPECT",
+          "target": "water-safety:bench",
+          "anchor": [
+            0.79,
+            0.64
+          ],
+          "rect": [
+            0.73,
+            0.56,
+            0.12,
+            0.16
+          ],
+          "label": "Ghế nghỉ",
+          "collisionGroup": "scene"
+        },
+        {
+          "event": "INSPECT",
+          "target": "water-safety:flower",
+          "anchor": [
+            0.36,
+            0.83
+          ],
+          "rect": [
+            0.3,
+            0.75,
+            0.12,
+            0.16
+          ],
+          "label": "Bông hoa",
+          "collisionGroup": "scene"
+        },
+        {
+          "event": "INSPECT",
+          "target": "water-safety:kite",
+          "anchor": [
+            0.77,
+            0.83
+          ],
+          "rect": [
+            0.71,
+            0.75,
+            0.12,
+            0.16
+          ],
+          "label": "Chiếc diều",
+          "collisionGroup": "scene"
+        },
+        {
+          "event": "JOURNAL",
+          "target": "S14",
+          "anchor": [
+            0.82,
+            0.78
+          ],
+          "rect": [
+            0.72,
+            0.72,
+            0.23,
+            0.1
+          ],
+          "label": "Mở nhật ký",
+          "collisionGroup": "story"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "contained-scene",
+        "noninteractive-art",
+        "DOM-hotspots",
+        "story-panel",
+        "alternate-list",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "scene-hotspots-by-definition",
+        "alternate-list",
+        "journal",
+        "replay",
+        "back"
+      ],
+      "textPolicy": "Runtime defines four hotspots per region; pairwise collision check; >=44 CSS px or use list fallback; label and feedback visible",
+      "states": [
+        "each-of-four-regions",
+        "unselected",
+        "selected",
+        "empty",
+        "list-fallback",
+        "reduced-motion"
+      ],
+      "data": "ux02-scenes.ts canonical object coordinates; coordinates shown are water-safety reference"
+    },
+    {
+      "id": "S11",
+      "title": "Sáu mini-game",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/11-mini-games.png",
+      "sourceSha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "selector": [
+          32,
+          112,
+          1376,
+          112
+        ],
+        "playfield": [
+          32,
+          232,
+          1376,
+          440
+        ],
+        "controls": [
+          32,
+          680,
+          1376,
+          80
+        ]
+      },
+      "actions": [
+        {
+          "event": "GAME_DONE",
+          "target": "G01-G06",
+          "anchor": [
+            0.5,
+            0.86
+          ],
+          "rect": [
+            0.36,
+            0.8,
+            0.28,
+            0.1
+          ],
+          "label": "Chọn game hiện có"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "game-selector",
+        "playfield",
+        "native-controls",
+        "feedback",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "game-selectors-G01-G06",
+        "game-controls",
+        "feedback",
+        "back"
+      ],
+      "textPolicy": "Keep selectors and game controls >=44 CSS px; compact flow; no claim of six new designs; G03 artboard is reference only",
+      "states": [
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "empty",
+        "error",
+        "reduced-motion"
+      ],
+      "data": "six existing shared adapters"
+    },
+    {
+      "id": "S12",
+      "title": "Đồ thị tuyến tưởng tượng",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/12-route.png",
+      "sourceSha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "graph": [
+          32,
+          130,
+          900,
+          506
+        ],
+        "controls": [
+          950,
+          130,
+          458,
+          506
+        ]
+      },
+      "actions": [
+        {
+          "event": "ROUTE_NODE",
+          "target": "a",
+          "anchor": [
+            0.14,
+            0.49
+          ],
+          "rect": [
+            0.1,
+            0.45,
+            0.08,
+            0.08
+          ],
+          "label": "Cổng A"
+        },
+        {
+          "event": "ROUTE_NODE",
+          "target": "b",
+          "anchor": [
+            0.39,
+            0.24
+          ],
+          "rect": [
+            0.35,
+            0.2,
+            0.08,
+            0.08
+          ],
+          "label": "Vườn B"
+        },
+        {
+          "event": "ROUTE_NODE",
+          "target": "c",
+          "anchor": [
+            0.39,
+            0.76
+          ],
+          "rect": [
+            0.35,
+            0.72,
+            0.08,
+            0.08
+          ],
+          "label": "Nhà C"
+        },
+        {
+          "event": "ROUTE_NODE",
+          "target": "d",
+          "anchor": [
+            0.64,
+            0.49
+          ],
+          "rect": [
+            0.6,
+            0.45,
+            0.08,
+            0.08
+          ],
+          "label": "Cây D"
+        },
+        {
+          "event": "ROUTE_NODE",
+          "target": "e",
+          "anchor": [
+            0.86,
+            0.49
+          ],
+          "rect": [
+            0.82,
+            0.45,
+            0.08,
+            0.08
+          ],
+          "label": "Đích E"
+        },
+        {
+          "event": "BACKTRACK",
+          "target": "previous-node",
+          "anchor": [
+            0.5,
+            0.9
+          ],
+          "rect": [
+            0.35,
+            0.84,
+            0.18,
+            0.1
+          ],
+          "label": "Lùi một điểm"
+        }
+      ],
+      "graph": {
+        "nodes": [
+          "a",
+          "b",
+          "c",
+          "d",
+          "e"
+        ],
+        "edges": [
+          [
+            "a",
+            "b"
+          ],
+          [
+            "a",
+            "c"
+          ],
+          [
+            "b",
+            "d"
+          ],
+          [
+            "b",
+            "e"
+          ],
+          [
+            "c",
+            "d"
+          ],
+          [
+            "c",
+            "e"
+          ],
+          [
+            "d",
+            "e"
+          ]
+        ],
+        "checkpoints": [
+          "b",
+          "d"
+        ],
+        "goal": "e"
+      },
+      "zOrder": [
+        "background",
+        "graph-edges",
+        "DOM-node-controls",
+        "story-panel",
+        "backtrack-check",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "nodes-in-valid-route-order",
+        "backtrack",
+        "reset",
+        "check",
+        "journal"
+      ],
+      "textPolicy": "Do not cover nodes/edges hit area; invalid route remains editable; graph fictional not navigation",
+      "states": [
+        "start",
+        "invalid-route",
+        "backtrack",
+        "valid-route",
+        "reset",
+        "reduced-motion"
+      ],
+      "data": "runtime RouteGraph from experience.tsx"
+    },
+    {
+      "id": "S13",
+      "title": "Bộ sưu tập",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/13-collection.png",
+      "sourceSha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "collection": [
+          32,
+          130,
+          1376,
+          506
+        ],
+        "actions": [
+          32,
+          650,
+          1376,
+          90
+        ]
+      },
+      "actions": [
+        {
+          "event": "MAP",
+          "target": "S04",
+          "anchor": [
+            0.5,
+            0.91
+          ],
+          "rect": [
+            0.4,
+            0.85,
+            0.2,
+            0.1
+          ],
+          "label": "Về bản đồ"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "collection-grid",
+        "selection-state",
+        "actions",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "collection-items-in-document-order",
+        "map"
+      ],
+      "textPolicy": "Compact/paginated grid; long labels wrap; no locks, rewards, or false progress",
+      "states": [
+        "empty",
+        "filled-from-session",
+        "long-list",
+        "reduced-motion"
+      ],
+      "data": "actual discoveries only; runtime starts empty"
+    },
+    {
+      "id": "S14",
+      "title": "Nhật ký hai trang",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/14-journal.png",
+      "sourceSha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "landscape-stage",
+      "regions": {
+        "bookPages": [
+          32,
+          130,
+          1376,
+          506
+        ],
+        "actions": [
+          32,
+          650,
+          1376,
+          90
+        ]
+      },
+      "actions": [
+        {
+          "event": "MAP",
+          "target": "S04",
+          "anchor": [
+            0.42,
+            0.91
+          ],
+          "rect": [
+            0.32,
+            0.85,
+            0.2,
+            0.1
+          ],
+          "label": "Về bản đồ"
+        },
+        {
+          "event": "COLLECTION",
+          "target": "S13",
+          "anchor": [
+            0.68,
+            0.91
+          ],
+          "rect": [
+            0.58,
+            0.85,
+            0.2,
+            0.1
+          ],
+          "label": "Bộ sưu tập"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "two-page-book",
+        "session-memories",
+        "actions",
+        "hud",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "page-left",
+        "page-right",
+        "map",
+        "collection"
+      ],
+      "textPolicy": "Two pages on wide screens; compact stacked scroll; never clip long session text",
+      "states": [
+        "empty",
+        "representative-session",
+        "long-copy",
+        "compact-scroll",
+        "reduced-motion"
+      ],
+      "data": "current session only; no competence claims"
+    },
+    {
+      "id": "S15",
+      "title": "Góc người lớn",
+      "sourcePng": "docs/UX03/design-review/HF01.02/screens/15-adult.png",
+      "sourceSha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed",
+      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "layoutMode": "compact-flow",
+      "regions": {
+        "settings": [
+          32,
+          130,
+          1376,
+          506
+        ],
+        "confirmation": [
+          320,
+          280,
+          800,
+          250
+        ]
+      },
+      "actions": [
+        {
+          "event": "CANVAS_TOGGLE",
+          "target": "Phaser-layer",
+          "anchor": [
+            0.35,
+            0.45
+          ],
+          "rect": [
+            0.2,
+            0.4,
+            0.3,
+            0.1
+          ],
+          "label": "Lớp Phaser"
+        },
+        {
+          "event": "LOCAL_VOICE",
+          "target": "local narration",
+          "anchor": [
+            0.68,
+            0.45
+          ],
+          "rect": [
+            0.52,
+            0.4,
+            0.3,
+            0.1
+          ],
+          "label": "Thử giọng đọc cục bộ"
+        },
+        {
+          "event": "OFFLINE_CHECK",
+          "target": "actual capability status",
+          "anchor": [
+            0.5,
+            0.65
+          ],
+          "rect": [
+            0.34,
+            0.6,
+            0.32,
+            0.1
+          ],
+          "label": "Kiểm tra hỗ trợ ngoại tuyến"
+        },
+        {
+          "event": "RESET_CONFIRM",
+          "target": "confirmed reset",
+          "anchor": [
+            0.5,
+            0.84
+          ],
+          "rect": [
+            0.36,
+            0.78,
+            0.28,
+            0.1
+          ],
+          "label": "Xóa tiến độ"
+        }
+      ],
+      "zOrder": [
+        "background",
+        "settings-sections",
+        "status",
+        "modal-focus-trap",
+        "preview-notice"
+      ],
+      "focusOrder": [
+        "approved-count",
+        "canvas-toggle",
+        "local-voice",
+        "voice-stop",
+        "offline-status",
+        "reset",
+        "confirm-or-cancel"
+      ],
+      "textPolicy": "Buttons real or explicitly review-only; offline shows actual status, never success by assumption; scroll on short viewport",
+      "states": [
+        "canvas-on-off",
+        "voice-idle-speaking-stopped",
+        "offline-unknown-supported-unavailable",
+        "reset-confirm-cancel",
+        "reduced-motion"
+      ],
+      "data": "approved count from runtime; no gates altered"
+    }
+  ],
+  "globalPolicy": {
+    "minimumTouchTargetCssPx": [
+      44,
+      44
+    ],
+    "minimumTargetGapCssPx": 8,
+    "collisionFallback": "native labeled list; never shrink target",
+    "backgroundPointerEvents": "none",
+    "focusVisible": true,
+    "reducedMotion": "disable nonessential animation",
+    "portraitRegressionWidths": [
+      320,
+      390
+    ],
+    "shortLandscapeFallback": "compact-flow with vertical scroll; no forced orientation/fullscreen"
+  }
+}

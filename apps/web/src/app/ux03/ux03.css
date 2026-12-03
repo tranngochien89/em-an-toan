@@ -25,3 +25,4 @@
  .u3-passport{width:max-content;max-width:100%;margin-top:8px;white-space:normal}
  .u3-story-panel{flex-direction:column}
 }
+.u3-asset-grid article strong{max-width:100%;overflow-wrap:anywhere;text-align:center}

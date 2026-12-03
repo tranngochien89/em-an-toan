@@ -22,9 +22,10 @@ const base=process.env.NEXT_PUBLIC_EAT_BASE_PATH||'';
 const painted:Partial<Record<Parameters<typeof SceneArt>[0]['kind'],string>>={school:'school',park:'park',home:'home',neighborhood:'neighborhood',welcome:'school',adult:'home'};
 function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0]['kind'];children?:React.ReactNode}){
  const name=painted[kind];
- const [failed,setFailed]=useState<string|null>(null);
+ const [failed,setFailed]=useState<string|null>(null),image=useRef<HTMLImageElement>(null);
  const active=!!name&&failed!==name;
- return <div className="ux-stage" data-scene={kind} data-painted={active}>{kind==='map'?<WorldMapArt/>:<SceneArt kind={kind}/>} {active&&<img className="ux-painted-art" src={base+'/ux02-art/'+name+'.webp'} alt="" aria-hidden="true" width={800} height={540} draggable={false} onError={()=>setFailed(name)}/>}<div className="ux-scene-layer">{kind==='home'&&<DeskLayer/>}{children}</div></div>
+ useEffect(()=>{const node=image.current;if(name&&node?.complete&&node.naturalWidth===0)setFailed(name)},[name]);
+ return <div className="ux-stage" data-scene={kind} data-painted={active}>{kind==='map'?<WorldMapArt/>:<SceneArt kind={kind}/>} {active&&<img ref={image} className="ux-painted-art" src={base+'/ux02-art/'+name+'.webp'} alt="" aria-hidden="true" width={800} height={540} draggable={false} onError={()=>setFailed(name)}/>}<div className="ux-scene-layer">{kind==='home'&&<DeskLayer/>}{children}</div></div>
 }
 function Guide({children}:{children:React.ReactNode}){return <div className="ux-guide"><StarFriend className="ux-guide-star"/><div>{children}</div></div>}
 function DiscoveryScene({scene,seen,onInspect,onReplay,onJournal}:{scene:SceneDefinition;seen:readonly string[];onInspect:(id:string)=>void;onReplay:()=>void;onJournal:()=>void}){

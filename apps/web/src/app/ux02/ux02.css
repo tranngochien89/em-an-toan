@@ -118,3 +118,6 @@
 .ux02 .game-preview[data-presentation=storybook] .route-node{min-height:70px}
 .ux-recall-star{width:70px;height:78px}
 @media(max-width:480px){.ux02 .game-preview[data-presentation=storybook] .route-node{min-height:64px}.ux02 .game-preview[data-presentation=storybook] .ux-match-targets{grid-template-columns:repeat(3,minmax(0,1fr))}.ux02 .game-preview[data-presentation=storybook] .ux-match-targets button{padding:5px;font-size:.77rem}}
+
+/* Keep the foreground child clear of the lower-left object hotspot. */
+.ux-stage[data-scene=school] .ux-scene-child,.ux-stage[data-scene=park] .ux-scene-child,.ux-stage[data-scene=neighborhood] .ux-scene-child{left:53%}

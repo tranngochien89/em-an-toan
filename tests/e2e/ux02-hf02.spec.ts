@@ -6,7 +6,7 @@ test('HF02 sprites, continuous map, actual journal stamps and vector fallback',a
  await page.emulateMedia({reducedMotion:'reduce'});await page.goto('./ux02/');
  await expect.poll(()=>page.locator('img[data-character=star]').first().evaluate((el:HTMLImageElement)=>el.complete&&el.naturalWidth===216&&el.naturalHeight===240)).toBe(true);
  await screenshot('welcome');await page.getByRole('button',{name:'Bắt đầu khám phá'}).click();
- for(const [id,w] of [['an',153],['minh',151],['linh',120]] as const)await expect.poll(()=>page.locator('img[data-character='+id+']').evaluate((el:HTMLImageElement)=>el.complete&&el.naturalWidth===w&&el.naturalHeight===360)).toBe(true);
+ for(const [id,w] of [['an',153],['minh',151],['linh',120]] as const)await expect.poll(()=>page.locator('img[data-character='+id+']').evaluate((el:HTMLImageElement,width)=>el.complete&&el.naturalWidth===width&&el.naturalHeight===360,w)).toBe(true);
  await screenshot('grade');await page.getByRole('button',{name:/Lớp 1–2/}).click();await page.getByRole('button',{name:'Tiếp tục',exact:true}).click();
  await expect(page.locator('.ux-world-map-art')).toBeVisible();await expect(page.locator('.ux-sign')).toHaveCount(4);await expect(page.locator('.ux-sign[data-visited=true]')).toHaveCount(0);await screenshot('map');
  await page.getByRole('button',{name:'Đường đến trường',exact:true}).click();await page.getByRole('button',{name:'Khám phá cảnh',exact:true}).click();await page.getByRole('button',{name:'Vào chơi',exact:true}).click();await expect(page.locator('.ux-scene-child[data-character=an]')).toBeVisible();await screenshot('school');
@@ -19,7 +19,7 @@ test('HF02 sprites, continuous map, actual journal stamps and vector fallback',a
 });
 test('HF02 character fallback if local sprite request fails',async({page})=>{
  await page.route('**/ux02-art/characters/*.webp',r=>r.abort());await page.goto('./ux02/');
- await expect(page.locator('.ux-brand svg')).toBeVisible();await expect(page.locator('.ux-welcome-an')).toBeVisible();
+ await expect(page.locator('.ux-brand svg')).toBeVisible();await expect(page.locator('svg.ux-welcome-an')).toBeVisible();
  await page.getByRole('button',{name:'Bắt đầu khám phá'}).click();await page.getByRole('button',{name:/Lớp 6–9/}).click();await page.getByRole('button',{name:'Tiếp tục',exact:true}).click();await expect(page.locator('.ux-world-map-art')).toBeVisible();
 });
 test('HF02 storybook presentation completes all six shared adapters, no classic dashboard or fake progress',async({page},info)=>{

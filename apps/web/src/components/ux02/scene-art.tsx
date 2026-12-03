@@ -1,4 +1,4 @@
-import {useId,useState} from 'react';
+import {useEffect,useId,useRef,useState} from 'react';
 import type {SceneKind,SpriteKind} from '../../lib/ux02-scenes';
 const ink='#625443';
 function StarVector({className=''}:{className?:string}){
@@ -49,9 +49,11 @@ export function DeskLayer(){return <svg className="ux-desk-layer" viewBox="0 0 3
 const characterAssets={star:{w:216,h:240},an:{w:153,h:360},minh:{w:151,h:360},linh:{w:120,h:360}} as const;
 const artRoot=(process.env.NEXT_PUBLIC_EAT_BASE_PATH||'')+'/ux02-art/characters/';
 function CharacterSprite({kind,className=''}:{kind:keyof typeof characterAssets;className?:string}){
- const [failed,setFailed]=useState(false),asset=characterAssets[kind];
+ const [failed,setFailed]=useState(false),asset=characterAssets[kind],image=useRef<HTMLImageElement>(null);
+ // A static-export image may already have failed before React hydrates.
+ useEffect(()=>{const node=image.current;if(node?.complete&&node.naturalWidth===0)setFailed(true)},[]);
  if(failed)return kind==='star'?<StarVector className={className}/>:<ChildVector kind={kind} className={className}/>;
- return <img className={'ux-character '+className} data-character={kind} src={artRoot+kind+'.webp'} alt="" aria-hidden="true" draggable={false} width={asset.w} height={asset.h} onError={()=>setFailed(true)}/>;
+ return <img ref={image} className={'ux-character '+className} data-character={kind} src={artRoot+kind+'.webp'} alt="" aria-hidden="true" draggable={false} width={asset.w} height={asset.h} onError={()=>setFailed(true)}/>;
 }
 export function StarFriend({className=''}:{className?:string}){return <CharacterSprite kind="star" className={className}/>}
 export function Child({kind='an',className=''}:{kind?:'an'|'minh'|'linh';className?:string}){return <CharacterSprite key={kind} kind={kind} className={className}/>}

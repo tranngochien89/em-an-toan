@@ -35,3 +35,7 @@ See [R03.02 QA](R03.02-QA.md). Use npm ci with the recovered exact lockfile. Mar
 ## R03.03A visual candidate
 
 See [visual foundation](R03.03A-ART-UX.md), [master roadmap](../PM/MASTER-ROADMAP.md) and task registry. Mascot and four world scenes are original SVG UI artwork, no external assets. CI uploads static-export screenshots for review; release remains HOLD.
+
+## R03.03B–D game rehearsal
+
+See [candidate notes](R03.03BCD-CANDIDATE.md). New neutral adventure preview is separate from published content; original geometry labs remain for regression. All real learning content remains gated.

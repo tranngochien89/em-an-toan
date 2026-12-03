@@ -1,0 +1,24 @@
+import {test,expect} from '@playwright/test';
+test('six neutral activities, branching, keyboard fallback and session rewards',async({page},info)=>{
+ await page.goto('./');await page.getByRole('button',{name:'Trải nghiệm 6 mini-game',exact:true}).click();
+ await expect(page.getByRole('heading',{name:'Thế giới nhiệm vụ'})).toBeFocused();
+ const nav=page.getByRole('group',{name:'Chọn nhiệm vụ'});
+ const choose=(id:string)=>nav.getByRole('button',{name:new RegExp('^'+id+' ·')}).click();
+ const check=()=>page.getByRole('button',{name:'Kiểm tra lựa chọn'}).click();
+ await page.getByRole('button',{name:'Góc nhạc cụ',exact:true}).click();
+ await expect(page.getByRole('status')).toContainText('Hãy tìm');
+ await page.getByRole('button',{name:'Hỏi cô thủ thư',exact:true}).click();await page.getByRole('button',{name:'Cây xanh quanh em',exact:true}).click();
+ await expect(page.getByText('1/6 nhiệm vụ thử')).toBeVisible();
+ await choose('G02');
+ await page.getByRole('button',{name:'Cuốn sách',exact:true}).click();await page.getByRole('button',{name:'Đèn đọc sách',exact:true}).click();await check();
+ await choose('G03');
+ await page.getByLabel('Tên cho Lá cây',{exact:true}).selectOption('foliage');await page.getByLabel('Tên cho Bông hoa',{exact:true}).selectOption('bloom');await page.getByLabel('Tên cho Quả cam',{exact:true}).selectOption('orange');await check();
+ await choose('G04');await page.getByRole('button',{name:'Đưa Mở cuốn sách lên',exact:true}).click();await page.getByRole('button',{name:'Đưa Mở cuốn sách lên',exact:true}).click();await page.getByRole('button',{name:'Đưa Đọc các trang lên',exact:true}).click();await check();
+ await choose('G05');await page.getByRole('button',{name:/Cổng → Vườn hoa → Ngôi sao/}).click();await check();
+ await choose('G06');await page.getByRole('button',{name:'Lật thẻ'}).click();await expect(page.locator('.recall-card')).toBeVisible();await page.getByRole('button',{name:'Úp thẻ'}).click();await page.getByRole('button',{name:'Hoa hướng dương',exact:true}).click();await check();
+ await expect(page.getByText('6/6 nhiệm vụ thử')).toBeVisible();await expect(page.getByText('✦ Huy hiệu khám phá')).toBeVisible();
+ await page.getByRole('button',{name:'Rừng',exact:true}).click();await expect(page.locator('.companion')).toHaveAttribute('data-skin','forest');
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth)).toBe(true);
+ if(process.env.EAT_TEST_EXPORT==='1')await page.screenshot({path:info.outputPath('visual-game-preview.png'),fullPage:true,animations:'disabled'});
+ await page.getByRole('button',{name:'Góc người lớn',exact:true}).click();await expect(page.getByText('Tiến độ: 0 revision.',{exact:false})).toBeVisible();
+});

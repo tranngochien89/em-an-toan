@@ -2,6 +2,7 @@
   "schemaVersion": 1,
   "task": "EAT-UX03-HF01.03",
   "browser": "Chromium via Playwright",
+  "localPreview": {"app":"http://127.0.0.1:3000/ux03/","showcase":"http://127.0.0.1:3000/ux03/showcase/","verifiedHttpStatus":200,"process":"running"},
   "status": "PASS-runtime-contract-tests; archive-source-review-pending",
   "viewports": [[1280,720],[1366,768],[1440,810],[1440,900],[1920,1080],[1024,768],[844,390],[320,640],[390,844]],
   "landscapeContractCases": 105,

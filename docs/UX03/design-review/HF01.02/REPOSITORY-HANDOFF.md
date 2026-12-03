@@ -9,3 +9,7 @@ All 20 original source text files in this directory were transferred with matchi
 | world-map | Original UX03 smaller map, not the higher-resolution review re-encode |
 
 No new painted final asset rights or independent acceptance claimed.
+
+## Windows local execution addendum — 2026-12-03
+
+The execution lane at `feature/ux03-hf01.03-local` checked the task's exact input path, `C:\project\ai\input\em-an-toan\EAT-UX03-HF01.02-15-Mockups.zip`; the file was not present. Therefore the stated archive size/hash, ZIP entry safety, individual PNG/WebP hashes and dimensions, and exact sync counts have not been independently rechecked on this machine. No ZIP or substitute was imported. The source files and convenience assets listed above retain their prior repository status. See `docs/UX03/PM/evidence/EAT-UX03-HF01.03.md` for the evidence and remaining archive-dependent work.

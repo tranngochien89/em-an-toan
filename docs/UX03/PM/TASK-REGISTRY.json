@@ -388,7 +388,7 @@
       ],
       "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 26,
       "evidence": [
         {
@@ -400,18 +400,27 @@
           "distinctComponents": 44,
           "ciRun": 47118484390,
           "ciConclusion": "success"
+        },
+        {
+          "kind": "coordinator-source-and-visual-review",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md",
+          "candidate": "71d26aee9f4449d7f80e8e121d2b887fb81ec06e",
+          "ciRun": 47120011443,
+          "ciConclusion": "success",
+          "supersedesPriorProvisionalAcceptance": {
+            "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
+            "ciRun": 47118484390,
+            "ciConclusion": "success",
+            "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
+            "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
+            "decision": "technical-only",
+            "phaseReviewPending": true
+          },
+          "reason": "44 named exports but 38 generic wrappers, 43 reference-only, two interactive gallery specimens; meaningful distinct components and required states not demonstrated",
+          "correctionSpec": "docs/UX03/tasks/EAT-UX03-HF01-FINAL-CORRECTIONS-WINDOWS.md"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26",
-      "provisionalAcceptance": {
-        "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
-        "ciRun": 47118484390,
-        "ciConclusion": "success",
-        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
-        "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
-        "decision": "technical-only",
-        "phaseReviewPending": true
-      }
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26"
     },
     {
       "id": "EAT-UX03-HF01.10",
@@ -1678,7 +1687,7 @@
     "dependencyGraph": "acyclic",
     "actualAgentSessions": 0,
     "verifiedCompleted": 0,
-    "provisionalPassed": 5,
+    "provisionalPassed": 9,
     "phaseReviewsAccepted": 0
   },
   "executionPolicy": {

@@ -13,3 +13,7 @@ Local verification: 62 unit/regression tests, lint, typecheck, production build/
 ## Known limitations
 
 Single-pose character art and illustrative SVG placeholders remain; S12 graph crossing is decorative; future HF04 game-specific art is absent. Rights, learning content approval, child safety review, physical-device QA and screen-reader audit are separate gates. Adult preview reports zero approved catalog; release remains HOLD.
+
+## Coordinator review — corrections required before owner freeze
+
+See [coordinator review](../../PM/evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md). CI success remains valid on original candidate, but HF01.09 meaningful component acceptance is not established. Owner decision remains pending; do not treat the prepared packet as a final freeze candidate until corrections and exact CI. Existing screenshots/manifest remain historical evidence, not superseded by fabricated new outputs.

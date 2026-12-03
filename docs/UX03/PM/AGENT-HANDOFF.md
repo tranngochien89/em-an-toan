@@ -38,3 +38,7 @@ Owner has cloned `C:\project\ai\my\em-an-toan` and requested a Codex task spec f
 ## Local Windows lane — remaining HF01
 
 HF01.02/03 exact candidate 5e5966554a632a4567d20b33b68018f68e8758cb integrated; 48/48 source archive matches and CI #47098338248 SUCCESS. Both technical PROVISIONAL_PASS. [New local task spec](../tasks/EAT-UX03-HF01.04-06-07-08-09-10-WINDOWS.md). Owner requested remaining HF01 batch; coordinate #21/#23–#27 with actual Windows executor claim to avoid duplicated work. No need repeat ZIP import. HF01.10 preparation only; actual owner decision remains required. No agent execution claimed or release gate waived.
+
+## PR #95 corrective lane — 2026-12-03
+
+[Coordinator review](evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md) and [same-PR Windows corrective spec](../tasks/EAT-UX03-HF01-FINAL-CORRECTIONS-WINDOWS.md). Keep PR #95 draft pending actual remediation; avoid duplicate local executor. Candidate HF01.09 REVIEW, HF01.10 pending; authoritative integration branch unchanged. No freeze/release approval.

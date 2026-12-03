@@ -46,8 +46,8 @@ function ActivityPlayer({activity:a,onComplete,grade,storybook=false}:{activity:
  {(a.kind==='G01'||a.kind==='G06')&&<div className="options" role="group" aria-label="Lựa chọn">{a.items.map(i=><button key={i.id} className="secondary choice-card" aria-label={i.label} aria-pressed={choice===i.id} disabled={complete||a.kind==='G06'&&(!seenCard||revealed)} onClick={()=>setChoice(i.id)}><ObjectArt id={i.id}/>{i.label}</button>)}</div>}
  <p className="feedback" role="status">{message}</p>{!complete&&<button className="primary" onClick={check}>Kiểm tra lựa chọn</button>}{complete&&<p className="practice-complete">✓ Hoàn thành nhiệm vụ thử</p>}</div>
 }
-export function GamePreview({grade,onGradeChange,onBack,onPreviewComplete,backLabel='← Trang đầu',presentation='classic'}:{grade:Grade;onGradeChange:(g:Grade)=>void;onBack:()=>void;onPreviewComplete?:(kind:Kind)=>void;backLabel?:string;presentation?:'classic'|'storybook'}){
- const [kind,setKind]=useState<Kind>('G01'),[round,setRound]=useState(0),[done,setDone]=useState<Kind[]>([]),[skin,setSkin]=useState('sun'),[sound,setSound]=useState(false),[voiceStatus,setVoiceStatus]=useState('');
+export function GamePreview({grade,onGradeChange,onBack,onPreviewComplete,backLabel='← Trang đầu',presentation='classic',initialKind='G01'}:{grade:Grade;onGradeChange:(g:Grade)=>void;onBack:()=>void;onPreviewComplete?:(kind:Kind)=>void;backLabel?:string;presentation?:'classic'|'storybook';initialKind?:Kind}){
+ const [kind,setKind]=useState<Kind>(initialKind),[round,setRound]=useState(0),[done,setDone]=useState<Kind[]>([]),[skin,setSkin]=useState('sun'),[sound,setSound]=useState(false),[voiceStatus,setVoiceStatus]=useState('');
  const activityRef=useRef<HTMLDivElement>(null);
  useEffect(()=>()=>stopVoice(),[]);
  const storybook=presentation==='storybook';

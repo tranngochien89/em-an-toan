@@ -10,4 +10,8 @@ SHA-256 của nguồn đã render:
 - mark.svg: `93ed4e8c758d9902a7e49405741d9f61b0e677af0613d7778e5749773f6d4319`
 - lockup.svg: `977181bf59f86187fc9a7656fb735e6235c13c6b839836885de0fbcff3fa40f4`
 
-REVIEW cho tới khi exact candidate CI được xác nhận. Không gọi agent độc lập, không nghiệm thu phase, không sửa runtime, không phát hành. Nghiệm thu #27 và #91 vẫn cần quyết định thực tế.
+Initial candidate was REVIEW until exact CI was confirmed. Không gọi agent độc lập, không nghiệm thu phase, không sửa runtime, không phát hành. Nghiệm thu #27 và #91 vẫn cần quyết định thực tế.
+
+## Technical acceptance — 2026-12-03
+
+Exact deliverable commit `5e28d347ec92bbb724a98e7508afb020a8bb6962`, [CI #42](https://github.com/tranngochien89/em-an-toan/actions/runs/47080748669) completed SUCCESS; verify, mariadb and dependency-audit all SUCCESS. This confirms the candidate, not any later governance-only commit. Under PM-HOTFIX v2, HF01.05 is PROVISIONAL_PASS (technical-only); HF02.01 (#28) becomes READY. #23/#24 still require HF01.03. #19/#20 local claim respected. No phase acceptance, rights clearance, human gate, runtime or deployment change.

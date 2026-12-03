@@ -29,3 +29,8 @@ test('grade change and map reset only navigation context; no learner data or rel
  assert.deepEqual(Object.keys(map).sort(),['grade','history','mission','mode','region','screen']);
  assert.equal(school.screen,'S06');
 });
+
+test('changing grade from adult corner cannot backtrack into a stale mission',()=>{
+ const old=apply(ux02Initial(),{type:'START'},{type:'CHOOSE_GRADE',grade:'primary-early'},{type:'CONTINUE'},{type:'REGION',region:'road-safety'},{type:'MISSION',mission:'school-observe'},{type:'BEGIN'},{type:'ADULT'},{type:'CHANGE_GRADE'});
+ const changed=apply(old,{type:'CHOOSE_GRADE',grade:'lower-secondary'},{type:'BACK'});assert.equal(changed.screen,'S01');assert.equal(changed.region,null);assert.equal(changed.mission,null);assert.equal(changed.grade,'lower-secondary');
+});

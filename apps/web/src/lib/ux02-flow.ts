@@ -14,12 +14,13 @@ export function ux02Transition(s:UxFlow,e:UxEvent):UxFlow{
  switch(e.type){
  case 'RESET':return ux02Initial();
  case 'BACK':{
-  const screen=s.history.at(-1);return screen?{...s,screen,history:s.history.slice(0,-1)}:s;
+  const screen=s.history.at(-1);if(!screen)return s;
+  return {...s,screen,history:s.history.slice(0,-1),...(['S01','S02','S03'].includes(screen)?{region:null,mission:null}:screen==='S04'?{mission:null}:{})};
  }
  case 'ADULT':return push(s,'S10');
  case 'START':return s.screen==='S01'?push(s,s.grade?'S02':'S03'):s;
  case 'CHANGE_GRADE':return s.screen==='S02'||s.screen==='S10'?push(s,'S03'):s;
- case 'CHOOSE_GRADE':return s.screen==='S03'&&['primary-early','primary-late','lower-secondary'].includes(e.grade)?{...s,grade:e.grade,region:null,mission:null}:s;
+ case 'CHOOSE_GRADE':return s.screen==='S03'&&['primary-early','primary-late','lower-secondary'].includes(e.grade)?(s.grade===e.grade?s:{...s,grade:e.grade,region:null,mission:null,history:['S01']}):s;
  case 'CONTINUE':return s.screen==='S03'&&s.grade?{...s,screen:'S02',region:null,mission:null,history:['S01']}:s;
  case 'MAP':return s.grade?{...s,screen:'S02',region:null,mission:null,history:['S01']}:push(s,'S03');
  case 'REGION':return s.screen==='S02'&&s.grade&&['water-safety','fire-safety','personal-safety','road-safety'].includes(e.region)?push({...s,region:e.region,mission:null},'S04'):s;

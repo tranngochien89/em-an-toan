@@ -1,0 +1,92 @@
+name: Stage exact UX02 HF01 adult technical preview
+on:
+  push:
+    branches: ['deploy/eat-ux02-hf01-20261203']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: eat-ux02-hf01-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 'deploy/eat-ux02-hf01-pages-stage'
+          fetch-depth: 1
+      - name: Verify exact accepted CI artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "92f59834be2792c1840c4e6a1966f2c02a3f568f"
+          for attempt in $(seq 1 36); do
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47021895052" > "$RUNNER_TEMP/eat-run.json"
+            test "$(jq -r .head_sha "$RUNNER_TEMP/eat-run.json")" = "d3341be993be87a1d2a3b536fe6c932da88446da"
+            if test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed; then break; fi
+            sleep 5
+          done
+          test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed
+          test "$(jq -r .conclusion "$RUNNER_TEMP/eat-run.json")" = success
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47021895052/artifacts" > "$RUNNER_TEMP/eat-artifacts.json"
+          python - <<'PY'
+          import json,os,re
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])
+          items=[a for a in json.loads((p/"eat-artifacts.json").read_text())["artifacts"] if a["name"]=="r03-pages-candidate" and not a["expired"]]
+          assert len(items)==1
+          a=items[0]
+          assert a["workflow_run"]["id"]==47021895052 and a["workflow_run"]["head_sha"]=="d3341be993be87a1d2a3b536fe6c932da88446da"
+          assert re.fullmatch(r"sha256:[a-f0-9]{64}",a["digest"])
+          (p/"eat-id").write_text(str(a["id"]))
+          (p/"eat-digest").write_text(a["digest"].split(":")[1])
+          PY
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$(cat "$RUNNER_TEMP/eat-id")/zip" > "$RUNNER_TEMP/eat-preview.zip"
+          echo "$(cat "$RUNNER_TEMP/eat-digest")  $RUNNER_TEMP/eat-preview.zip" | sha256sum --check
+      - name: Validate exact export and stage without publishing
+        shell: bash
+        run: |
+          set -euo pipefail
+          git rm -r --ignore-unmatch .
+          python - <<'PY'
+          import hashlib,json,os,stat,zipfile
+          from pathlib import Path,PurePosixPath
+          expected={
+              "school.webp":"a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+              "park.webp":"37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+              "home.webp":"75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+              "neighborhood.webp":"6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4"}
+          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"])/"eat-preview.zip") as z:
+              names=z.namelist()
+              assert 40<=len(names)<=100 and len(set(names))==len(names)
+              for info in z.infolist():
+                  p=PurePosixPath(info.filename)
+                  assert not p.is_absolute() and ".." not in p.parts and "\\" not in info.filename
+                  assert not any(part.startswith(".") for part in p.parts) or p.as_posix()==".nojekyll"
+                  assert not stat.S_ISLNK(info.external_attr >> 16)
+                  assert not any(part in {"content","node_modules","apps","packages","docs","src","references","authoring"} for part in p.parts)
+              assert json.loads(z.read("offline/catalog.json"))=={"schemaVersion":1,"scenarios":[]}
+              m=json.loads(z.read("offline/manifest.json"))
+              assert m["scenarioCount"]==0 and m["sha256"]==hashlib.sha256(z.read("offline/catalog.json")).hexdigest()
+              h=z.read("index.html").decode()
+              ux=z.read("ux02/index.html").decode()
+              assert "noindex" in h and "/em-an-toan/ux02/" in h
+              assert "noindex" in ux and "Bản duyệt UX02 dành cho người lớn" in ux and "/em-an-toan/ux02-art/school.webp" in ux
+              assert ".nojekyll" in names
+              for n,d in expected.items(): assert hashlib.sha256(z.read("ux02-art/"+n)).hexdigest()==d
+              z.extractall(Path.cwd())
+              print("Verified",len(names),"files, exact painted art, empty catalog")
+          PY
+          git -c core.autocrlf=false add -f --all
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "deploy: UX02 HF01 adult technical preview d3341be"
+          git push origin HEAD:refs/heads/deploy/eat-ux02-hf01-pages-stage
+          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
+          echo "STAGED_TREE=$(git rev-parse HEAD^{tree})"
+          echo "ARTIFACT_ID=$(cat "$RUNNER_TEMP/eat-id")"
+          echo "ARTIFACT_SHA256=$(cat "$RUNNER_TEMP/eat-digest")"

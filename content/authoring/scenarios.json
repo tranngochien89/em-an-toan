@@ -1,0 +1,3948 @@
+{
+  "schemaVersion": 2,
+  "purpose": "review-only authoring candidate; NOT runtime or published",
+  "status": "draft",
+  "scenarios": [
+    {
+      "id": "WATER-001",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Biển cảnh báo bên ao",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Bờ ao cạnh nhà văn hóa, biển cảnh báo hiện rõ, nhân vật đứng trên đường khô.",
+      "learningObjective": "Nhận diện biển cảnh báo và chọn nơi đứng xa bờ.",
+      "prompt": "Dấu hiệu nào cho thấy khu vực nước cần tránh?",
+      "art": {
+        "id": "ART-WATER-001-01",
+        "brief": "Bờ ao cạnh nhà văn hóa, biển cảnh báo hiện rõ, nhân vật đứng trên đường khô. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bờ ao cạnh nhà văn hóa, biển cảnh báo hiện rõ, nhân vật đứng trên đường khô."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An đứng trên sân khô và thấy biển cảnh báo cạnh ao. An nên chọn hoạt động nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chơi ở sân khô và báo người lớn về biển cảnh báo",
+              "proposedCorrect": true,
+              "feedback": "Sân khô cách xa mép ao; người lớn giúp An hiểu cảnh báo."
+            },
+            {
+              "id": "o2",
+              "label": "Đi sát bờ để xem nước",
+              "proposedCorrect": false,
+              "feedback": "Không cần đến gần nguồn nước để tìm hiểu biển."
+            },
+            {
+              "id": "o3",
+              "label": "Xuống ao vì có bạn rủ",
+              "proposedCorrect": false,
+              "feedback": "Lời rủ của bạn không thay thế giám sát."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bờ ao cạnh nhà văn hóa, biển cảnh báo hiện rõ, nhân vật đứng trên đường khô."
+        },
+        {
+          "step": "interaction",
+          "text": "Dấu hiệu nào cho thấy khu vực nước cần tránh?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Không yêu cầu nhận diện biển bằng cách tới gần; G02 cần asset review.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-002",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Đi chơi gần bờ sông",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước.",
+      "learningObjective": "Nhận diện rủi ro do thiếu giám sát.",
+      "prompt": "Em chọn hoạt động nào khi chưa có người lớn giám sát?",
+      "art": {
+        "id": "ART-WATER-002-01",
+        "brief": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước."
+        },
+        {
+          "step": "interaction",
+          "text": "Em chọn hoạt động nào khi chưa có người lớn giám sát?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-003",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Hồ bơi và người giám sát",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực.",
+      "learningObjective": "Nhận diện người giám sát; không coi nhân viên thay thế người chăm sóc.",
+      "prompt": "Ghép vai trò hỗ trợ với người có thể giúp trong cảnh.",
+      "art": {
+        "id": "ART-WATER-003-01",
+        "brief": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép vai trò hỗ trợ với người có thể giúp trong cảnh."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-004",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Đồ chơi rơi xuống nước",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô.",
+      "learningObjective": "Không tự lấy đồ ở nơi nguy hiểm; tìm người lớn.",
+      "prompt": "Khi đồ chơi rơi xuống nước, em có thể tìm sự hỗ trợ thế nào?",
+      "art": {
+        "id": "ART-WATER-004-01",
+        "brief": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô."
+        },
+        {
+          "step": "interaction",
+          "text": "Khi đồ chơi rơi xuống nước, em có thể tìm sự hỗ trợ thế nào?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-005",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Đi qua nơi ngập",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ.",
+      "learningObjective": "Nhận diện nước che khuất đường; không mô phỏng lội nước.",
+      "prompt": "Em cần quan sát những dấu hiệu nào trước khi chọn tuyến với người lớn?",
+      "art": {
+        "id": "ART-WATER-005-01",
+        "brief": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần quan sát những dấu hiệu nào trước khi chọn tuyến với người lớn?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-006",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Áo phao trong chuyến đi",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ.",
+      "learningObjective": "Nhận biết áo phao và việc người lớn kiểm tra phù hợp.",
+      "prompt": "Các thẻ nào liên quan chuẩn bị trước chuyến đi?",
+      "art": {
+        "id": "ART-WATER-006-01",
+        "brief": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ."
+        },
+        {
+          "step": "interaction",
+          "text": "Các thẻ nào liên quan chuẩn bị trước chuyến đi?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-007",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Bạn gặp sự cố dưới nước",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Bạn ở dưới nước cần trợ giúp; nhân vật đứng cách xa mép bờ.",
+      "learningObjective": "Tìm người lớn hỗ trợ, không tự xuống cứu.",
+      "prompt": "Em có thể làm gì để người lớn biết có bạn cần giúp?",
+      "art": {
+        "id": "ART-WATER-007-01",
+        "brief": "Bạn ở dưới nước cần trợ giúp; nhân vật đứng cách xa mép bờ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bạn ở dưới nước cần trợ giúp; nhân vật đứng cách xa mép bờ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 3",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An đang ở nơi khô ráo, thấy một bạn gặp sự cố dưới nước. An có thể làm gì để người lớn biết?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Gọi to và báo ngay cho người lớn ở gần",
+              "proposedCorrect": true,
+              "feedback": "Người lớn cần biết nhanh để tổ chức trợ giúp. An không tự xuống nước."
+            },
+            {
+              "id": "o2",
+              "label": "Tự xuống nước cứu bạn",
+              "proposedCorrect": false,
+              "feedback": "An có thể gặp nguy hiểm; việc cứu hộ cần người có năng lực phù hợp."
+            },
+            {
+              "id": "o3",
+              "label": "Giữ im lặng vì sợ làm phiền",
+              "proposedCorrect": false,
+              "feedback": "Sự cố cần được người lớn biết."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 3",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bạn ở dưới nước cần trợ giúp; nhân vật đứng cách xa mép bờ."
+        },
+        {
+          "step": "interaction",
+          "text": "Em có thể làm gì để người lớn biết có bạn cần giúp?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Không hướng dẫn trẻ tự cứu hộ, không mô phỏng thương tích.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-008",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Tìm người lớn hỗ trợ",
+      "gameKind": "G06",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Ở công viên ven sông có người chăm sóc và nhân viên trực.",
+      "learningObjective": "Ghi nhớ vai trò người lớn phù hợp.",
+      "prompt": "Những người nào có thể giúp khi em lo lắng về nước?",
+      "art": {
+        "id": "ART-WATER-008-01",
+        "brief": "Ở công viên ven sông có người chăm sóc và nhân viên trực. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Ở công viên ven sông có người chăm sóc và nhân viên trực."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Ở công viên ven sông có người chăm sóc và nhân viên trực."
+        },
+        {
+          "step": "interaction",
+          "text": "Những người nào có thể giúp khi em lo lắng về nước?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-009",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Áp lực bạn bè đi bơi",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Nhóm bạn rủ bơi ở kênh vắng; biển cảnh báo xuất hiện.",
+      "learningObjective": "Nhận diện thiếu giám sát và cảnh báo, không chạy theo áp lực.",
+      "prompt": "Những dấu hiệu nào khiến em nên từ chối lời rủ?",
+      "art": {
+        "id": "ART-WATER-009-01",
+        "brief": "Nhóm bạn rủ bơi ở kênh vắng; biển cảnh báo xuất hiện. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhóm bạn rủ bơi ở kênh vắng; biển cảnh báo xuất hiện."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Bạn rủ bơi ở kênh có biển cảnh báo và không có người lớn giám sát. Điều gì quan trọng nhất?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Không tham gia, đề nghị hoạt động khác và trao đổi với người lớn",
+              "proposedCorrect": true,
+              "feedback": "Áp lực bạn bè không làm khu vực nước trở nên an toàn."
+            },
+            {
+              "id": "o2",
+              "label": "Tham gia vì bạn nói mình bơi giỏi",
+              "proposedCorrect": false,
+              "feedback": "Khả năng bơi không thay thế điều kiện an toàn."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ xuống thử một chút",
+              "proposedCorrect": false,
+              "feedback": "Không thử ở vùng nước có cảnh báo."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhóm bạn rủ bơi ở kênh vắng; biển cảnh báo xuất hiện."
+        },
+        {
+          "step": "interaction",
+          "text": "Những dấu hiệu nào khiến em nên từ chối lời rủ?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Nguồn có câu về bơi thuần thục cần làm rõ; chọn nguyên tắc giám sát thận trọng chờ chuyên gia.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-010",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Nhận diện dòng nước nguy hiểm",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh.",
+      "learningObjective": "Nhận diện dòng nước nguy hiểm từ nơi an toàn.",
+      "prompt": "Những thông tin nào cần báo cho người lớn trước khi tới gần?",
+      "art": {
+        "id": "ART-WATER-010-01",
+        "brief": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh."
+        },
+        {
+          "step": "interaction",
+          "text": "Những thông tin nào cần báo cho người lớn trước khi tới gần?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-011",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Bối cảnh bến đò",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển.",
+      "learningObjective": "Nhận biết thiết bị bảo hộ và giám sát.",
+      "prompt": "Ghép các dấu hiệu chuẩn bị với vai trò người lớn.",
+      "art": {
+        "id": "ART-WATER-011-01",
+        "brief": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép các dấu hiệu chuẩn bị với vai trò người lớn."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-012",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Khu vực nước sau mưa",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô.",
+      "learningObjective": "Phân tích bối cảnh sau mưa, xin người lớn hỗ trợ.",
+      "prompt": "Vì sao không nên chọn khu vực nước chưa rõ độ sâu?",
+      "art": {
+        "id": "ART-WATER-012-01",
+        "brief": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô."
+        },
+        {
+          "step": "interaction",
+          "text": "Vì sao không nên chọn khu vực nước chưa rõ độ sâu?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-013",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Lựa chọn điểm hoạt động an toàn",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng.",
+      "learningObjective": "Phân biệt địa điểm và điều kiện giám sát.",
+      "prompt": "Em cần những điều kiện nào để lựa chọn địa điểm vui chơi?",
+      "art": {
+        "id": "ART-WATER-013-01",
+        "brief": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần những điều kiện nào để lựa chọn địa điểm vui chơi?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-014",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Nhìn lại tình huống bạn gặp nạn",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Hai bạn kể lại sự cố giả định từ vị trí an toàn.",
+      "learningObjective": "Diễn đạt nhu cầu trợ giúp.",
+      "prompt": "Sắp xếp thông tin cần nói với người lớn; không mô phỏng cứu hộ.",
+      "art": {
+        "id": "ART-WATER-014-01",
+        "brief": "Hai bạn kể lại sự cố giả định từ vị trí an toàn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Hai bạn kể lại sự cố giả định từ vị trí an toàn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Hai bạn kể lại sự cố giả định từ vị trí an toàn."
+        },
+        {
+          "step": "interaction",
+          "text": "Sắp xếp thông tin cần nói với người lớn; không mô phỏng cứu hộ."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "WATER-015",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "water-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Ôn tập bối cảnh sông nước mới",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân.",
+      "learningObjective": "Chuyển giao kiến thức phòng ngừa.",
+      "prompt": "Em sẽ nhận ra các dấu hiệu cảnh báo nào trong bối cảnh mới?",
+      "art": {
+        "id": "ART-WATER-015-01",
+        "brief": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-02",
+          "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân."
+        },
+        {
+          "step": "interaction",
+          "text": "Em sẽ nhận ra các dấu hiệu cảnh báo nào trong bối cảnh mới?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-001",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Nhận biết dấu hiệu cháy",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Lớp học minh họa có dấu hiệu khói ở ngoài hành lang; giáo viên ở lớp.",
+      "learningObjective": "Nhận diện dấu hiệu và tìm người lớn.",
+      "prompt": "Em nhận ra dấu hiệu bất thường nào và có thể báo ai?",
+      "art": {
+        "id": "ART-FIRE-001-01",
+        "brief": "Lớp học minh họa có dấu hiệu khói ở ngoài hành lang; giáo viên ở lớp. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Lớp học minh họa có dấu hiệu khói ở ngoài hành lang; giáo viên ở lớp."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An thấy dấu hiệu khói bất thường ở ngoài hành lang lớp học. Cô giáo đang ở cạnh An. An nên nói gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Cô ơi, con thấy khói ở ngoài hành lang",
+              "proposedCorrect": true,
+              "feedback": "Báo người lớn giúp giáo viên biết và thực hiện kế hoạch an toàn."
+            },
+            {
+              "id": "o2",
+              "label": "Con sẽ đi xem khói từ đâu",
+              "proposedCorrect": false,
+              "feedback": "Không cần tự đến gần khói."
+            },
+            {
+              "id": "o3",
+              "label": "Con không nói vì chưa biết có cháy hay không",
+              "proposedCorrect": false,
+              "feedback": "Có thể báo dấu hiệu bất thường mà không cần tự xác minh."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Lớp học minh họa có dấu hiệu khói ở ngoài hành lang; giáo viên ở lớp."
+        },
+        {
+          "step": "interaction",
+          "text": "Em nhận ra dấu hiệu bất thường nào và có thể báo ai?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Chỉ là nhận diện và báo người lớn trong tình huống đã nêu.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-002",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Nguy cơ trong căn bếp",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Căn bếp hư cấu có diêm, bếp và người chăm sóc.",
+      "learningObjective": "Không khuyến khích trẻ thử nguồn lửa.",
+      "prompt": "Em cần trao đổi với ai khi thấy vật có thể gây cháy?",
+      "art": {
+        "id": "ART-FIRE-002-01",
+        "brief": "Căn bếp hư cấu có diêm, bếp và người chăm sóc. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Căn bếp hư cấu có diêm, bếp và người chăm sóc."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Căn bếp hư cấu có diêm, bếp và người chăm sóc."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần trao đổi với ai khi thấy vật có thể gây cháy?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-003",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Nhìn thấy khói trong nhà",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn.",
+      "learningObjective": "Nhận biết báo người lớn; không tự vào kiểm tra khói.",
+      "prompt": "Ghép dấu hiệu bất thường với người cần thông báo.",
+      "art": {
+        "id": "ART-FIRE-003-01",
+        "brief": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép dấu hiệu bất thường với người cần thông báo."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-004",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Tìm người lớn khi có báo động",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn.",
+      "learningObjective": "Theo kế hoạch được người lớn hướng dẫn.",
+      "prompt": "Em sẽ chú ý lời hướng dẫn của ai?",
+      "art": {
+        "id": "ART-FIRE-004-01",
+        "brief": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn."
+        },
+        {
+          "step": "interaction",
+          "text": "Em sẽ chú ý lời hướng dẫn của ai?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-005",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Biển chỉ dẫn ở trường",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Hành lang trường hư cấu có sơ đồ chỉ dẫn.",
+      "learningObjective": "Nhận biết biển chỉ dẫn, không suy ra đường đi thực.",
+      "prompt": "Biểu tượng nào là thông tin cần tìm hiểu cùng giáo viên?",
+      "art": {
+        "id": "ART-FIRE-005-01",
+        "brief": "Hành lang trường hư cấu có sơ đồ chỉ dẫn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Hành lang trường hư cấu có sơ đồ chỉ dẫn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Hành lang trường hư cấu có sơ đồ chỉ dẫn."
+        },
+        {
+          "step": "interaction",
+          "text": "Biểu tượng nào là thông tin cần tìm hiểu cùng giáo viên?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-006",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Lối đi bị cản trở",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp.",
+      "learningObjective": "Nhận diện trở ngại; không tự chọn đường chưa kiểm tra.",
+      "prompt": "Em cần báo thông tin gì để giáo viên chọn phương án phù hợp?",
+      "art": {
+        "id": "ART-FIRE-006-01",
+        "brief": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần báo thông tin gì để giáo viên chọn phương án phù hợp?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-007",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Khu vực cầu thang và thang máy",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Diễn tập tại trường; giáo viên xác nhận một cầu thang phù hợp, thang máy cạnh đó.",
+      "learningObjective": "Theo hướng dẫn người có trách nhiệm; không quay lại lấy đồ.",
+      "prompt": "Em theo chỉ dẫn nào trong tình huống cụ thể này?",
+      "art": {
+        "id": "ART-FIRE-007-01",
+        "brief": "Diễn tập tại trường; giáo viên xác nhận một cầu thang phù hợp, thang máy cạnh đó. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Diễn tập tại trường; giáo viên xác nhận một cầu thang phù hợp, thang máy cạnh đó."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Phần thực tập và khuyến cáo",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong buổi diễn tập, cô giáo chỉ rõ cầu thang đã được kiểm tra là lối đi của lớp. An làm gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Theo hướng dẫn của cô giáo",
+              "proposedCorrect": true,
+              "feedback": "Lối đi được xác nhận trong diễn tập; cô giáo có trách nhiệm hướng dẫn."
+            },
+            {
+              "id": "o2",
+              "label": "Tự tách nhóm để tìm đường khác",
+              "proposedCorrect": false,
+              "feedback": "Không tự chọn tuyến chưa được kiểm tra."
+            },
+            {
+              "id": "o3",
+              "label": "Quay lại lớp lấy cặp",
+              "proposedCorrect": false,
+              "feedback": "Không quay lại lấy đồ trong tình huống sơ tán."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Phần thực tập và khuyến cáo",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Diễn tập tại trường; giáo viên xác nhận một cầu thang phù hợp, thang máy cạnh đó."
+        },
+        {
+          "step": "interaction",
+          "text": "Em theo chỉ dẫn nào trong tình huống cụ thể này?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Không coi cầu thang luôn an toàn; nội dung về thang máy và khói cần nguồn chuyên biệt, chuyên gia PCCC.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-008",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Nhận diện đồ vật gây cháy",
+      "gameKind": "G06",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa.",
+      "learningObjective": "Nhận diện vật có nguy cơ cháy.",
+      "prompt": "Những vật nào cần tránh nghịch và hỏi người lớn?",
+      "art": {
+        "id": "ART-FIRE-008-01",
+        "brief": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa."
+        },
+        {
+          "step": "interaction",
+          "text": "Những vật nào cần tránh nghịch và hỏi người lớn?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-009",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Sơ đồ thoát hiểm ở trường",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Sơ đồ trường hư cấu, lối thoát được giáo viên đánh dấu, điểm tập trung.",
+      "learningObjective": "Đọc sơ đồ giả lập theo hướng dẫn.",
+      "prompt": "Em nhận ra ký hiệu và thông tin gì cần xác nhận với giáo viên?",
+      "art": {
+        "id": "ART-FIRE-009-01",
+        "brief": "Sơ đồ trường hư cấu, lối thoát được giáo viên đánh dấu, điểm tập trung. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sơ đồ trường hư cấu, lối thoát được giáo viên đánh dấu, điểm tập trung."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Phần thực tập và khuyến cáo",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Giáo viên đưa sơ đồ diễn tập của một trường hư cấu và chỉ lối đi đã kiểm tra. Khi tới điểm tập trung, em nhớ điều gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Theo hướng dẫn và không tự quay lại lấy đồ",
+              "proposedCorrect": true,
+              "feedback": "Nhà trường tổ chức sơ tán và kiểm tra an toàn."
+            },
+            {
+              "id": "o2",
+              "label": "Tự đổi đường vì muốn đến nhanh hơn",
+              "proposedCorrect": false,
+              "feedback": "Tốc độ không thay thế hướng dẫn phù hợp."
+            },
+            {
+              "id": "o3",
+              "label": "Quay lại lấy điện thoại",
+              "proposedCorrect": false,
+              "feedback": "Không quay lại khu vực sơ tán chỉ để lấy đồ."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Phần thực tập và khuyến cáo",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sơ đồ trường hư cấu, lối thoát được giáo viên đánh dấu, điểm tập trung."
+        },
+        {
+          "step": "interaction",
+          "text": "Em nhận ra ký hiệu và thông tin gì cần xác nhận với giáo viên?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Sơ đồ chỉ là hư cấu; chuyên gia kiểm tra ký hiệu và đường đi, không dùng trong công trình thật.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-010",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Tình huống báo động chung cư",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ.",
+      "learningObjective": "Nhận diện điều kiện cụ thể của công trình.",
+      "prompt": "Khi nghe báo động, em cần biết thông tin nào từ người có trách nhiệm?",
+      "art": {
+        "id": "ART-FIRE-010-01",
+        "brief": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ."
+        },
+        {
+          "step": "interaction",
+          "text": "Khi nghe báo động, em cần biết thông tin nào từ người có trách nhiệm?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-011",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Lựa chọn khi lối quen không dùng được",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn.",
+      "learningObjective": "Không coi một tuyến cố định đúng cho mọi tình huống.",
+      "prompt": "Ghép thông tin về đường bị cản và phương án đã kiểm tra.",
+      "art": {
+        "id": "ART-FIRE-011-01",
+        "brief": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép thông tin về đường bị cản và phương án đã kiểm tra."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-012",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Trao đổi kế hoạch an toàn gia đình",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định.",
+      "learningObjective": "Lập kế hoạch cùng người lớn, không thực hành một mình.",
+      "prompt": "Các câu hỏi nào cần trao đổi để hiểu kế hoạch gia đình?",
+      "art": {
+        "id": "ART-FIRE-012-01",
+        "brief": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định."
+        },
+        {
+          "step": "interaction",
+          "text": "Các câu hỏi nào cần trao đổi để hiểu kế hoạch gia đình?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-013",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Nhận diện nguy cơ điện",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường.",
+      "learningObjective": "Không tự chạm/sửa thiết bị.",
+      "prompt": "Em cần báo dấu hiệu nào cho giáo viên?",
+      "art": {
+        "id": "ART-FIRE-013-01",
+        "brief": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần báo dấu hiệu nào cho giáo viên?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-014",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Tìm điểm tập trung theo hướng dẫn",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung.",
+      "learningObjective": "Hiểu trách nhiệm điểm danh thuộc người lớn.",
+      "prompt": "Các thông tin nào cần làm theo hướng dẫn tại điểm tập trung?",
+      "art": {
+        "id": "ART-FIRE-014-01",
+        "brief": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung."
+        },
+        {
+          "step": "interaction",
+          "text": "Các thông tin nào cần làm theo hướng dẫn tại điểm tập trung?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "FIRE-015",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "fire-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Ôn tập bối cảnh thoát hiểm mới",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhà văn hóa mới có sơ đồ và người phụ trách.",
+      "learningObjective": "Chuyển giao theo bối cảnh và nguồn được duyệt.",
+      "prompt": "Em sẽ hỏi thông tin gì trước hoạt động diễn tập?",
+      "art": {
+        "id": "ART-FIRE-015-01",
+        "brief": "Nhà văn hóa mới có sơ đồ và người phụ trách. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhà văn hóa mới có sơ đồ và người phụ trách."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhà văn hóa mới có sơ đồ và người phụ trách."
+        },
+        {
+          "step": "interaction",
+          "text": "Em sẽ hỏi thông tin gì trước hoạt động diễn tập?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-001",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Ranh giới cơ thể",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Bạn An không muốn ôm khi chào hỏi; có lựa chọn vẫy tay.",
+      "learningObjective": "Tôn trọng ranh giới cá nhân trong sinh hoạt.",
+      "prompt": "An có thể nói gì để thể hiện mong muốn của mình?",
+      "art": {
+        "id": "ART-PERSONAL-001-01",
+        "brief": "Bạn An không muốn ôm khi chào hỏi; có lựa chọn vẫy tay. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bạn An không muốn ôm khi chào hỏi; có lựa chọn vẫy tay."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49, nguyên tắc ranh giới cơ thể",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Khi chào hỏi, An không muốn ôm và muốn vẫy tay. An có thể nói gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Con muốn vẫy tay chào thôi ạ",
+              "proposedCorrect": true,
+              "feedback": "Mong muốn của An cần được tôn trọng. An có thể nhờ người lớn tin cậy giúp."
+            },
+            {
+              "id": "o2",
+              "label": "Con phải ôm dù con không muốn",
+              "proposedCorrect": false,
+              "feedback": "Không nên coi một lời chào thân mật là bắt buộc."
+            },
+            {
+              "id": "o3",
+              "label": "Con không được nói mình không thích",
+              "proposedCorrect": false,
+              "feedback": "An có thể bày tỏ mong muốn của mình."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-04",
+          "locator": "Trang in 49, nguyên tắc ranh giới cơ thể",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bạn An không muốn ôm khi chào hỏi; có lựa chọn vẫy tay."
+        },
+        {
+          "step": "interaction",
+          "text": "An có thể nói gì để thể hiện mong muốn của mình?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Tình huống giao tiếp không nhạy cảm; nguồn dành cho người chăm sóc trẻ 0–8; chuyên gia duyệt ngoại lệ chăm sóc/y tế.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-002",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Cảm giác không thoải mái",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần.",
+      "learningObjective": "Nhận diện cảm xúc; không đổ lỗi.",
+      "prompt": "Nhân vật có thể tìm sự hỗ trợ như thế nào?",
+      "art": {
+        "id": "ART-PERSONAL-002-01",
+        "brief": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể tìm sự hỗ trợ như thế nào?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-003",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Quà tặng và yêu cầu đi theo",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần.",
+      "learningObjective": "Nhận ra cần hỗ trợ, không đánh giá qua vẻ ngoài.",
+      "prompt": "Nhân vật cần xác nhận điều gì với người lớn tin cậy?",
+      "art": {
+        "id": "ART-PERSONAL-003-01",
+        "brief": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật cần xác nhận điều gì với người lớn tin cậy?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-004",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Tìm người lớn tin cậy",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu.",
+      "learningObjective": "Nhận diện vai trò hỗ trợ.",
+      "prompt": "Ai có thể lắng nghe và giúp nhân vật tìm hỗ trợ?",
+      "art": {
+        "id": "ART-PERSONAL-004-01",
+        "brief": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu."
+        },
+        {
+          "step": "interaction",
+          "text": "Ai có thể lắng nghe và giúp nhân vật tìm hỗ trợ?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-005",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Bị lạc nơi đông người",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng.",
+      "learningObjective": "Cần quy trình theo bối cảnh và xác minh người hỗ trợ.",
+      "prompt": "Nhân vật có thể tìm hỗ trợ ở đâu trong bối cảnh này?",
+      "art": {
+        "id": "ART-PERSONAL-005-01",
+        "brief": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể tìm hỗ trợ ở đâu trong bối cảnh này?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-006",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Người quen yêu cầu giữ bí mật",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Người quen đề nghị giữ kín một chuyện khiến An bất an.",
+      "learningObjective": "Tìm người lớn tin cậy, không yêu cầu kể chuyện thật.",
+      "prompt": "An có thể làm gì để được lắng nghe?",
+      "art": {
+        "id": "ART-PERSONAL-006-01",
+        "brief": "Người quen đề nghị giữ kín một chuyện khiến An bất an. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Người quen đề nghị giữ kín một chuyện khiến An bất an."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49, phân biệt bí mật và bất ngờ",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một người quen yêu cầu An giữ kín một chuyện khiến An lo lắng. An có thể làm gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nói với người lớn mà An tin cậy để được giúp",
+              "proposedCorrect": true,
+              "feedback": "Chuyện khiến An bất an có thể được chia sẻ để tìm hỗ trợ."
+            },
+            {
+              "id": "o2",
+              "label": "Giữ kín vì sợ người đó không vui",
+              "proposedCorrect": false,
+              "feedback": "An không cần chịu trách nhiệm về cảm xúc của người gây áp lực."
+            },
+            {
+              "id": "o3",
+              "label": "Tự giải quyết và không tìm ai",
+              "proposedCorrect": false,
+              "feedback": "An có quyền được người lớn hỗ trợ."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-04",
+          "locator": "Trang in 49, phân biệt bí mật và bất ngờ",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Người quen đề nghị giữ kín một chuyện khiến An bất an."
+        },
+        {
+          "step": "interaction",
+          "text": "An có thể làm gì để được lắng nghe?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Nguồn cha mẹ 0–8 không bao phủ trọn lớp 3–5; cần thêm nguồn phù hợp độ tuổi và review bảo vệ trẻ. Không yêu cầu kể chuyện riêng.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-007",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Lời nói từ chối",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động.",
+      "learningObjective": "Tập câu nói trung tính, không đánh giá phản ứng thật.",
+      "prompt": "Nhân vật có thể diễn đạt lời từ chối thế nào?",
+      "art": {
+        "id": "ART-PERSONAL-007-01",
+        "brief": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể diễn đạt lời từ chối thế nào?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-008",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Khi người đầu tiên chưa lắng nghe",
+      "gameKind": "G06",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "An đã nhờ một người lớn nhưng chưa được lắng nghe.",
+      "learningObjective": "Tìm tiếp người tin cậy, không bắt trẻ chịu trách nhiệm.",
+      "prompt": "Còn những vai trò nào có thể hỗ trợ An?",
+      "art": {
+        "id": "ART-PERSONAL-008-01",
+        "brief": "An đã nhờ một người lớn nhưng chưa được lắng nghe. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "An đã nhờ một người lớn nhưng chưa được lắng nghe."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "An đã nhờ một người lớn nhưng chưa được lắng nghe."
+        },
+        {
+          "step": "interaction",
+          "text": "Còn những vai trò nào có thể hỗ trợ An?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-009",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Áp lực từ nhóm bạn",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn.",
+      "learningObjective": "Nhận diện áp lực, quyền tìm trợ giúp.",
+      "prompt": "Dấu hiệu nào cho thấy mong muốn của bạn chưa được tôn trọng?",
+      "art": {
+        "id": "ART-PERSONAL-009-01",
+        "brief": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn."
+        },
+        {
+          "step": "interaction",
+          "text": "Dấu hiệu nào cho thấy mong muốn của bạn chưa được tôn trọng?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-010",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Yêu cầu gặp riêng gây bất an",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một lời mời gặp riêng khiến nhân vật thấy lo.",
+      "learningObjective": "Tìm hỗ trợ, không mô tả hành vi xâm hại.",
+      "prompt": "Nhân vật có thể trao đổi với ai trước khi quyết định?",
+      "art": {
+        "id": "ART-PERSONAL-010-01",
+        "brief": "Một lời mời gặp riêng khiến nhân vật thấy lo. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một lời mời gặp riêng khiến nhân vật thấy lo."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một lời mời gặp riêng khiến nhân vật thấy lo."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể trao đổi với ai trước khi quyết định?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-011",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Ranh giới cá nhân trong nhóm",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhóm học sinh thảo luận các cách chào hỏi.",
+      "learningObjective": "Hiểu sự đồng thuận trong giao tiếp thông thường.",
+      "prompt": "Ghép lời nói tôn trọng với tình huống phù hợp.",
+      "art": {
+        "id": "ART-PERSONAL-011-01",
+        "brief": "Nhóm học sinh thảo luận các cách chào hỏi. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhóm học sinh thảo luận các cách chào hỏi."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhóm học sinh thảo luận các cách chào hỏi."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép lời nói tôn trọng với tình huống phù hợp."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-012",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Nhận biết thao túng bằng quà tặng",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu.",
+      "learningObjective": "Nhận biết áp lực không phụ thuộc quà tặng.",
+      "prompt": "Dấu hiệu nào cho thấy cần hỏi người lớn tin cậy?",
+      "art": {
+        "id": "ART-PERSONAL-012-01",
+        "brief": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu."
+        },
+        {
+          "step": "interaction",
+          "text": "Dấu hiệu nào cho thấy cần hỏi người lớn tin cậy?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-013",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Chọn mạng lưới người hỗ trợ",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Sơ đồ gồm giáo viên, người chăm sóc tin cậy và dịch vụ 111.",
+      "learningObjective": "Nhận biết nhiều kênh trợ giúp.",
+      "prompt": "Nhân vật có thể tìm người hoặc dịch vụ nào khi cần hỗ trợ?",
+      "art": {
+        "id": "ART-PERSONAL-013-01",
+        "brief": "Sơ đồ gồm giáo viên, người chăm sóc tin cậy và dịch vụ 111. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sơ đồ gồm giáo viên, người chăm sóc tin cậy và dịch vụ 111."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ tiếp nhận và hỗ trợ; đối chiếu VN-PERSONAL-05 mục tiêu THCS",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một nhân vật đã tìm sự giúp đỡ nhưng người đầu tiên chưa lắng nghe. Nhân vật có thể làm gì tiếp?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tìm người lớn tin cậy khác hoặc kênh hỗ trợ 111",
+              "proposedCorrect": true,
+              "feedback": "Có nhiều người và dịch vụ có thể giúp; 111 tiếp nhận thông tin bảo vệ trẻ em."
+            },
+            {
+              "id": "o2",
+              "label": "Ngừng tìm hỗ trợ vì đã hỏi một lần",
+              "proposedCorrect": false,
+              "feedback": "Người đầu tiên không lắng nghe không làm mất quyền được bảo vệ."
+            },
+            {
+              "id": "o3",
+              "label": "Chia sẻ thông tin riêng tư công khai trên mạng",
+              "proposedCorrect": false,
+              "feedback": "Nên tìm kênh hỗ trợ phù hợp thay vì công khai dữ liệu riêng tư."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ tiếp nhận và hỗ trợ; đối chiếu VN-PERSONAL-05 mục tiêu THCS",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sơ đồ gồm giáo viên, người chăm sóc tin cậy và dịch vụ 111."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể tìm người hoặc dịch vụ nào khi cần hỗ trợ?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Không gọi thử, không thu tên hay danh bạ; chuyên gia duyệt cách tiếp cận dịch vụ.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-014",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Hỗ trợ bạn tìm người lớn tin cậy",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường.",
+      "learningObjective": "Lắng nghe và kết nối người có trách nhiệm.",
+      "prompt": "Những cách hỗ trợ nào không buộc bạn kể chi tiết?",
+      "art": {
+        "id": "ART-PERSONAL-014-01",
+        "brief": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường."
+        },
+        {
+          "step": "interaction",
+          "text": "Những cách hỗ trợ nào không buộc bạn kể chi tiết?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "PERSONAL-015",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "personal-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Ôn tập tình huống ranh giới mới",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Tình huống mới về một lời đề nghị gây khó chịu.",
+      "learningObjective": "Chuyển giao ranh giới và tìm hỗ trợ.",
+      "prompt": "Nhân vật có thể nhận diện và tìm trợ giúp ra sao?",
+      "art": {
+        "id": "ART-PERSONAL-015-01",
+        "brief": "Tình huống mới về một lời đề nghị gây khó chịu. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Tình huống mới về một lời đề nghị gây khó chịu."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Tình huống mới về một lời đề nghị gây khó chịu."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể nhận diện và tìm trợ giúp ra sao?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-001",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Vạch qua đường",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Cổng trường hư cấu, vạch sang đường, đèn và người lớn; An 6 tuổi.",
+      "learningObjective": "Nhận diện nơi sang đường và người lớn dẫn dắt trẻ dưới 7.",
+      "prompt": "An cần nhận ra vị trí nào và đi cùng ai?",
+      "art": {
+        "id": "ART-ROAD-001-01",
+        "brief": "Cổng trường hư cấu, vạch sang đường, đèn và người lớn; An 6 tuổi. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Cổng trường hư cấu, vạch sang đường, đèn và người lớn; An 6 tuổi."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Điều 30 khoản 1 điểm b, khoản 2 điểm a; trang 22",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An 6 tuổi muốn qua đường ở cổng trường có vạch dành cho người đi bộ. Ai nên đi cùng An?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Người lớn dẫn An qua đường theo báo hiệu",
+              "proposedCorrect": true,
+              "feedback": "Trẻ dưới 7 tuổi cần có người lớn dẫn khi qua đường."
+            },
+            {
+              "id": "o2",
+              "label": "An đi một mình vì thấy vạch kẻ",
+              "proposedCorrect": false,
+              "feedback": "Vạch kẻ không thay thế người lớn dẫn dắt trẻ dưới 7."
+            },
+            {
+              "id": "o3",
+              "label": "An chạy theo một bạn đang qua đường",
+              "proposedCorrect": false,
+              "feedback": "Cần có người lớn dẫn và tuân thủ báo hiệu."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Điều 30 khoản 1 điểm b, khoản 2 điểm a; trang 22",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Cổng trường hư cấu, vạch sang đường, đèn và người lớn; An 6 tuổi."
+        },
+        {
+          "step": "interaction",
+          "text": "An cần nhận ra vị trí nào và đi cùng ai?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Tuổi nhân vật hư cấu, không thu tuổi thật; cần kiểm tra minh họa và tín hiệu.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-002",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Đèn tín hiệu",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ.",
+      "learningObjective": "Phân biệt tín hiệu phù hợp với người đi bộ.",
+      "prompt": "Tín hiệu nào cho thấy chưa được đi?",
+      "art": {
+        "id": "ART-ROAD-002-01",
+        "brief": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ."
+        },
+        {
+          "step": "interaction",
+          "text": "Tín hiệu nào cho thấy chưa được đi?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-003",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-early",
+      "difficulty": "L1",
+      "title": "Cổng trường đông xe",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Cổng trường có xe đang di chuyển và khu vực chờ.",
+      "learningObjective": "Nhận diện môi trường đông xe.",
+      "prompt": "Ghép khu vực được người lớn hướng dẫn với tình huống.",
+      "art": {
+        "id": "ART-ROAD-003-01",
+        "brief": "Cổng trường có xe đang di chuyển và khu vực chờ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Cổng trường có xe đang di chuyển và khu vực chờ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Cổng trường có xe đang di chuyển và khu vực chờ."
+        },
+        {
+          "step": "interaction",
+          "text": "Ghép khu vực được người lớn hướng dẫn với tình huống."
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-004",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-late",
+      "difficulty": "L1",
+      "title": "Mũ bảo hiểm",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "An được người lớn chở trên xe đạp máy; có mũ bảo hiểm và đồ chơi.",
+      "learningObjective": "Nhận diện mũ phù hợp và cài quai.",
+      "prompt": "An cần chuẩn bị trang bị nào trước khi đi?",
+      "art": {
+        "id": "ART-ROAD-004-01",
+        "brief": "An được người lớn chở trên xe đạp máy; có mũ bảo hiểm và đồ chơi. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "An được người lớn chở trên xe đạp máy; có mũ bảo hiểm và đồ chơi."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Điều 31 khoản 3; trang 23",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An được người lớn chở bằng xe đạp máy. Trước khi đi, An cần trang bị gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mũ bảo hiểm đúng quy chuẩn và cài quai đúng",
+              "proposedCorrect": true,
+              "feedback": "Quy định áp dụng cả người điều khiển và người được chở trên xe đạp máy."
+            },
+            {
+              "id": "o2",
+              "label": "Chỉ cầm mũ trên tay",
+              "proposedCorrect": false,
+              "feedback": "Cầm mũ không phải đội và cài quai."
+            },
+            {
+              "id": "o3",
+              "label": "Thay mũ bảo hiểm bằng mũ vải",
+              "proposedCorrect": false,
+              "feedback": "Mũ vải không thay thế mũ bảo hiểm theo quy chuẩn."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Điều 31 khoản 3; trang 23",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "An được người lớn chở trên xe đạp máy; có mũ bảo hiểm và đồ chơi."
+        },
+        {
+          "step": "interaction",
+          "text": "An cần chuẩn bị trang bị nào trước khi đi?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Chỉ nói xe đạp máy; không suy ra quy định người lái theo tuổi hoặc xe mô tô.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-005",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Đi bộ cùng người lớn",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng.",
+      "learningObjective": "Nhận diện không gian dành cho người đi bộ.",
+      "prompt": "Em nhận ra tuyến đi bộ nào cần thảo luận cùng người lớn?",
+      "art": {
+        "id": "ART-ROAD-005-01",
+        "brief": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng."
+        },
+        {
+          "step": "interaction",
+          "text": "Em nhận ra tuyến đi bộ nào cần thảo luận cùng người lớn?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-006",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Đi xe đưa đón",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn.",
+      "learningObjective": "Nguồn riêng về xe đưa đón cần bổ sung.",
+      "prompt": "Những thông tin nào cần nghe trước khi lên hoặc xuống xe?",
+      "art": {
+        "id": "ART-ROAD-006-01",
+        "brief": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn."
+        },
+        {
+          "step": "interaction",
+          "text": "Những thông tin nào cần nghe trước khi lên hoặc xuống xe?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-007",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Đồ vật rơi ra đường",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật.",
+      "learningObjective": "Không khuyến khích chạy ra đường lấy đồ.",
+      "prompt": "Nhân vật nên tìm sự hỗ trợ thế nào?",
+      "art": {
+        "id": "ART-ROAD-007-01",
+        "brief": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật nên tìm sự hỗ trợ thế nào?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-008",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "primary-late",
+      "difficulty": "L2",
+      "title": "Nhận diện xe đang di chuyển",
+      "gameKind": "G06",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Tranh cổng trường có xe đang chạy và xe đỗ.",
+      "learningObjective": "Quan sát từ nơi an toàn; cần kiểm duyệt hình.",
+      "prompt": "Những dấu hiệu nào cho thấy phương tiện có thể di chuyển?",
+      "art": {
+        "id": "ART-ROAD-008-01",
+        "brief": "Tranh cổng trường có xe đang chạy và xe đỗ. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Tranh cổng trường có xe đang chạy và xe đỗ."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Tranh cổng trường có xe đang chạy và xe đỗ."
+        },
+        {
+          "step": "interaction",
+          "text": "Những dấu hiệu nào cho thấy phương tiện có thể di chuyển?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-009",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Điểm mù phương tiện",
+      "gameKind": "G02",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt.",
+      "learningObjective": "Không dạy khoảng cách cụ thể khi chưa có căn cứ.",
+      "prompt": "Những vùng nào cần chuyên gia giải thích về điểm mù?",
+      "art": {
+        "id": "ART-ROAD-009-01",
+        "brief": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt."
+        },
+        {
+          "step": "interaction",
+          "text": "Những vùng nào cần chuyên gia giải thích về điểm mù?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-010",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L2",
+      "title": "Đi xe đạp qua nút giao",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "pilot-question",
+      "scene": "Nhân vật đi xe đạp tới nút giao có đèn đỏ, trước vạch dừng.",
+      "learningObjective": "Tuân thủ tín hiệu, không chạy theo bạn.",
+      "prompt": "Khi đèn đỏ và không có hiệu lệnh điều khiển khác, em chọn gì?",
+      "art": {
+        "id": "ART-ROAD-010-01",
+        "brief": "Nhân vật đi xe đạp tới nút giao có đèn đỏ, trước vạch dừng. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Nhân vật đi xe đạp tới nút giao có đèn đỏ, trước vạch dừng."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Điều 11 khoản 4 điểm c; trang 11",
+          "status": "candidate"
+        }
+      ],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Em đi xe đạp tới nút giao, còn ở trước vạch dừng. Đèn điều khiển hướng đi của em đang đỏ, không có hiệu lệnh khác. Em chọn gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Dừng lại trước vạch",
+              "proposedCorrect": true,
+              "feedback": "Tín hiệu đỏ không cho phép đi theo hướng đó."
+            },
+            {
+              "id": "o2",
+              "label": "Đi theo bạn vì đường có vẻ vắng",
+              "proposedCorrect": false,
+              "feedback": "Đường vắng không thay thế báo hiệu."
+            },
+            {
+              "id": "o3",
+              "label": "Đi tiếp vì chỉ còn một đoạn ngắn",
+              "proposedCorrect": false,
+              "feedback": "Cần tuân thủ tín hiệu tại nút giao."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Điều 11 khoản 4 điểm c; trang 11",
+          "review": "pending"
+        }
+      ],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Nhân vật đi xe đạp tới nút giao có đèn đỏ, trước vạch dừng."
+        },
+        {
+          "step": "interaction",
+          "text": "Khi đèn đỏ và không có hiệu lệnh điều khiển khác, em chọn gì?"
+        },
+        {
+          "step": "feedback",
+          "text": "Hiển thị phản hồi theo lựa chọn sau khi được chuyên gia duyệt."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Nêu rõ không có hiệu lệnh khác; chuyên gia xác nhận sơ đồ và ngữ cảnh xe đạp.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-011",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Đi đường trong mưa",
+      "gameKind": "G03",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế.",
+      "learningObjective": "Nhận diện điều kiện thời tiết ảnh hưởng an toàn.",
+      "prompt": "Những dấu hiệu nào cần cân nhắc khi chọn cách đi cùng người lớn?",
+      "art": {
+        "id": "ART-ROAD-011-01",
+        "brief": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế."
+        },
+        {
+          "step": "interaction",
+          "text": "Những dấu hiệu nào cần cân nhắc khi chọn cách đi cùng người lớn?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-012",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Quan sát khi tầm nhìn bị che",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một xe đỗ che tầm nhìn tại nơi sang đường.",
+      "learningObjective": "Không suy ra điểm mù hoặc khoảng cách cố định.",
+      "prompt": "Em cần hỏi người lớn điều gì trước khi qua đường?",
+      "art": {
+        "id": "ART-ROAD-012-01",
+        "brief": "Một xe đỗ che tầm nhìn tại nơi sang đường. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một xe đỗ che tầm nhìn tại nơi sang đường."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một xe đỗ che tầm nhìn tại nơi sang đường."
+        },
+        {
+          "step": "interaction",
+          "text": "Em cần hỏi người lớn điều gì trước khi qua đường?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-013",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Áp lực bạn bè vi phạm an toàn",
+      "gameKind": "G05",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập.",
+      "learningObjective": "Không chạy theo áp lực vi phạm.",
+      "prompt": "Nhân vật có thể lựa chọn và giải thích ra sao?",
+      "art": {
+        "id": "ART-ROAD-013-01",
+        "brief": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật có thể lựa chọn và giải thích ra sao?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-014",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Lựa chọn tuyến đường quen thuộc",
+      "gameKind": "G04",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Bản đồ tuyến quen có đoạn đường thi công.",
+      "learningObjective": "Nhận diện điều kiện thay đổi, không dùng như dẫn đường thật.",
+      "prompt": "Các thông tin nào cần kiểm tra lại với người lớn?",
+      "art": {
+        "id": "ART-ROAD-014-01",
+        "brief": "Bản đồ tuyến quen có đoạn đường thi công. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Bản đồ tuyến quen có đoạn đường thi công."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Bản đồ tuyến quen có đoạn đường thi công."
+        },
+        {
+          "step": "interaction",
+          "text": "Các thông tin nào cần kiểm tra lại với người lớn?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    },
+    {
+      "id": "ROAD-015",
+      "revision": 1,
+      "locale": "vi-VN",
+      "topic": "road-safety",
+      "grade": "lower-secondary",
+      "difficulty": "L3",
+      "title": "Ôn tập bối cảnh giao thông mới",
+      "gameKind": "G01",
+      "status": "draft",
+      "draftLevel": "storyboard",
+      "scene": "Một cổng trường khác có nhiều báo hiệu và lối đi.",
+      "learningObjective": "Chuyển giao kiến thức giao thông.",
+      "prompt": "Nhân vật cần quan sát và giải thích thông tin nào?",
+      "art": {
+        "id": "ART-ROAD-015-01",
+        "brief": "Một cổng trường khác có nhiều báo hiệu và lối đi. Minh họa 2D nguyên gốc, không ảnh trẻ thật, không thương tích, không chỉ dẫn nguy hiểm bằng chuyển động.",
+        "status": "brief_only",
+        "rights": "pending",
+        "altDraft": "Một cổng trường khác có nhiều báo hiệu và lối đi."
+      },
+      "sourceRefs": [
+        {
+          "id": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-05",
+          "locator": "Giới thiệu hiệu lực 01/07/2026",
+          "status": "candidate"
+        }
+      ],
+      "questions": [],
+      "storyboard": [
+        {
+          "step": "intro",
+          "text": "Một cổng trường khác có nhiều báo hiệu và lối đi."
+        },
+        {
+          "step": "interaction",
+          "text": "Nhân vật cần quan sát và giải thích thông tin nào?"
+        },
+        {
+          "step": "feedback",
+          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+        },
+        {
+          "step": "transfer",
+          "text": "Thảo luận cùng người lớn về một bối cảnh khác, không yêu cầu trẻ thực hiện tình huống thật."
+        }
+      ],
+      "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
+      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "review": {
+        "expert": null,
+        "pedagogy": null,
+        "rights": null
+      },
+      "releaseBlocked": true
+    }
+  ]
+}

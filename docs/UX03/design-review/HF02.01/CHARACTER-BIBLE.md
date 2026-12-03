@@ -1,7 +1,7 @@
 # HF02.01 — Character Bible (adult review candidate)
 
-**Task:** EAT-UX03-HF02.01 · Issue [#28](https://github.com/tranngochien89/em-an-toan/issues/28)  
-**Input baseline:** `6b67c0a10df7a62958ceadad9b9c2b4bbe8a3f03` (`feature/ux03-premium`)  
+**Task:** EAT-UX03-HF02.01 · Issue [#28](https://github.com/tranngochien89/em-an-toan/issues/28)
+**Input baseline:** `6b67c0a10df7a62958ceadad9b9c2b4bbe8a3f03` (`feature/ux03-premium`)
 **Status:** review-only; owner, phase, cultural suitability and rights decisions pending.
 
 ## 1. Brand and existing asset audit

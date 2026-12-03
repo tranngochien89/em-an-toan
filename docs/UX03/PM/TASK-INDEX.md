@@ -9,7 +9,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 | HF03 | Phaser Game Engine | 14 | #40–#53 | 0 |
 | HF04 | Redesign Gameplay | 12 | #54–#65 | 0 |
 | HF05 | Adventure & Role-playing | 10 | #66–#75 | 0 |
-| HF06 | Educational Content Integration | 8 | #76–#83 | 1 |
+| HF06 | Educational Content Integration | 8 | #76–#83 | 0 |
 | HF07 | Quality Assurance & Release Preview | 10 | #84–#93 | 0 |
 
 | Task | Issue | Role | Priority | State | Dependency issues | Human gate |
@@ -72,7 +72,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 | EAT-UX03-HF05.08 — Adventure Journal V2 | [#73](https://github.com/tranngochien89/em-an-toan/issues/73) | UX | P0 | WAITING_DEPENDENCY | #70, #71 | — |
 | EAT-UX03-HF05.09 — Discovery Milestones | [#74](https://github.com/tranngochien89/em-an-toan/issues/74) | GAME | P1 | WAITING_DEPENDENCY | #71 | — |
 | EAT-UX03-HF05.10 — Local Progress Management | [#75](https://github.com/tranngochien89/em-an-toan/issues/75) | PRIVACY | P0 | WAITING_DEPENDENCY | #72, #73, #74 | — |
-| EAT-UX03-HF06.01 — Tích hợp bộ đọc 60 tình huống dự thảo trong môi trường duyệt riêng | [#76](https://github.com/tranngochien89/em-an-toan/issues/76) | CONTENT | P0 | READY | — | — |
+| EAT-UX03-HF06.01 — Tích hợp bộ đọc 60 tình huống dự thảo trong môi trường duyệt riêng | [#76](https://github.com/tranngochien89/em-an-toan/issues/76) | CONTENT | P0 | REVIEW | — | — |
 | EAT-UX03-HF06.02 — Interactive Scenario Builder | [#77](https://github.com/tranngochien89/em-an-toan/issues/77) | CONTENT | P0 | WAITING_DEPENDENCY | #76, #70 | — |
 | EAT-UX03-HF06.03 — Quản lý hội thoại | [#78](https://github.com/tranngochien89/em-an-toan/issues/78) | CONTENT | P0 | WAITING_DEPENDENCY | #77, #68 | — |
 | EAT-UX03-HF06.04 — Quản lý lời dẫn tiếng Việt | [#79](https://github.com/tranngochien89/em-an-toan/issues/79) | CONTENT | P0 | WAITING_DEPENDENCY | #77 | — |

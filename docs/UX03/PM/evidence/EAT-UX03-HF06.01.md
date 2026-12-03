@@ -1,0 +1,9 @@
+# HF06.01 — Isolated local review reader
+
+Status: REVIEW. Existing 60 draft scenarios are reused without editing any question, answer, source reference or approval. Baseline `5be1151f32f298ef890b5c9d68d9de7d7c143e39` has a passing CI run 47034587715 and existing batch generation/validation. The new candidate adds a local Vietnamese index grouped by topic, exact revision links and return links. Every detail and index is regenerated and compared byte-for-byte; HTML SHA-256 and index SHA-256 are included in schema 2 review requests. Runtime and transcript are also compared to canonical generator output. No review grants, new dependencies, public routes, or learner tracking.
+
+## Windows local
+From a clean checkout with Node 24, run `npm run authoring:review:batch`, then `npm run authoring:review:check`. Open `.eat-review/batch/review-index.html` in a local browser. Generation intentionally refuses to overwrite an existing batch; archive that folder securely before generating a new one. Do not upload this folder or copy it to public, Pages, PWA, or a child device. No server is necessary. All 60 entries remain adult-only candidates. The generated 182-file batch includes 60 HTML pages, 60 runtime drafts, 60 narration draft JSON, one index and one manifest.
+
+## Verification
+Three new unit tests cover exact 60 links, grouping, local navigation, escaped titles, invalid paths, duplicate IDs, published status and incomplete bundles. Export verifier rejects nested review packet filenames in public build as well as existing draft folders and catalog checks. Existing CI generates/verifies the batch before build and validates the export. Exact candidate CI and separate reviewer acceptance remain pending; this document is not independent review or evidence of child/educational approval.

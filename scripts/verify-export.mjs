@@ -1,4 +1,4 @@
-import {readFile,stat,access} from 'node:fs/promises';
+import {readFile,stat,access,readdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -47,6 +47,8 @@ let shellBytes=0;
 for(const f of ['index.html','reader.css','reader.js','pack-core.js','content-sdk.js','sw.js'])shellBytes+=(await stat(new URL('offline/'+f,out))).size;
 assert.ok(shellBytes<=512*1024,'Offline shell budget exceeded');
 for(const p of ['content/authoring','content/drafts','.eat-review','docs/UX02','references'])await assert.rejects(access(new URL(p,out)));
+const reviewName=/(?:^|\/)(?:review-index\.html|REVIEW-REQUESTS\.json|(?:WATER|FIRE|PERSONAL|ROAD)-\d{3}@\d+\.(?:html|runtime-draft\.json|narration-draft\.json))$/i;
+for(const entry of await readdir(out,{recursive:true}))assert.ok(!reviewName.test(entry.replaceAll('\\','/')),'Draft review packet exported: '+entry);
 console.log('Offline pack and draft isolation PASS; initial linked gzip bytes '+initialBytes+'; offline shell bytes '+shellBytes+'; pack bytes '+offlineManifest.bytes+'.');
 
 const artManifest=JSON.parse(await readFile(new URL('../docs/UX02/SCENE-ART-MANIFEST.json',import.meta.url),'utf8'));

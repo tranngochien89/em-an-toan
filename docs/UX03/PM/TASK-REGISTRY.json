@@ -1087,9 +1087,17 @@
       "dependsOn": [],
       "acceptance": "Read all 60 draft IDs only in isolated adult review output; hash-bound evidence; prove not in public build.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 76,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "local-review-reader-candidate",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF06.01.md",
+          "baseline": "5be1151f32f298ef890b5c9d68d9de7d7c143e39",
+          "ci": "pending exact candidate",
+          "reviewer": "pending"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76"
     },
     {

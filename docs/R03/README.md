@@ -43,3 +43,7 @@ See [candidate notes](R03.03BCD-CANDIDATE.md). New neutral adventure preview is 
 ## R03.04 authoring
 
 [Local draft-only toolkit](R03.04-AUTHORING.md) supports validation, HTML review preview, hash-based review requests and revision copies. No draft-to-published action. Run `npm run authoring:validate`.
+
+## R03.05 offline
+
+Static export includes isolated approved-only G01 offline reader: `.../offline/index.html`. See [offline/security candidate](R03.05-OFFLINE-SECURITY.md). Current official catalog empty. No automatic download, no child cloud data.

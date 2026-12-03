@@ -1,4 +1,4 @@
-import {readFile,stat} from 'node:fs/promises';
+import {readFile,stat,access} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -31,3 +31,19 @@ assert.ok(Array.isArray(pack.scenarios)&&pack.scenarios.every(s=>s.status==='pub
 const api=JSON.parse(await readFile(new URL('../apps/api/generated/catalog.json',import.meta.url),'utf8'));
 assert.deepEqual(api,pack);
 console.log('Static export checks PASS: Pages marker, base path, '+new Set(assetRefs).size+' linked assets, manifest and matching catalogs.');
+
+const {parseScenario}=await import('../packages/content-sdk/src/index.ts');
+const {verifyPack}=await import('../apps/web/offline-reader/pack-core.js');
+const offlineManifest=JSON.parse(await readFile(new URL('offline/manifest.json',out),'utf8'));
+const offline=await verifyPack(await readFile(new URL('offline/catalog.json',out),'utf8'),offlineManifest,parseScenario);
+assert.deepEqual(offline.scenarios,pack.scenarios.filter(s=>s.gameKind==='G01'));
+assert.equal(offlineManifest.excludedCount,pack.scenarios.length-offline.scenarios.length);
+const {gzipSync}=await import('node:zlib');
+let initialBytes=gzipSync(html).length;
+for(const ref of new Set(assetRefs)){const url=new URL(ref,baseUrl);initialBytes+=gzipSync(await readFile(resolve(root,decodeURIComponent(url.pathname.slice(base.length+1))))).length}
+assert.ok(initialBytes<=2*1024*1024,'Initial compressed asset budget exceeded');
+let shellBytes=0;
+for(const f of ['index.html','reader.css','reader.js','pack-core.js','content-sdk.js','sw.js'])shellBytes+=(await stat(new URL('offline/'+f,out))).size;
+assert.ok(shellBytes<=512*1024,'Offline shell budget exceeded');
+for(const p of ['content/authoring','content/drafts','.eat-review'])await assert.rejects(access(new URL(p,out)));
+console.log('Offline pack and draft isolation PASS; initial linked gzip bytes '+initialBytes+'; offline shell bytes '+shellBytes+'; pack bytes '+offlineManifest.bytes+'.');

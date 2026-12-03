@@ -21,3 +21,7 @@ Three new unit tests cover exact 60 links, grouping, local navigation, escaped t
 ## Remaining reviewer gate
 
 HF06.01 stays REVIEW, not VERIFIED. A separate authorized reviewer must inspect the exact candidate and reproduce the isolated reader checks (including opening the local index, following the 60 revision-specific links, and verifying the public export boundary). Record the reviewer, SHA, results and discrepancies in issue #76. No task dependent on HF06.01 may be promoted solely from this CI success. The visual audit HF01.01 is also awaiting separate acceptance; there is no additional READY task in the registry at this point. This documentation-only update records existing evidence rather than changing app code or asserting independent review.
+
+## PM-HOTFIX — owner authorization 2026-12-03
+
+Status now **PROVISIONAL_PASS**, not VERIFIED. The owner approved technical dependency continuation and phase-batched review. The evidence above is retained unchanged. Any earlier statement that a separate reviewer must accept before a dependent technical task can begin is superseded by [execution policy](../EXECUTION-POLICY.md). No final acceptance, human gate, educational approval, rights clearance or publication is implied. Phase review remains pending.

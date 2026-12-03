@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "project": "EAT-UX03",
   "masterIssue": 17,
   "baseline": "de63a6c46b6bb71836d5efa7417735aea2c1d65e",
@@ -19,7 +19,7 @@
       "dependsOn": [],
       "acceptance": "Inspect exact CI visual artifact across screens and viewports; annotate severity, screenshot references and baseline gaps.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 18,
       "evidence": [
         {
@@ -71,7 +71,16 @@
           "reviewer": "pending"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18",
+      "provisionalAcceptance": {
+        "candidate": "01f716d02e9268c1b2c2401fbb5ebbc0037b6546",
+        "ciRun": 47064172543,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+        "scope": "Original exact baseline artifact: 30 screenshots inspected and documented; later source/metadata reconciliation and documentation HEAD CI PASS. Not a pixel-diff, physical-device test or visual freeze.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF01.02",
@@ -85,7 +94,7 @@
       ],
       "acceptance": "15 separately rendered image files with correct Vietnamese, no baked unsafe instructions; reviewer records discrepancies.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 19,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19"
@@ -102,7 +111,7 @@
       ],
       "acceptance": "15 landscape layout contracts; full scene, safe viewport and controls, no overlapping hotspots.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 20,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/20"
@@ -136,7 +145,7 @@
       ],
       "acceptance": "Original scalable logo, usage rules, palette and contrast; no third-party branding.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 22,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22"
@@ -1125,7 +1134,7 @@
       "dependsOn": [],
       "acceptance": "Read all 60 draft IDs only in isolated adult review output; hash-bound evidence; prove not in public build.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 76,
       "evidence": [
         {
@@ -1149,7 +1158,16 @@
           }
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76",
+      "provisionalAcceptance": {
+        "candidate": "1a3501e4109bb6b558ee39236591d9511a2da55f",
+        "ciRun": 47038618906,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF06.01.md",
+        "scope": "Exact candidate CI: 60 linked draft IDs, 182 local files, regeneration/hashes and public-export boundary checks PASS. Independent manual reader review pending; no educational approval.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF06.02",
@@ -1469,6 +1487,54 @@
     "uniqueTaskIds": 76,
     "dependencyGraph": "acyclic",
     "actualAgentSessions": 0,
-    "verifiedCompleted": 0
+    "verifiedCompleted": 0,
+    "provisionalPassed": 2,
+    "phaseReviewsAccepted": 0
+  },
+  "executionPolicy": {
+    "id": "EAT-UX03-PM-HOTFIX",
+    "version": 2,
+    "ownerAuthorizedOn": "2026-12-03",
+    "technicalDependencyStatuses": [
+      "PROVISIONAL_PASS",
+      "VERIFIED"
+    ],
+    "protectedDependencyStatuses": [
+      "VERIFIED"
+    ],
+    "reviewMode": "phase-batch",
+    "publicationAllowed": false,
+    "requireEvidence": true,
+    "notes": "Owner explicitly authorized technical provisional acceptance and phase-batched review. External gates remain unchanged. This is not independent review, content approval, visual freeze or release authorization."
+  },
+  "phaseReviews": {
+    "HF01": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF02": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF03": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF04": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF05": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF06": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF07": {
+      "status": "PENDING",
+      "evidence": []
+    }
   }
 }

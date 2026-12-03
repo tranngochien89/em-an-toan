@@ -54,3 +54,7 @@ The earlier reported baseline SHA-256 matches GitHub metadata. The current ZIP d
 4. Record actual reviewer identity, independent role, reviewed baseline/current SHAs, ZIP hashes, discrepancies and explicit acceptance or rejection on #18. Leave REVIEW if any required evidence is missing. HF01.02 remains WAITING_DEPENDENCY until the authorized acceptance or an explicitly approved dependency-policy change. Design freeze, safety, content, rights and deployment gates stay unchanged.
 
 No independent reviewer was invoked or fabricated. These preflight checks are reproducible source/metadata checks only. No runtime or release changes.
+
+## PM-HOTFIX — owner authorization 2026-12-03
+
+Status now **PROVISIONAL_PASS**, not VERIFIED. The owner approved technical dependency continuation and phase-batched review. The evidence above is retained unchanged. Any earlier statement that a separate reviewer must accept before a dependent technical task can begin is superseded by [execution policy](../EXECUTION-POLICY.md). No final acceptance, human gate, educational approval, rights clearance or publication is implied. Phase review remains pending.

@@ -1,24 +1,24 @@
-# UX03 task index
+# UX03 task index — PM-HOTFIX
 
-Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 unique open issues reconciled from GitHub; acyclic dependency graph verified. Actual independent agent sessions: 0; verified task completions: 0 (new backlog, not prior baseline metrics).
+Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). Owner-authorized provisional technical acceptance and phase-batched review. 76 task IDs; 2 provisional, 3 READY, 71 waiting; 0 VERIFIED; 0 independent agent sessions. All seven external gates retained. See [execution policy](EXECUTION-POLICY.md). Counts are registry state, not release readiness.
 
-| Phase | Scope | Tasks | Issue range | READY |
-|---|---|---:|---|---:|
-| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 0 |
-| HF02 | Professional Game Asset Production | 12 | #28–#39 | 0 |
-| HF03 | Phaser Game Engine | 14 | #40–#53 | 0 |
-| HF04 | Redesign Gameplay | 12 | #54–#65 | 0 |
-| HF05 | Adventure & Role-playing | 10 | #66–#75 | 0 |
-| HF06 | Educational Content Integration | 8 | #76–#83 | 0 |
-| HF07 | Quality Assurance & Release Preview | 10 | #84–#93 | 0 |
+| Phase | Scope | Tasks | Issues | Provisional | Verified | Ready |
+|---|---|---:|---|---:|---:|---:|
+| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 1 | 0 | 3 |
+| HF02 | Professional Game Asset Production | 12 | #28–#39 | 0 | 0 | 0 |
+| HF03 | Phaser Game Engine | 14 | #40–#53 | 0 | 0 | 0 |
+| HF04 | Redesign Gameplay | 12 | #54–#65 | 0 | 0 | 0 |
+| HF05 | Adventure & Role-playing | 10 | #66–#75 | 0 | 0 | 0 |
+| HF06 | Educational Content Integration | 8 | #76–#83 | 1 | 0 | 0 |
+| HF07 | Quality Assurance & Release Preview | 10 | #84–#93 | 0 | 0 | 0 |
 
 | Task | Issue | Role | Priority | State | Dependency issues | Human gate |
 |---|---|---|---|---|---|---|
-| EAT-UX03-HF01.01 — Visual Audit 15 màn hình hiện tại | [#18](https://github.com/tranngochien89/em-an-toan/issues/18) | QA | P0 | REVIEW | — | — |
-| EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | WAITING_DEPENDENCY | #18 | — |
-| EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | WAITING_DEPENDENCY | #18 | — |
+| EAT-UX03-HF01.01 — Visual Audit 15 màn hình hiện tại | [#18](https://github.com/tranngochien89/em-an-toan/issues/18) | QA | P0 | PROVISIONAL_PASS | — | — |
+| EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | READY | #18 | — |
+| EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | READY | #18 | — |
 | EAT-UX03-HF01.04 — Thiết kế portrait dành riêng cho mobile | [#21](https://github.com/tranngochien89/em-an-toan/issues/21) | UX | P0 | WAITING_DEPENDENCY | #20 | — |
-| EAT-UX03-HF01.05 — Chuẩn hóa logo và nhận diện game | [#22](https://github.com/tranngochien89/em-an-toan/issues/22) | ART | P0 | WAITING_DEPENDENCY | #18 | — |
+| EAT-UX03-HF01.05 — Chuẩn hóa logo và nhận diện game | [#22](https://github.com/tranngochien89/em-an-toan/issues/22) | ART | P0 | READY | #18 | — |
 | EAT-UX03-HF01.06 — Game HUD Design | [#23](https://github.com/tranngochien89/em-an-toan/issues/23) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
 | EAT-UX03-HF01.07 — Dialogue & Storytelling UI | [#24](https://github.com/tranngochien89/em-an-toan/issues/24) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
 | EAT-UX03-HF01.08 — Navigation & Transition Design | [#25](https://github.com/tranngochien89/em-an-toan/issues/25) | UX | P1 | WAITING_DEPENDENCY | #21, #23 | — |
@@ -72,7 +72,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 | EAT-UX03-HF05.08 — Adventure Journal V2 | [#73](https://github.com/tranngochien89/em-an-toan/issues/73) | UX | P0 | WAITING_DEPENDENCY | #70, #71 | — |
 | EAT-UX03-HF05.09 — Discovery Milestones | [#74](https://github.com/tranngochien89/em-an-toan/issues/74) | GAME | P1 | WAITING_DEPENDENCY | #71 | — |
 | EAT-UX03-HF05.10 — Local Progress Management | [#75](https://github.com/tranngochien89/em-an-toan/issues/75) | PRIVACY | P0 | WAITING_DEPENDENCY | #72, #73, #74 | — |
-| EAT-UX03-HF06.01 — Tích hợp bộ đọc 60 tình huống dự thảo trong môi trường duyệt riêng | [#76](https://github.com/tranngochien89/em-an-toan/issues/76) | CONTENT | P0 | REVIEW | — | — |
+| EAT-UX03-HF06.01 — Tích hợp bộ đọc 60 tình huống dự thảo trong môi trường duyệt riêng | [#76](https://github.com/tranngochien89/em-an-toan/issues/76) | CONTENT | P0 | PROVISIONAL_PASS | — | — |
 | EAT-UX03-HF06.02 — Interactive Scenario Builder | [#77](https://github.com/tranngochien89/em-an-toan/issues/77) | CONTENT | P0 | WAITING_DEPENDENCY | #76, #70 | — |
 | EAT-UX03-HF06.03 — Quản lý hội thoại | [#78](https://github.com/tranngochien89/em-an-toan/issues/78) | CONTENT | P0 | WAITING_DEPENDENCY | #77, #68 | — |
 | EAT-UX03-HF06.04 — Quản lý lời dẫn tiếng Việt | [#79](https://github.com/tranngochien89/em-an-toan/issues/79) | CONTENT | P0 | WAITING_DEPENDENCY | #77 | — |
@@ -90,5 +90,3 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 | EAT-UX03-HF07.08 — Asset Rights Audit | [#91](https://github.com/tranngochien89/em-an-toan/issues/91) | EDU | P0 | WAITING_DEPENDENCY | #39 | Required |
 | EAT-UX03-HF07.09 — Game Showcase hoàn chỉnh | [#92](https://github.com/tranngochien89/em-an-toan/issues/92) | UX | P0 | WAITING_DEPENDENCY | #85, #86, #89, #90 | — |
 | EAT-UX03-HF07.10 — Merge & Deployment Preview | [#93](https://github.com/tranngochien89/em-an-toan/issues/93) | RELEASE | P0 | WAITING_DEPENDENCY | #84, #85, #86, #87, #88, #89, #90, #91, #92 | Required |
-
-See [agent handoff](AGENT-HANDOFF.md) for execution and evidence rules. Owner/independent reviewer decisions, actual device checks and rights/content approval must not be fabricated. No automatic deployment.

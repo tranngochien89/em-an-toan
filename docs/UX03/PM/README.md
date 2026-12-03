@@ -1,5 +1,5 @@
 # UX03 — execution governance
 
-[Master task registry](TASK-REGISTRY.json) · [Task/issue index](TASK-INDEX.md) · [Agent handoff](AGENT-HANDOFF.md) · [Master issue #17](https://github.com/tranngochien89/em-an-toan/issues/17)
+[Master task registry](TASK-REGISTRY.json) · [Task index](TASK-INDEX.md) · [Agent handoff](AGENT-HANDOFF.md) · [Execution policy](EXECUTION-POLICY.md) · [Master issue #17](https://github.com/tranngochien89/em-an-toan/issues/17)
 
-76 unique open task issues, seven phases, 12 roles and acyclic dependencies. Two REVIEW tasks (visual audit and isolated review index submitted), 74 awaiting dependencies (seven have additional human gates). Actual independent agent sessions: zero. No task completion claimed from role assignment. No main/Pages changes.
+PM-HOTFIX v2, authorized 2026-12-03. 76 tasks, seven phases, 12 role categories. Two PROVISIONAL_PASS, three READY, 71 WAITING_DEPENDENCY; zero VERIFIED, zero independent agent sessions. Seven external gates unchanged. Run `npm run ux03:queue` to inspect actual eligible work. No main/Pages changes. Older schema-1 local runner must be updated before use; it is not integrated in this repository.

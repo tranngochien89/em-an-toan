@@ -1,0 +1,607 @@
+{
+  "version": 1,
+  "status": "draft",
+  "scope": "concept art only; no instructional asset approval",
+  "assets": [
+    {
+      "id": "ART-WATER-001-01",
+      "scenarioId": "WATER-001",
+      "revision": 1,
+      "path": "art-drafts/WATER-001.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bờ ao cạnh nhà văn hóa, biển cảnh báo hiện rõ, nhân vật đứng trên đường khô."
+    },
+    {
+      "id": "ART-WATER-002-01",
+      "scenarioId": "WATER-002",
+      "revision": 1,
+      "path": "art-drafts/WATER-002.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước."
+    },
+    {
+      "id": "ART-WATER-003-01",
+      "scenarioId": "WATER-003",
+      "revision": 1,
+      "path": "art-drafts/WATER-003.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực."
+    },
+    {
+      "id": "ART-WATER-004-01",
+      "scenarioId": "WATER-004",
+      "revision": 1,
+      "path": "art-drafts/WATER-004.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô."
+    },
+    {
+      "id": "ART-WATER-005-01",
+      "scenarioId": "WATER-005",
+      "revision": 1,
+      "path": "art-drafts/WATER-005.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ."
+    },
+    {
+      "id": "ART-WATER-006-01",
+      "scenarioId": "WATER-006",
+      "revision": 1,
+      "path": "art-drafts/WATER-006.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ."
+    },
+    {
+      "id": "ART-WATER-007-01",
+      "scenarioId": "WATER-007",
+      "revision": 1,
+      "path": "art-drafts/WATER-007.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bạn ở dưới nước cần trợ giúp; nhân vật đứng cách xa mép bờ."
+    },
+    {
+      "id": "ART-WATER-008-01",
+      "scenarioId": "WATER-008",
+      "revision": 1,
+      "path": "art-drafts/WATER-008.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Ở công viên ven sông có người chăm sóc và nhân viên trực."
+    },
+    {
+      "id": "ART-WATER-009-01",
+      "scenarioId": "WATER-009",
+      "revision": 1,
+      "path": "art-drafts/WATER-009.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhóm bạn rủ bơi ở kênh vắng; biển cảnh báo xuất hiện."
+    },
+    {
+      "id": "ART-WATER-010-01",
+      "scenarioId": "WATER-010",
+      "revision": 1,
+      "path": "art-drafts/WATER-010.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh."
+    },
+    {
+      "id": "ART-WATER-011-01",
+      "scenarioId": "WATER-011",
+      "revision": 1,
+      "path": "art-drafts/WATER-011.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển."
+    },
+    {
+      "id": "ART-WATER-012-01",
+      "scenarioId": "WATER-012",
+      "revision": 1,
+      "path": "art-drafts/WATER-012.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô."
+    },
+    {
+      "id": "ART-WATER-013-01",
+      "scenarioId": "WATER-013",
+      "revision": 1,
+      "path": "art-drafts/WATER-013.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng."
+    },
+    {
+      "id": "ART-WATER-014-01",
+      "scenarioId": "WATER-014",
+      "revision": 1,
+      "path": "art-drafts/WATER-014.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Hai bạn kể lại sự cố giả định từ vị trí an toàn."
+    },
+    {
+      "id": "ART-WATER-015-01",
+      "scenarioId": "WATER-015",
+      "revision": 1,
+      "path": "art-drafts/WATER-015.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân."
+    },
+    {
+      "id": "ART-FIRE-001-01",
+      "scenarioId": "FIRE-001",
+      "revision": 1,
+      "path": "art-drafts/FIRE-001.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Lớp học minh họa có dấu hiệu khói ở ngoài hành lang; giáo viên ở lớp."
+    },
+    {
+      "id": "ART-FIRE-002-01",
+      "scenarioId": "FIRE-002",
+      "revision": 1,
+      "path": "art-drafts/FIRE-002.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Căn bếp hư cấu có diêm, bếp và người chăm sóc."
+    },
+    {
+      "id": "ART-FIRE-003-01",
+      "scenarioId": "FIRE-003",
+      "revision": 1,
+      "path": "art-drafts/FIRE-003.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn."
+    },
+    {
+      "id": "ART-FIRE-004-01",
+      "scenarioId": "FIRE-004",
+      "revision": 1,
+      "path": "art-drafts/FIRE-004.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn."
+    },
+    {
+      "id": "ART-FIRE-005-01",
+      "scenarioId": "FIRE-005",
+      "revision": 1,
+      "path": "art-drafts/FIRE-005.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Hành lang trường hư cấu có sơ đồ chỉ dẫn."
+    },
+    {
+      "id": "ART-FIRE-006-01",
+      "scenarioId": "FIRE-006",
+      "revision": 1,
+      "path": "art-drafts/FIRE-006.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp."
+    },
+    {
+      "id": "ART-FIRE-007-01",
+      "scenarioId": "FIRE-007",
+      "revision": 1,
+      "path": "art-drafts/FIRE-007.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Diễn tập tại trường; giáo viên xác nhận một cầu thang phù hợp, thang máy cạnh đó."
+    },
+    {
+      "id": "ART-FIRE-008-01",
+      "scenarioId": "FIRE-008",
+      "revision": 1,
+      "path": "art-drafts/FIRE-008.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa."
+    },
+    {
+      "id": "ART-FIRE-009-01",
+      "scenarioId": "FIRE-009",
+      "revision": 1,
+      "path": "art-drafts/FIRE-009.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sơ đồ trường hư cấu, lối thoát được giáo viên đánh dấu, điểm tập trung."
+    },
+    {
+      "id": "ART-FIRE-010-01",
+      "scenarioId": "FIRE-010",
+      "revision": 1,
+      "path": "art-drafts/FIRE-010.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ."
+    },
+    {
+      "id": "ART-FIRE-011-01",
+      "scenarioId": "FIRE-011",
+      "revision": 1,
+      "path": "art-drafts/FIRE-011.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn."
+    },
+    {
+      "id": "ART-FIRE-012-01",
+      "scenarioId": "FIRE-012",
+      "revision": 1,
+      "path": "art-drafts/FIRE-012.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định."
+    },
+    {
+      "id": "ART-FIRE-013-01",
+      "scenarioId": "FIRE-013",
+      "revision": 1,
+      "path": "art-drafts/FIRE-013.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường."
+    },
+    {
+      "id": "ART-FIRE-014-01",
+      "scenarioId": "FIRE-014",
+      "revision": 1,
+      "path": "art-drafts/FIRE-014.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung."
+    },
+    {
+      "id": "ART-FIRE-015-01",
+      "scenarioId": "FIRE-015",
+      "revision": 1,
+      "path": "art-drafts/FIRE-015.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhà văn hóa mới có sơ đồ và người phụ trách."
+    },
+    {
+      "id": "ART-PERSONAL-001-01",
+      "scenarioId": "PERSONAL-001",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-001.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bạn An không muốn ôm khi chào hỏi; có lựa chọn vẫy tay."
+    },
+    {
+      "id": "ART-PERSONAL-002-01",
+      "scenarioId": "PERSONAL-002",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-002.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần."
+    },
+    {
+      "id": "ART-PERSONAL-003-01",
+      "scenarioId": "PERSONAL-003",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-003.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần."
+    },
+    {
+      "id": "ART-PERSONAL-004-01",
+      "scenarioId": "PERSONAL-004",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-004.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu."
+    },
+    {
+      "id": "ART-PERSONAL-005-01",
+      "scenarioId": "PERSONAL-005",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-005.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng."
+    },
+    {
+      "id": "ART-PERSONAL-006-01",
+      "scenarioId": "PERSONAL-006",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-006.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Người quen đề nghị giữ kín một chuyện khiến An bất an."
+    },
+    {
+      "id": "ART-PERSONAL-007-01",
+      "scenarioId": "PERSONAL-007",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-007.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động."
+    },
+    {
+      "id": "ART-PERSONAL-008-01",
+      "scenarioId": "PERSONAL-008",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-008.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "An đã nhờ một người lớn nhưng chưa được lắng nghe."
+    },
+    {
+      "id": "ART-PERSONAL-009-01",
+      "scenarioId": "PERSONAL-009",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-009.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn."
+    },
+    {
+      "id": "ART-PERSONAL-010-01",
+      "scenarioId": "PERSONAL-010",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-010.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một lời mời gặp riêng khiến nhân vật thấy lo."
+    },
+    {
+      "id": "ART-PERSONAL-011-01",
+      "scenarioId": "PERSONAL-011",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-011.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhóm học sinh thảo luận các cách chào hỏi."
+    },
+    {
+      "id": "ART-PERSONAL-012-01",
+      "scenarioId": "PERSONAL-012",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-012.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu."
+    },
+    {
+      "id": "ART-PERSONAL-013-01",
+      "scenarioId": "PERSONAL-013",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-013.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sơ đồ gồm giáo viên, người chăm sóc tin cậy và dịch vụ 111."
+    },
+    {
+      "id": "ART-PERSONAL-014-01",
+      "scenarioId": "PERSONAL-014",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-014.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường."
+    },
+    {
+      "id": "ART-PERSONAL-015-01",
+      "scenarioId": "PERSONAL-015",
+      "revision": 1,
+      "path": "art-drafts/PERSONAL-015.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Tình huống mới về một lời đề nghị gây khó chịu."
+    },
+    {
+      "id": "ART-ROAD-001-01",
+      "scenarioId": "ROAD-001",
+      "revision": 1,
+      "path": "art-drafts/ROAD-001.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Cổng trường hư cấu, vạch sang đường, đèn và người lớn; An 6 tuổi."
+    },
+    {
+      "id": "ART-ROAD-002-01",
+      "scenarioId": "ROAD-002",
+      "revision": 1,
+      "path": "art-drafts/ROAD-002.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ."
+    },
+    {
+      "id": "ART-ROAD-003-01",
+      "scenarioId": "ROAD-003",
+      "revision": 1,
+      "path": "art-drafts/ROAD-003.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Cổng trường có xe đang di chuyển và khu vực chờ."
+    },
+    {
+      "id": "ART-ROAD-004-01",
+      "scenarioId": "ROAD-004",
+      "revision": 1,
+      "path": "art-drafts/ROAD-004.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "An được người lớn chở trên xe đạp máy; có mũ bảo hiểm và đồ chơi."
+    },
+    {
+      "id": "ART-ROAD-005-01",
+      "scenarioId": "ROAD-005",
+      "revision": 1,
+      "path": "art-drafts/ROAD-005.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng."
+    },
+    {
+      "id": "ART-ROAD-006-01",
+      "scenarioId": "ROAD-006",
+      "revision": 1,
+      "path": "art-drafts/ROAD-006.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn."
+    },
+    {
+      "id": "ART-ROAD-007-01",
+      "scenarioId": "ROAD-007",
+      "revision": 1,
+      "path": "art-drafts/ROAD-007.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật."
+    },
+    {
+      "id": "ART-ROAD-008-01",
+      "scenarioId": "ROAD-008",
+      "revision": 1,
+      "path": "art-drafts/ROAD-008.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Tranh cổng trường có xe đang chạy và xe đỗ."
+    },
+    {
+      "id": "ART-ROAD-009-01",
+      "scenarioId": "ROAD-009",
+      "revision": 1,
+      "path": "art-drafts/ROAD-009.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt."
+    },
+    {
+      "id": "ART-ROAD-010-01",
+      "scenarioId": "ROAD-010",
+      "revision": 1,
+      "path": "art-drafts/ROAD-010.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Nhân vật đi xe đạp tới nút giao có đèn đỏ, trước vạch dừng."
+    },
+    {
+      "id": "ART-ROAD-011-01",
+      "scenarioId": "ROAD-011",
+      "revision": 1,
+      "path": "art-drafts/ROAD-011.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế."
+    },
+    {
+      "id": "ART-ROAD-012-01",
+      "scenarioId": "ROAD-012",
+      "revision": 1,
+      "path": "art-drafts/ROAD-012.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một xe đỗ che tầm nhìn tại nơi sang đường."
+    },
+    {
+      "id": "ART-ROAD-013-01",
+      "scenarioId": "ROAD-013",
+      "revision": 1,
+      "path": "art-drafts/ROAD-013.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập."
+    },
+    {
+      "id": "ART-ROAD-014-01",
+      "scenarioId": "ROAD-014",
+      "revision": 1,
+      "path": "art-drafts/ROAD-014.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Bản đồ tuyến quen có đoạn đường thi công."
+    },
+    {
+      "id": "ART-ROAD-015-01",
+      "scenarioId": "ROAD-015",
+      "revision": 1,
+      "path": "art-drafts/ROAD-015.svg",
+      "provenance": "Original procedural vector concept created for this project",
+      "rights": "pending_owner_review",
+      "review": "pending",
+      "altDraft": "Một cổng trường khác có nhiều báo hiệu và lối đi."
+    }
+  ]
+}

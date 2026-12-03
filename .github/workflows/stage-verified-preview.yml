@@ -1,76 +1,35 @@
-name: Stage exact verified adult technical preview
+name: Verify live adult technical preview
 on:
   push:
     branches: ['deploy/eat-preview-20261203']
 permissions:
-  contents: write
-  actions: read
-concurrency:
-  group: eat-preview-stage-20261203
-  cancel-in-progress: false
+  contents: read
 jobs:
-  stage:
+  smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: 'deploy/eat-preview-pages-stage-20261203'
-          fetch-depth: 1
-      - name: Verify accepted CI and download exact artifact
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Compare seven public Pages responses to exact deployed artifact
         shell: bash
         run: |
-          set -euo pipefail
-          test "$(git rev-parse HEAD)" = "0cdc6110f05ba3f41509f3038dacee4c70cd7324"
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47011902959" > "$RUNNER_TEMP/eat-run.json"
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15674776578" > "$RUNNER_TEMP/eat-artifact.json"
           python - <<'PY'
-          import json, os
-          from pathlib import Path
-          p=Path(os.environ["RUNNER_TEMP"])
-          r=json.loads((p/"eat-run.json").read_text())
-          a=json.loads((p/"eat-artifact.json").read_text())
-          assert r["head_sha"]=="77a74d2170e9cb39fbe0d9e6596eb0370da6c9e1" and r["status"]=="completed" and r["conclusion"]=="success"
-          assert a["id"]==15674776578 and a["name"]=="r03-pages-candidate" and not a["expired"]
-          assert a["workflow_run"]["id"]==47011902959 and a["workflow_run"]["head_sha"]=="77a74d2170e9cb39fbe0d9e6596eb0370da6c9e1"
-          assert a["digest"]=="sha256:efe98a2b09aabb28a1904c724d029f6f9cefe5af46d061d30b4873780153140c"
+          import hashlib,json,time,urllib.request
+          root="https://tranngochien89.github.io/em-an-toan/"
+          files=[["","cd8d2ae815a70cfe0c367bda2bed56adedbbce2fd4beb94b48e43f68a64362ac"],["offline/catalog.json","94fe372f50f2bc42def7d865ff2b9cb22b83f19784ed0062dec3484d9a21171e"],["offline/manifest.json","8749737ebcd9b00b218b8a9be6d4f78b18389ba940c7253d5a5a219d502b47b7"],["manifest.webmanifest","e470b061b4674389db3a49b3c5874859fca2bbd290562e86e6cd83cf8db28dfd"],["offline/index.html","eea4811ff587faf0765db8f306fd2353d72951044245ad11ab4727efc11a4f9c"],["_next/static/chunks/1tqo5em-w69n8.css","0e56b0eb78708179a6d47a19127094fc4d6bdcce8ac0072393a6cd3adb135cff"],["_next/static/chunks/39_j1bdzreq0m.js","a0cb7a4a53fbd01da1ea4c537d56e06ebcef9d3fdd6e79cb7b24809c70b41f82"]]
+          for path,expected in files:
+              for attempt in range(4):
+                  try:
+                      req=urllib.request.Request(root+path+"?eat-preview=77a74d2-"+str(attempt),headers={"Cache-Control":"no-cache","User-Agent":"EAT-preview-smoke/1.0"})
+                      with urllib.request.urlopen(req,timeout=12) as r:
+                          assert r.status==200
+                          assert r.url.startswith(root)
+                          data=r.read(3000000)
+                      assert hashlib.sha256(data).hexdigest()==expected, "Live digest mismatch"
+                      if path=="offline/catalog.json":
+                          assert json.loads(data)=={"schemaVersion":1,"scenarios":[]}
+                      print("HTTP 200 + SHA256 PASS:",path or "/",flush=True)
+                      break
+                  except Exception:
+                      if attempt==3: raise
+                      time.sleep(4)
           PY
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/15674776578/zip" > "$RUNNER_TEMP/eat-preview.zip"
-          echo "efe98a2b09aabb28a1904c724d029f6f9cefe5af46d061d30b4873780153140c  $RUNNER_TEMP/eat-preview.zip" | sha256sum --check
-      - name: Validate and stage artifact without modifying pages or main
-        shell: bash
-        run: |
-          set -euo pipefail
-          git rm -r --ignore-unmatch .
-          python - <<'PY'
-          import hashlib,json,os,stat,zipfile
-          from pathlib import Path,PurePosixPath
-          root=Path.cwd()
-          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"])/"eat-preview.zip") as z:
-              names=z.namelist()
-              assert len(names)==37 and len(set(names))==37
-              for info in z.infolist():
-                  p=PurePosixPath(info.filename)
-                  assert not p.is_absolute() and ".." not in p.parts and "\\" not in info.filename
-                  assert not any(part.startswith(".") for part in p.parts) or p.as_posix()==".nojekyll"
-                  assert not stat.S_ISLNK(info.external_attr >> 16)
-                  assert not any(part in {"content","node_modules","apps","packages","docs","src"} for part in p.parts)
-              assert json.loads(z.read("offline/catalog.json"))=={"schemaVersion":1,"scenarios":[]}
-              m=json.loads(z.read("offline/manifest.json"))
-              assert m["scenarioCount"]==0 and m["sha256"]==hashlib.sha256(z.read("offline/catalog.json")).hexdigest()
-              h=z.read("index.html").decode()
-              assert "noindex" in h and "/em-an-toan/_next/" in h and "Bản duyệt kỹ thuật" in h and "Dành cho người lớn" in h
-              assert ".nojekyll" in names
-              z.extractall(root)
-          PY
-          git -c core.autocrlf=false add -f --all
-          test "$(git write-tree)" = "ff24659e16cb87891097ffe423368b6f5e9b4a2d"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "deploy: adult technical preview 77a74d2 (exact verified artifact)"
-          test "$(git rev-parse HEAD^{tree})" = "ff24659e16cb87891097ffe423368b6f5e9b4a2d"
-          git push origin HEAD:refs/heads/deploy/eat-preview-pages-stage-20261203
-          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
-          echo "STAGED_TREE=$(git rev-parse HEAD^{tree})"

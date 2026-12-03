@@ -1,0 +1,70 @@
+{
+  "taskId": "EAT-UX03-HF02.01",
+  "reviewOnly": true,
+  "browser": "Chromium 159.0.8154.6",
+  "viewportWidths": [
+    360,
+    390,
+    768,
+    1440
+  ],
+  "checks": [
+    {
+      "name": "review title",
+      "result": "PASS",
+      "detail": "HF02.01 · Character Bible · Review nội bộ"
+    },
+    {
+      "name": "four roster cards",
+      "result": "PASS",
+      "detail": "4"
+    },
+    {
+      "name": "all four SVGs load at authored dimensions",
+      "result": "PASS",
+      "detail": "[{\"alt\":\"Bốn góc nhìn turnaround của Bạn Sao: phía trước, góc ba phần tư, nghiêng bên và phía sau.\",\"loaded\":true,\"w\":1540,\"h\":800},{\"alt\":\"Bốn góc nhìn turnaround của An: phía trước, góc ba phần tư, nghiêng bên và phía sau.\",\"loaded\":true,\"w\":1540,\"h\":800},{\"alt\":\"Bốn góc nhìn turnaround của Minh: phía trước, góc ba phần tư, nghiêng bên và phía sau.\",\"loaded\":true,\"w\":1540,\"h\":800},{\"alt\":\"Bốn góc nhìn turnaround của Linh: phía trước, góc ba phần tư, nghiêng bên và phía sau.\",\"loaded\":true,\"w\":1540,\"h\":800}]"
+    },
+    {
+      "name": "every art image has a useful text alternative",
+      "result": "PASS",
+      "detail": "Bốn góc nhìn turnaround của Bạn Sao: phía trước, góc ba phần tư, nghiêng bên và phía sau. | Bốn góc nhìn turnaround của An: phía trước, góc ba phần tư, nghiêng bên và phía sau. | Bốn góc nhìn turnaround của Minh: phía trước, góc ba phần tư, nghiêng bên và phía sau. | Bốn góc nhìn turnaround của Linh: phía trước, góc ba phần tư, nghiêng bên và phía sau."
+    },
+    {
+      "name": "responsive layout 360px",
+      "result": "PASS",
+      "detail": "{\"width\":360,\"scroll\":360,\"cards\":4,\"visible\":true}"
+    },
+    {
+      "name": "responsive layout 390px",
+      "result": "PASS",
+      "detail": "{\"width\":390,\"scroll\":390,\"cards\":4,\"visible\":true}"
+    },
+    {
+      "name": "responsive layout 768px",
+      "result": "PASS",
+      "detail": "{\"width\":768,\"scroll\":768,\"cards\":4,\"visible\":true}"
+    },
+    {
+      "name": "responsive layout 1440px",
+      "result": "PASS",
+      "detail": "{\"width\":1440,\"scroll\":1440,\"cards\":4,\"visible\":true}"
+    },
+    {
+      "name": "no browser page errors",
+      "result": "PASS",
+      "detail": ""
+    }
+  ],
+  "passed": 9,
+  "failed": 0,
+  "assetsSha256": {
+    "CH-SAO": "c84a8607ebb0e97e06212f536c6ee4434c630dbd77d751c808803a4343dfcf3f",
+    "CH-AN": "d265a4f04cf292909105a16d457c32b742a39f8eab1059c084b19bf15b712925",
+    "CH-MINH": "f92e1e6a53530dd539ea9bde8f335decdded058815ded1baf1d1fe7ac588c4b9",
+    "CH-LINH": "dde358a1d27741df9738e986a6b52ca3535b94f98e6cb905e91f779852a5e8d0"
+  },
+  "screenshots": [
+    "showcase-mobile-360.png",
+    "showcase-desktop-1440.png"
+  ]
+}

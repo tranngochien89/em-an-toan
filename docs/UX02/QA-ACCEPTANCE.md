@@ -1,0 +1,5 @@
+# Design QA
+
+Local standalone HTML review tested with Chromium by injecting self-contained document (file:// navigation blocked in the test environment). 10 screens × 4 viewports 320/390/768/1440 checked, no horizontal overflow. Primary navigation, grade, neutral object selection, retry, fictional graph, journal, adult settings and reset tested; no JS errors or external HTTP request observed. This is not production UX, browser matrix or child test. HTML uses visual screenshot references with review hotspots/alternative controls and session-only status; not acceptable as production rendering.
+
+Open: independent full-resolution S07–S10; consistent logo/character and school naming; correct S04 traffic signal visual; separated art layers and responsive maps; native dynamic text, actual game controls and approved content adapter binding; manual accessibility and real device checks; asset rights and human educational review. Initial flow module not wired; exact CI needed. No draft leakage, no license grant, no child trial or production deployment.

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "purpose": "Adult design review only; binary refs delivered separately, not committed",
+  "artboardTarget": "390x844 CSS pixels",
+  "references": [
+    {
+      "id": "UX02-S01",
+      "file": "01-welcome.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "bec57cfc9646cdbb8e1d9b1a8aea7dd00faa5a4abe33271a0c5221e90ca98081",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S02",
+      "file": "02-world-map.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "33d55f6da4cd571d244ccb9793bb1932d55b15baefded1145a9d16bb882e28e7",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S03",
+      "file": "03-grade-selection.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "18a154c468813732869ed8ee26d900ef2ebb2d3ec9d749c570793d01873f843e",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S04",
+      "file": "04-topic-exploration.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "bd8f671cbef4c5f18c72adf67eb55b14ff2272c92335cedd0eb4cc9c17db9a09",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S05",
+      "file": "05-mission-introduction.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "1133b4b9a25e5cc9aaaf1c33a5a62dbfa76331fbdd9aac27fab11ef7aa5fed93",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S06",
+      "file": "06-interactive-story.png",
+      "width": 852,
+      "height": 1846,
+      "sha256": "16332c313988b76d3608008fca55e3330944b77411aa78dcc836c8e2f3d76c25",
+      "status": "individual-hifi-concept",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S07",
+      "file": "07-discovery-game.png",
+      "width": 298,
+      "height": 507,
+      "sha256": "4011511b35bd4735d420d214bb53a2a5557c883061e6c416e814bcb8777cba1f",
+      "status": "provisional-contact-sheet-crop",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S08",
+      "file": "08-reasoning-game.png",
+      "width": 299,
+      "height": 507,
+      "sha256": "d6b697b24cbb4801044fb29d3dfad295335d71166d3aeaaa7778c9f649bf4816",
+      "status": "provisional-contact-sheet-crop",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S09",
+      "file": "09-adventure-journal.png",
+      "width": 297,
+      "height": 507,
+      "sha256": "08014c9c55a245f7f508fac27d5216aa6dd9856547c0ba832d54ab7ba8c7bca4",
+      "status": "provisional-contact-sheet-crop",
+      "rightsReview": "pending",
+      "productionUse": false
+    },
+    {
+      "id": "UX02-S10",
+      "file": "10-parent-teacher.png",
+      "width": 295,
+      "height": 507,
+      "sha256": "ef1cef22061ead8aa9b10e297e6aea75ca09dd77a08aa0e3824bd2f09ded216e",
+      "status": "provisional-contact-sheet-crop",
+      "rightsReview": "pending",
+      "productionUse": false
+    }
+  ]
+}

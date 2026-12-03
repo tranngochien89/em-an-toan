@@ -9,7 +9,7 @@ import {readProgress,clearProgress} from '../../lib/progress';
 import {registerOffline} from '../../lib/offline';
 import {speakLocal,stopVoice} from '../../lib/local-narration';
 import {GamePreview} from '../game-preview';
-import {Child,StarFriend,SceneArt,ObjectSprite} from './scene-art';
+import {Child,StarFriend,SceneArt,ObjectSprite,DeskLayer} from './scene-art';
 const grades:{id:Grade;title:string;desc:string;character:'an'|'minh'|'linh'}[]=[{id:'primary-early',title:'Lớp 1–2',desc:'Nhìn tranh và khám phá',character:'an'},{id:'primary-late',title:'Lớp 3–5',desc:'Quan sát và kết nối',character:'minh'},{id:'lower-secondary',title:'Lớp 6–9',desc:'Suy luận và giải đố',character:'linh'}];
 const locations:{region:UxRegion;x:number;y:number;title:string}[]=[{region:'water-safety',x:22,y:29,title:'Làng ven sông'},{region:'fire-safety',x:77,y:29,title:'Ngôi nhà của em'},{region:'personal-safety',x:22,y:77,title:'Khu phố thân thiện'},{region:'road-safety',x:77,y:77,title:'Đường đến trường'}];
 const graph:RouteGraph={nodes:['a','b','c','d','e'],edges:[['a','b'],['a','c'],['b','d'],['b','e'],['c','d'],['c','e'],['d','e']],start:'a',goal:'e',checkpoints:['b','d']};
@@ -22,7 +22,7 @@ function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0]['kind'];chil
  const name=painted[kind];
  const [failed,setFailed]=useState<string|null>(null);
  const active=!!name&&failed!==name;
- return <div className="ux-stage" data-scene={kind} data-painted={active}><SceneArt kind={kind}/>{active&&<img className="ux-painted-art" src={base+'/ux02-art/'+name+'.webp'} alt="" aria-hidden="true" width={800} height={540} draggable={false} onError={()=>setFailed(name)}/>}<div className="ux-scene-layer">{children}</div></div>
+ return <div className="ux-stage" data-scene={kind} data-painted={active}><SceneArt kind={kind}/>{active&&<img className="ux-painted-art" src={base+'/ux02-art/'+name+'.webp'} alt="" aria-hidden="true" width={800} height={540} draggable={false} onError={()=>setFailed(name)}/>}<div className="ux-scene-layer">{kind==='home'&&<DeskLayer/>}{children}</div></div>
 }
 function Guide({children}:{children:React.ReactNode}){return <div className="ux-guide"><StarFriend className="ux-guide-star"/><div>{children}</div></div>}
 function DiscoveryScene({scene,seen,onInspect,onReplay,onJournal}:{scene:SceneDefinition;seen:readonly string[];onInspect:(id:string)=>void;onReplay:()=>void;onJournal:()=>void}){
@@ -43,11 +43,12 @@ function RoutePuzzle({onComplete,onJournal}:{onComplete:()=>void;onJournal:()=>v
 }
 export function Immersive({scenarios}:{scenarios:Scenario[]}){
  const [flow,dispatch]=useReducer(ux02Transition,undefined,ux02Initial),[discovery,setDiscovery]=useState<Discovery>({}),[games,setGames]=useState<GameKind[]>([]),[routeDone,setRouteDone]=useState(false),[lab,setLab]=useState(false),[labGrade,setLabGrade]=useState<Grade>('primary-early'),[voice,setVoice]=useState(''),[offline,setOffline]=useState('Chưa kiểm tra trên thiết bị'),[approvedDone,setApprovedDone]=useState<string[]>([]),[reset,setReset]=useState(false);
- const heading=useRef<HTMLHeadingElement>(null),last=useRef(flow.screen);
+ const heading=useRef<HTMLHeadingElement>(null),last=useRef(flow.screen),lastLab=useRef(false),labHost=useRef<HTMLElement>(null);
  const grade=flow.grade||'primary-early',scene=flow.region?scenes[flow.region]:null,entries=journalEntries(discovery);
  useEffect(()=>{setApprovedDone(readProgress().done)},[]);
  useEffect(()=>{if(last.current!==flow.screen){last.current=flow.screen;heading.current?.focus()}},[flow.screen]);
  useEffect(()=>()=>stopVoice(),[]);
+ useEffect(()=>{if(lastLab.current!==lab){lastLab.current=lab;const target=lab?labHost.current?.querySelector('h1'):heading.current;target?.setAttribute('tabindex','-1');target?.focus()}},[lab]);
  function go(e:UxEvent){stopVoice();setVoice('');setReset(false);dispatch(e)}
  function launchGames(){stopVoice();setLabGrade(grade);setLab(true)}
  function speak(text:string){speakLocal(text,setVoice)}
@@ -57,7 +58,7 @@ export function Immersive({scenarios}:{scenarios:Scenario[]}){
  <a className="ux-skip" href="#ux-content">Bỏ qua điều hướng</a>
  <header className="ux-top"><Link href="/" className="ux-brand" aria-label="Về ứng dụng nền tảng"><StarFriend/><span>Em An Toàn</span></Link><div className="ux-top-actions">{screen!=='S01'&&!lab&&<button className="ux-text" onClick={()=>go({type:'BACK'})} disabled={!flow.history.length}>← Quay lại</button>}{screen!=='S10'&&!lab&&<button className="ux-text" onClick={()=>go({type:'ADULT'})}>Góc người lớn</button>}</div></header>
  <aside className="ux-preview-note"><strong>Bản duyệt UX02 dành cho người lớn.</strong> Cảnh và trò chơi trung tính, chưa phải học liệu an toàn đã thẩm định.</aside>
- {lab?<section className="shell ux-game-shell" data-grade={labGrade} id="ux-content"><GamePreview grade={labGrade} onGradeChange={g=>setLabGrade(g)} onBack={()=>{stopVoice();setLab(false)}} onPreviewComplete={kind=>setGames(v=>v.includes(kind)?v:[...v,kind])}/></section>:<section className="ux-content" id="ux-content">
+ {lab?<section ref={labHost} className="shell ux-game-shell" data-grade={labGrade} id="ux-content"><GamePreview backLabel="← Trở về hành trình" grade={labGrade} onGradeChange={g=>setLabGrade(g)} onBack={()=>{stopVoice();setLab(false)}} onPreviewComplete={kind=>setGames(v=>v.includes(kind)?v:[...v,kind])}/></section>:<section className="ux-content" id="ux-content">
  <div className="ux-heading"><p className="ux-kicker">{screen==='S10'?'Gia đình & nhà trường':screen==='S09'?'Những điều đã quan sát':'Cuộc phiêu lưu quanh em'}</p><h1 ref={heading} tabIndex={-1}>{title}</h1></div>
  {screen==='S01'&&<><Stage kind="welcome"><Child kind="an" className="ux-welcome-an"/><Child kind="minh" className="ux-welcome-minh"/><StarFriend className="ux-welcome-star"/></Stage><Guide><strong>Chào em! Cùng Bạn Sao khám phá những nơi quen thuộc.</strong><p>Không tài khoản, không quảng cáo, không thi điểm.</p></Guide><div className="ux-action-row"><button className="ux-primary" onClick={()=>go({type:'START'})}>Bắt đầu khám phá</button><button className="ux-secondary" onClick={launchGames}>Thử sáu mini-game</button></div></>}
  {screen==='S03'&&<><p className="ux-lead">Chọn cách chơi phù hợp. Có thể đổi nhóm lớp bất cứ lúc nào.</p><div className="ux-grades">{grades.map(g=><button key={g.id} className="ux-grade" aria-pressed={flow.grade===g.id} onClick={()=>go({type:'CHOOSE_GRADE',grade:g.id})}><Child kind={g.character}/><strong>{g.title}</strong><span>{g.desc}</span>{flow.grade===g.id&&<b aria-hidden="true">✓</b>}</button>)}</div><button className="ux-primary" disabled={!flow.grade} onClick={()=>go({type:'CONTINUE'})}>Tiếp tục</button></>}

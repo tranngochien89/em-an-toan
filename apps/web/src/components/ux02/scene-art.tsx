@@ -42,3 +42,6 @@ export function ObjectSprite({kind}:{kind:SpriteKind}){
  {kind==='ball'&&<><circle cx="56" cy="56" r="38" fill="#d7a67e" {...line}/><path d="M19 56h74M56 18q-26 38 0 76m0-76q26 38 0 76" fill="none" {...line}/><path d="M33 29q14-9 27-6" fill="none" stroke="#f6d3a4" strokeWidth="5" strokeLinecap="round"/></>}
  </svg>
 }
+
+/** Separate foreground furniture, placed on the same normalized scene plane as objects. */
+export function DeskLayer(){return <svg className="ux-desk-layer" viewBox="0 0 360 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><ellipse cx="180" cy="111" rx="164" ry="13" fill="#51433022"/><path d="M30 25v87m300-87v87" stroke="#816344" strokeWidth="19" strokeLinecap="round"/><path d="M18 17h324v25H18Z" fill="#ad8256" stroke="#72563f" strokeWidth="3"/><path d="M6 5h348v21H6Z" fill="#d5b384" stroke="#72563f" strokeWidth="3"/><path d="M25 13h310" stroke="#efcea2" strokeWidth="2"/></svg>}

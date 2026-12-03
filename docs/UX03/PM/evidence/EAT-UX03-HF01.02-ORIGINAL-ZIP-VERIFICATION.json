@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.02-SYNC",
+  "status": "PASS_ORIGINAL_ZIP_AND_ALL_COMMITTED_FILES",
+  "verifiedDate": "2026-12-03",
+  "source": "Original archive delivered in the project chat, recovered in the ChatGPT working environment; not the Windows extracted directory and not a reconstructed ZIP.",
+  "archive": {
+    "filename": "EAT-UX03-HF01.02-15-Mockups.zip",
+    "bytes": 21838369,
+    "sha256": "54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876",
+    "matchesOriginalDelivery": true,
+    "entries": 48,
+    "crcCheck": "PASS",
+    "safePathChecks": "PASS",
+    "uniqueCaseInsensitivePaths": true,
+    "encryptedEntries": 0,
+    "symlinkEntries": 0,
+    "boundedUncompressedSizes": true,
+    "manifestSha256": "5904902e1da01b95f96c5f395563d6427af86535e046498676feea3b6af31f40",
+    "verifiedPngs": 15,
+    "verifiedWebps": 9,
+    "allImageBytesSha256AndDimensionsMatchManifest": true,
+    "imageDecodeVerification": "PASS"
+  },
+  "repository": {
+    "repository": "tranngochien89/em-an-toan",
+    "pr": 94,
+    "candidate": "8710491c2e6b34d47e095c1efdfacf2d92e6d45c",
+    "tree": "19c1a9528ceb33e147b05149c0cb847b5aebd43e",
+    "prefix": "docs/UX03/design-review/HF01.02/",
+    "comparedGitBlobSHA1Formula": "SHA1('blob ' + decimal byte length + NUL + raw bytes)",
+    "matchedFiles": 48,
+    "mismatches": 0,
+    "entries": [
+      {
+        "entry": "01-welcome.html",
+        "gitBlobSha1": "41e549b4f3c01a0c9e6919b724200cb2471ee52c",
+        "remoteBlobSha1": "41e549b4f3c01a0c9e6919b724200cb2471ee52c",
+        "match": true
+      },
+      {
+        "entry": "02-companion.html",
+        "gitBlobSha1": "4ea76c1783a0307de15959aab4a1b56cf443697c",
+        "remoteBlobSha1": "4ea76c1783a0307de15959aab4a1b56cf443697c",
+        "match": true
+      },
+      {
+        "entry": "03-grade.html",
+        "gitBlobSha1": "e15bb68ebb296ed189b03940898c203e8e8c53a9",
+        "remoteBlobSha1": "e15bb68ebb296ed189b03940898c203e8e8c53a9",
+        "match": true
+      },
+      {
+        "entry": "04-world-map.html",
+        "gitBlobSha1": "13b05e06915c967678fac20b49cf180f8358e2a0",
+        "remoteBlobSha1": "13b05e06915c967678fac20b49cf180f8358e2a0",
+        "match": true
+      },
+      {
+        "entry": "05-riverside.html",
+        "gitBlobSha1": "b3320f446aa8691341b9a6a1ee9195e7d9bef769",
+        "remoteBlobSha1": "b3320f446aa8691341b9a6a1ee9195e7d9bef769",
+        "match": true
+      },
+      {
+        "entry": "06-home.html",
+        "gitBlobSha1": "b2fa6fb1c3107c0f1ffabe0c1e55badbb8a88bcc",
+        "remoteBlobSha1": "b2fa6fb1c3107c0f1ffabe0c1e55badbb8a88bcc",
+        "match": true
+      },
+      {
+        "entry": "07-neighborhood.html",
+        "gitBlobSha1": "4635761ecb2f77c6d931cb983d74259fa3f22c86",
+        "remoteBlobSha1": "4635761ecb2f77c6d931cb983d74259fa3f22c86",
+        "match": true
+      },
+      {
+        "entry": "08-school.html",
+        "gitBlobSha1": "f08b796b2ca556f62450dd26a78b26de54bc67ba",
+        "remoteBlobSha1": "f08b796b2ca556f62450dd26a78b26de54bc67ba",
+        "match": true
+      },
+      {
+        "entry": "09-dialogue.html",
+        "gitBlobSha1": "66382bde098848bda434dba25dd39e8ef260d549",
+        "remoteBlobSha1": "66382bde098848bda434dba25dd39e8ef260d549",
+        "match": true
+      },
+      {
+        "entry": "10-discovery.html",
+        "gitBlobSha1": "fbecb683dfbedb6dc9a21d3ca878abafb8beb394",
+        "remoteBlobSha1": "fbecb683dfbedb6dc9a21d3ca878abafb8beb394",
+        "match": true
+      },
+      {
+        "entry": "11-mini-games.html",
+        "gitBlobSha1": "636933a116057af25335609d3cbbe47e81bc92ea",
+        "remoteBlobSha1": "636933a116057af25335609d3cbbe47e81bc92ea",
+        "match": true
+      },
+      {
+        "entry": "12-route.html",
+        "gitBlobSha1": "34f4c82958b7a7120df9e7775608844b638cbf2a",
+        "remoteBlobSha1": "34f4c82958b7a7120df9e7775608844b638cbf2a",
+        "match": true
+      },
+      {
+        "entry": "13-collection.html",
+        "gitBlobSha1": "eab06fc8929c531d8df340fb28c142851286ffe7",
+        "remoteBlobSha1": "eab06fc8929c531d8df340fb28c142851286ffe7",
+        "match": true
+      },
+      {
+        "entry": "14-journal.html",
+        "gitBlobSha1": "c11a985aede4e8c7686ea02aba29dcce6aba9ebf",
+        "remoteBlobSha1": "c11a985aede4e8c7686ea02aba29dcce6aba9ebf",
+        "match": true
+      },
+      {
+        "entry": "15-adult.html",
+        "gitBlobSha1": "1ca398bbee501f31c7a76b38e620a0e0d9e2e0f7",
+        "remoteBlobSha1": "1ca398bbee501f31c7a76b38e620a0e0d9e2e0f7",
+        "match": true
+      },
+      {
+        "entry": "MANIFEST.json",
+        "gitBlobSha1": "bf2419d85ebbc3da6390eec4fbad598fd0581f30",
+        "remoteBlobSha1": "bf2419d85ebbc3da6390eec4fbad598fd0581f30",
+        "match": true
+      },
+      {
+        "entry": "README.md",
+        "gitBlobSha1": "204f125a78284baad208f651b2120c8fb53d2809",
+        "remoteBlobSha1": "204f125a78284baad208f651b2120c8fb53d2809",
+        "match": true
+      },
+      {
+        "entry": "assets/an.webp",
+        "gitBlobSha1": "8f261674b9d53c8cda60bd8df0495c2b5f0b02c7",
+        "remoteBlobSha1": "8f261674b9d53c8cda60bd8df0495c2b5f0b02c7",
+        "match": true
+      },
+      {
+        "entry": "assets/home.webp",
+        "gitBlobSha1": "9a7170de135bdf084db751087a0ac3710c0b2fac",
+        "remoteBlobSha1": "9a7170de135bdf084db751087a0ac3710c0b2fac",
+        "match": true
+      },
+      {
+        "entry": "assets/linh.webp",
+        "gitBlobSha1": "3f3b25317f0e196faa7048e0f6184abd240e4f7a",
+        "remoteBlobSha1": "3f3b25317f0e196faa7048e0f6184abd240e4f7a",
+        "match": true
+      },
+      {
+        "entry": "assets/minh.webp",
+        "gitBlobSha1": "8bb196e8064fcb9cfe5cdd63c054a38a48009e1c",
+        "remoteBlobSha1": "8bb196e8064fcb9cfe5cdd63c054a38a48009e1c",
+        "match": true
+      },
+      {
+        "entry": "assets/neighborhood.webp",
+        "gitBlobSha1": "5211f1faf17c5bf8fa0d26f035e61b69e4cb79c3",
+        "remoteBlobSha1": "5211f1faf17c5bf8fa0d26f035e61b69e4cb79c3",
+        "match": true
+      },
+      {
+        "entry": "assets/park.webp",
+        "gitBlobSha1": "5a1dbe175a1cf9338adac646a47b8aeb540c6d4b",
+        "remoteBlobSha1": "5a1dbe175a1cf9338adac646a47b8aeb540c6d4b",
+        "match": true
+      },
+      {
+        "entry": "assets/school.webp",
+        "gitBlobSha1": "b4eeb28788c705f6d7f18ebd9765ca38668372d6",
+        "remoteBlobSha1": "b4eeb28788c705f6d7f18ebd9765ca38668372d6",
+        "match": true
+      },
+      {
+        "entry": "assets/star.webp",
+        "gitBlobSha1": "710511d9bfd3f9c5cfeabe3feed67102081e3bb7",
+        "remoteBlobSha1": "710511d9bfd3f9c5cfeabe3feed67102081e3bb7",
+        "match": true
+      },
+      {
+        "entry": "assets/world-map.webp",
+        "gitBlobSha1": "35b2228edb456451be768e1adb8be4e8d9903348",
+        "remoteBlobSha1": "35b2228edb456451be768e1adb8be4e8d9903348",
+        "match": true
+      },
+      {
+        "entry": "contact-1.jpg",
+        "gitBlobSha1": "4bc99f235099c577ede744325148271848240417",
+        "remoteBlobSha1": "4bc99f235099c577ede744325148271848240417",
+        "match": true
+      },
+      {
+        "entry": "contact-2.jpg",
+        "gitBlobSha1": "1873f1dd049880800bcbe2a9aa11d83372f53495",
+        "remoteBlobSha1": "1873f1dd049880800bcbe2a9aa11d83372f53495",
+        "match": true
+      },
+      {
+        "entry": "contact-3.jpg",
+        "gitBlobSha1": "5e582c25f4a08ac13773ff3a85a493ed642bba04",
+        "remoteBlobSha1": "5e582c25f4a08ac13773ff3a85a493ed642bba04",
+        "match": true
+      },
+      {
+        "entry": "design.css",
+        "gitBlobSha1": "060a8f34b7f5e2365f33c2b32436df73ce1f223d",
+        "remoteBlobSha1": "060a8f34b7f5e2365f33c2b32436df73ce1f223d",
+        "match": true
+      },
+      {
+        "entry": "index.html",
+        "gitBlobSha1": "8b26d27b4081086ae23be68b6aaae554e77e1e16",
+        "remoteBlobSha1": "8b26d27b4081086ae23be68b6aaae554e77e1e16",
+        "match": true
+      },
+      {
+        "entry": "render-check.json",
+        "gitBlobSha1": "4865c5a6815bcf7310ba0b85f1fb1d2356be2a52",
+        "remoteBlobSha1": "4865c5a6815bcf7310ba0b85f1fb1d2356be2a52",
+        "match": true
+      },
+      {
+        "entry": "screens/01-welcome.png",
+        "gitBlobSha1": "f4adaad135b594376808b13094c7457f9204b917",
+        "remoteBlobSha1": "f4adaad135b594376808b13094c7457f9204b917",
+        "match": true
+      },
+      {
+        "entry": "screens/02-companion.png",
+        "gitBlobSha1": "0fad830d57857385e25c8c645d2832e54d49233c",
+        "remoteBlobSha1": "0fad830d57857385e25c8c645d2832e54d49233c",
+        "match": true
+      },
+      {
+        "entry": "screens/03-grade.png",
+        "gitBlobSha1": "d5efc0b540ff8d10c24b66dbc8934b4a7bf3237f",
+        "remoteBlobSha1": "d5efc0b540ff8d10c24b66dbc8934b4a7bf3237f",
+        "match": true
+      },
+      {
+        "entry": "screens/04-world-map.png",
+        "gitBlobSha1": "8e5e347fa378bb6334d0f8f2736cbf13e0f09d63",
+        "remoteBlobSha1": "8e5e347fa378bb6334d0f8f2736cbf13e0f09d63",
+        "match": true
+      },
+      {
+        "entry": "screens/05-riverside.png",
+        "gitBlobSha1": "92a24214ac4cf237877b3b419d4bc4886f56c219",
+        "remoteBlobSha1": "92a24214ac4cf237877b3b419d4bc4886f56c219",
+        "match": true
+      },
+      {
+        "entry": "screens/06-home.png",
+        "gitBlobSha1": "a5069ef4446de9f311f229d2a7182484d7df3c86",
+        "remoteBlobSha1": "a5069ef4446de9f311f229d2a7182484d7df3c86",
+        "match": true
+      },
+      {
+        "entry": "screens/07-neighborhood.png",
+        "gitBlobSha1": "163a31cae24b666f7bc7edc6fe2795e376ce385f",
+        "remoteBlobSha1": "163a31cae24b666f7bc7edc6fe2795e376ce385f",
+        "match": true
+      },
+      {
+        "entry": "screens/08-school.png",
+        "gitBlobSha1": "dc31a02450a9fb7e4dc7b5069ad1bbf1b7ea2ef2",
+        "remoteBlobSha1": "dc31a02450a9fb7e4dc7b5069ad1bbf1b7ea2ef2",
+        "match": true
+      },
+      {
+        "entry": "screens/09-dialogue.png",
+        "gitBlobSha1": "06875d0e6d51da2fbf7ab5dc6c9d7ff1ffe4bb54",
+        "remoteBlobSha1": "06875d0e6d51da2fbf7ab5dc6c9d7ff1ffe4bb54",
+        "match": true
+      },
+      {
+        "entry": "screens/10-discovery.png",
+        "gitBlobSha1": "55e9570507455db924df60b5ba4c6e56f037dcd4",
+        "remoteBlobSha1": "55e9570507455db924df60b5ba4c6e56f037dcd4",
+        "match": true
+      },
+      {
+        "entry": "screens/11-mini-games.png",
+        "gitBlobSha1": "3a7a48106a713e9c5ef85c9cfda4bb8bd52b8aa5",
+        "remoteBlobSha1": "3a7a48106a713e9c5ef85c9cfda4bb8bd52b8aa5",
+        "match": true
+      },
+      {
+        "entry": "screens/12-route.png",
+        "gitBlobSha1": "2164d1a44492b45e34651dc3e3196b335e030b92",
+        "remoteBlobSha1": "2164d1a44492b45e34651dc3e3196b335e030b92",
+        "match": true
+      },
+      {
+        "entry": "screens/13-collection.png",
+        "gitBlobSha1": "6c6ee1beb3a9af5b6eef17e80e83ed2644131651",
+        "remoteBlobSha1": "6c6ee1beb3a9af5b6eef17e80e83ed2644131651",
+        "match": true
+      },
+      {
+        "entry": "screens/14-journal.png",
+        "gitBlobSha1": "e6e9b836cda2743c4893594409772ae906f2801d",
+        "remoteBlobSha1": "e6e9b836cda2743c4893594409772ae906f2801d",
+        "match": true
+      },
+      {
+        "entry": "screens/15-adult.png",
+        "gitBlobSha1": "6d65e89cd6c69aae729b1fa0f9e3d2d4d86f4e82",
+        "remoteBlobSha1": "6d65e89cd6c69aae729b1fa0f9e3d2d4d86f4e82",
+        "match": true
+      },
+      {
+        "entry": "screens.json",
+        "gitBlobSha1": "2df91d3aa1f5f184942260703df4d1aecc61a1ec",
+        "remoteBlobSha1": "2df91d3aa1f5f184942260703df4d1aecc61a1ec",
+        "match": true
+      }
+    ],
+    "manifestByteIdentical": true,
+    "priorExactCi": {
+      "run": 47096285371,
+      "conclusion": "success",
+      "jobs": [
+        "dependency-audit",
+        "verify",
+        "mariadb"
+      ]
+    }
+  },
+  "boundary": {
+    "windowsOriginalZipStillNotObserved": true,
+    "originalArchiveVerifiedInSeparateEnvironment": true,
+    "historicalWindowsSyncReportsUnchanged": true,
+    "noRuntimeOrDesignAssetMutation": true,
+    "notFinalArtRightsPhaseOrReleaseApproval": true,
+    "registryUnchangedPendingIntegration": true,
+    "knownDesignReviewNote": "S12 decorative route edges cross; node hit areas remain distinct according to Windows review."
+  }
+}

@@ -1,6 +1,6 @@
 # HF01 close — Windows local verification evidence
 
-**Status:** local technical checks PASS on the working tree; final commit SHA and GitHub CI PENDING. Owner and expert gates remain open. This report records only checks that actually ran.
+**Status:** technical checks PASS. Exact candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` passed [GitHub Actions run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212). Owner and expert gates remain open. This report records only checks that actually ran.
 
 ## Environment and runtime
 
@@ -25,7 +25,7 @@
 | Build | `npm run build` | PASS — Next static route build and API TypeScript build |
 | Export verification | `npm run verify:export` | PASS — `/em-an-toan` base, offline/content isolation, asset hashes; 0 approved lesson records |
 | Full static-export browser regression | `EAT_TEST_EXPORT=1 EAT_BASE_PATH=/em-an-toan npx playwright test --project=desktop --workers=1` | PASS — 26 passed, 3 intentionally skipped for dev-only gallery/runtime evidence capture |
-| Exact GitHub CI | Push not yet made for this packet | PENDING |
+| Exact GitHub CI | [Run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212), candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` | PASS — verify, MariaDB and dependency-audit jobs succeeded; development and static-export browser regression succeeded |
 
 Landscape report path: `docs/UX03/design-review/HF01.04/landscape-layout-test-report.json` (135 checks, status PASS, SHA-256 `cc59294317468e48b441583efeaf61a4588731efd8939e15fd4c71b9e1060b5f`). Portrait report path: `docs/UX03/design-review/HF01.04/portrait-layout-test-report.json`. Gallery screenshot: `docs/UX03/design-review/HF01.09/component-gallery.png`. The interactive gallery itself is development-only and excluded from static export.
 
@@ -37,4 +37,4 @@ Browser evidence uses desktop Chromium emulation. It is not physical-device test
 
 ## Status boundary
 
-HF01.09 remains `REVIEW` pending exact pushed CI and coordinator review. HF01.10 remains owner-gated and pending; all approval fields are null and approved content count remains zero. PR #95 remains draft. No merge, production deploy, or external gate was changed.
+HF01.09 is `PROVISIONAL_PASS` on exact CI evidence; independent phase review remains distinct. HF01.10 is `EXTERNAL_GATE`, decision remains `PENDING_OWNER_APPROVAL`; all approval fields are null and approved content count remains zero. PR #95 remains draft. No merge, production deploy, or protected education/rights/safety gate was changed.

@@ -11,7 +11,7 @@
 
 ## Verification record — local Windows candidate
 
-All listed local checks were run against the current working tree after the final portrait render. The exact commit and PR CI run are intentionally pending until this evidence is committed and pushed.
+All listed local checks were run against the final portrait render. Exact candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` passed [GitHub Actions run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212).
 
 | Check | Candidate result |
 |---|---|
@@ -25,9 +25,9 @@ All listed local checks were run against the current working tree after the fina
 | Development browser suite | PASS — 26 passed, 3 skipped by project/environment; earlier stale role/button selectors were corrected and rerun successfully |
 | Production build/export | PASS — `npm run build`, `npm run verify:export`; 0 approved catalog entries, no draft lesson export |
 | Static export browser suite | PASS — 26 passed, 3 intentionally skipped (development gallery/evidence capture) |
-| GitHub CI | PENDING — run must match the commit pushed for this close packet |
+| GitHub CI | PASS — [run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212) on candidate `62d34a60495bd00912bb3d06eb063ed4677bba08`; all workflow jobs succeeded |
 | Local runtime | PASS — `http://127.0.0.1:3147/ux03/` and `http://127.0.0.1:3147/ux03/showcase/` return HTTP 200 |
 
 ## Acceptance boundary
 
-Browser evidence is desktop Chromium emulation. No physical-device, screen-reader, expert education, child-safety, rights, or owner visual decision is claimed. `HF01.09` remains REVIEW until exact pushed SHA/CI is recorded; `HF01.10` remains WAITING_DEPENDENCY pending coordinator/owner gate. `approvedBy`, `approvedAt`, and `approvalEvidence` stay null; approved catalog count stays zero. Do not merge or publish while the release gate is HOLD.
+Browser evidence is desktop Chromium emulation. No physical-device, screen-reader, expert education, child-safety, rights, or owner visual decision is claimed. `HF01.09` is PROVISIONAL_PASS on exact tested SHA/CI; `HF01.10` is EXTERNAL_GATE and awaits coordinator/owner review. `approvedBy`, `approvedAt`, and `approvalEvidence` stay null; approved catalog count stays zero. Do not merge or publish while the release gate is HOLD.

@@ -388,7 +388,7 @@
       ],
       "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 26,
       "evidence": [
         {
@@ -418,9 +418,33 @@
           },
           "reason": "44 named exports but 38 generic wrappers, 43 reference-only, two interactive gallery specimens; meaningful distinct components and required states not demonstrated",
           "correctionSpec": "docs/UX03/tasks/EAT-UX03-HF01-FINAL-CORRECTIONS-WINDOWS.md"
+        },
+        {
+          "kind": "HF01-final-corrections-exact-ci",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-CLOSE-LOCAL.md",
+          "candidate": "62d34a60495bd00912bb3d06eb063ed4677bba08",
+          "ciRun": 47147733212,
+          "ciConclusion": "success",
+          "distinctComponents": 44,
+          "runtimeIntegrated": 9,
+          "interactiveGalleryCount": 22,
+          "semanticStaticGalleryCount": 22,
+          "portraitChecks": 75,
+          "landscapeChecks": 105,
+          "additionalNarrowAndOrientationChecks": 30,
+          "phaseReviewPending": true
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26",
+      "provisionalAcceptance": {
+        "candidate": "62d34a60495bd00912bb3d06eb063ed4677bba08",
+        "ciRun": 47147733212,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-CLOSE-LOCAL.md",
+        "scope": "CR01–CR05 technical corrections, exact source CI, component count and responsive/browser verification; phase review and owner freeze remain pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF01.10",
@@ -436,9 +460,22 @@
       ],
       "acceptance": "Owner approves exact references, character/style and UI contracts; actual decision recorded, not self-approved.",
       "externalGate": true,
-      "status": "WAITING_DEPENDENCY",
+      "status": "EXTERNAL_GATE",
       "issue": 27,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "owner-freeze-packet-prepared",
+          "path": "docs/UX03/design-review/HF01.10/freeze-candidate.json",
+          "candidate": "62d34a60495bd00912bb3d06eb063ed4677bba08",
+          "ciRun": 47147733212,
+          "ciConclusion": "success",
+          "decision": "PENDING_OWNER_APPROVAL",
+          "approvedBy": null,
+          "approvalEvidence": null,
+          "releaseStatus": "HOLD",
+          "approvedCatalogCount": 0
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27"
     },
     {
@@ -1687,7 +1724,7 @@
     "dependencyGraph": "acyclic",
     "actualAgentSessions": 0,
     "verifiedCompleted": 0,
-    "provisionalPassed": 9,
+    "provisionalPassed": 10,
     "phaseReviewsAccepted": 0
   },
   "executionPolicy": {

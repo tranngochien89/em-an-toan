@@ -4,7 +4,7 @@
 
 ## Source boundary
 
-Base is `feature/ux03-premium` at `5794252b9e68df0b0de74fa82aef2f6fb52733549`. The task ZIP was not present at `C:\project\ai\input\em-an-toan\EAT-UX03-HF01.02-15-Mockups.zip` on this Windows machine, so archive SHA, byte count, ZIP safety, 15 PNG dimensions/hashes and five higher-resolution WebPs could not be re-verified or imported. The source PNG paths and SHA-256 values in contracts are copied from the committed HF01.02 `MANIFEST.json` and marked `expected-from-MANIFEST.json; archive absent`; they are not claims of local file verification. No exact asset sync is claimed. The existing 20 text source files and nine convenience WebPs remain as committed; do not confuse the latter with the exact archive.
+Base is `feature/ux03-premium` at `496204f101a257e69a637fc095791197b1d05349`. The ZIP container was not present at `C:\project\ai\input\em-an-toan\EAT-UX03-HF01.02-15-Mockups.zip`; the owner supplied its extracted contents at `C:\project\ai\input\EAT-UX03-HF01.02-15-Mockups`. The extracted tree contained the expected 48 files, no symlinks or unexpected paths, and its manifest is semantically identical to the committed HF01.02 manifest. All 15 PNGs and 9 WebPs independently match committed manifest hashes, byte counts, and dimensions. Thus the review asset content is synchronized and verified item-by-item, but the ZIP container's own SHA-256 (`54178f…34876`) and byte count cannot be confirmed without the ZIP file. Contracts point to the imported PNGs and mark their extracted-package/manifest verification explicitly.
 
 ## Geometry and behavior
 
@@ -16,4 +16,4 @@ Base is `feature/ux03-premium` at `5794252b9e68df0b0de74fa82aef2f6fb52733549`. T
 
 ## Limitations
 
-The PNG mockups could not be opened or visually checked because the archive is missing. Current source artboards can be opened from `docs/UX03/design-review/HF01.02/`, but their screenshot gallery expects the unimported PNG files. Local contract/browser checks do not approve art, educational content, rights, phase freeze, child release, or any of the protected gates. HF01.02 remains REVIEW until the exact ZIP is available and verified; HF01.03 remains REVIEW until archive-bound source provenance and candidate CI are recorded.
+All 15 PNGs were opened and inspected at native 1440×810 resolution; all 15 local HTML artboards also opened in Chromium with image assets loaded, no external requests, no console/page errors, and no clickable target below 44 CSS px. S12's decorative route edges cross while nodes remain distinct; this is logged for review. Contract/browser checks do not approve art, educational content, rights, phase freeze, child release, or any protected gate. HF01.02 and HF01.03 remain REVIEW because the ZIP-container digest cannot be checked here and independent art/rights/phase review remains pending. See [`EAT-UX03-HF01.02-SYNC.json`](../../PM/evidence/EAT-UX03-HF01.02-SYNC.json) for per-file evidence.

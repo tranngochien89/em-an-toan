@@ -11,4 +11,4 @@ This package defines landscape responsive behavior for the 15 UX03 contracts.
 
 Run `node scripts/validate-ux03-layout-contracts.mjs`, `node --test tests/ux03-layout.test.ts`, and `npm run test:e2e -- --project=desktop --grep "UX03 contracts render"`.
 
-The exact HF01.02 ZIP was missing at the required Windows path during this execution. PNG paths and hashes in JSON are expected values from the committed HF01.02 manifest, not locally verified archive content. No asset substitution or review pass is implied.
+The ZIP container was missing, but its extracted package was supplied at `C:\project\ai\input\EAT-UX03-HF01.02-15-Mockups`. All 15 PNG and 9 WebP files match the committed manifest item-by-item; the container-level digest remains unverified. Native-size visual inspection and the HTML artboard load checks are recorded in [`EAT-UX03-HF01.02-SYNC.json`](../../PM/evidence/EAT-UX03-HF01.02-SYNC.json). No art, rights, educational, or phase approval is implied.

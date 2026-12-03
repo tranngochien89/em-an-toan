@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "task": "EAT-UX03-HF01.03",
-  "baseCommit": "5794252b9e68df0b0de74fa82aef2f6fb52733549",
-  "sourceStatus": "archive-unverified",
+  "baseCommit": "496204f101a257e69a637fc095791197b1d05349",
+  "sourceStatus": "extracted-package-manifest-verified; zip-container-hash-unverified",
   "coordinateSystem": {
     "width": 1440,
     "height": 810,
@@ -46,7 +46,7 @@
       "title": "Chào mừng cinematic",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/01-welcome.png",
       "sourceSha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "world": [
@@ -129,7 +129,7 @@
       "title": "Bạn đồng hành",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/02-companion.png",
       "sourceSha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "choices": [
@@ -222,7 +222,7 @@
       "title": "Chọn nhóm lớp",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/03-grade.png",
       "sourceSha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "choices": [
@@ -298,7 +298,7 @@
       "title": "Bản đồ thế giới",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/04-world-map.png",
       "sourceSha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "world": [
@@ -427,7 +427,7 @@
       "title": "Làng ven sông / công viên sân khô",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/05-riverside.png",
       "sourceSha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "world": {
         "width": 800,
@@ -509,7 +509,7 @@
       "title": "Ngôi nhà / góc đọc sách",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/06-home.png",
       "sourceSha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "world": {
         "width": 800,
@@ -576,7 +576,7 @@
       "title": "Khu phố / vườn cộng đồng",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/07-neighborhood.png",
       "sourceSha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "world": {
         "width": 800,
@@ -642,7 +642,7 @@
       "title": "Sân trường",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/08-school.png",
       "sourceSha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "world": {
         "width": 800,
@@ -725,7 +725,7 @@
       "title": "Hội thoại hai trang",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/09-dialogue.png",
       "sourceSha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "scene": [
@@ -807,7 +807,7 @@
       "title": "Khám phá vật thể",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/10-discovery.png",
       "sourceSha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "world": {
         "width": 800,
@@ -1135,7 +1135,7 @@
       "title": "Sáu mini-game",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/11-mini-games.png",
       "sourceSha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "selector": [
@@ -1208,7 +1208,7 @@
       "title": "Đồ thị tuyến tưởng tượng",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/12-route.png",
       "sourceSha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "graph": [
@@ -1391,7 +1391,7 @@
       "title": "Bộ sưu tập",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/13-collection.png",
       "sourceSha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "collection": [
@@ -1450,7 +1450,7 @@
       "title": "Nhật ký hai trang",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/14-journal.png",
       "sourceSha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "landscape-stage",
       "regions": {
         "bookPages": [
@@ -1527,7 +1527,7 @@
       "title": "Góc người lớn",
       "sourcePng": "docs/UX03/design-review/HF01.02/screens/15-adult.png",
       "sourceSha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed",
-      "sourceSha256Status": "expected-from-MANIFEST.json; archive absent",
+      "sourceSha256Status": "matched-extracted-package-and-committed-MANIFEST.json; ZIP container hash unavailable",
       "layoutMode": "compact-flow",
       "regions": {
         "settings": [

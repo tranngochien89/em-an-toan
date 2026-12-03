@@ -1,6 +1,6 @@
 # EAT-UX03-HF01.03 — Windows execution evidence
 
-**Status: REVIEW (runtime contracts verified; HF01.02 exact asset input unavailable).** This report records actual local execution on 2026-12-03, not a final phase/art/rights acceptance.
+**Status: REVIEW (runtime contracts and extracted HF01.02 asset items verified; ZIP container digest and independent art/rights acceptance remain pending).** This report records actual local execution on 2026-12-03, not a final phase/art/rights acceptance.
 
 ## Source and inputs
 
@@ -8,25 +8,29 @@
 - Integration HEAD fetched and reconciled: `496204f101a257e69a637fc095791197b1d05349` (included by merge commit `491f6480d7037c76a3ecc1602ccf0813ac6ccd5d`).
 - Local branch: `feature/ux03-hf01.03-local`, worktree `C:\project\ai\my\em-an-toan-hf01-local`.
 - Node `v24.22.3`; npm `11.1.0`; `npm ci` passed, 268 packages, 0 reported vulnerabilities.
-- Required ZIP path `C:\project\ai\input\em-an-toan\EAT-UX03-HF01.02-15-Mockups.zip` did not exist. Its SHA-256, byte count, archive path safety, 15 PNGs, nine WebPs and five known review WebP replacements were not locally verified or imported. Exact sync total: **0 PNG + 0 WebP**. No alternate archive, runtime replacement, or exact-sync claim was made. Manifest screenshot hashes appear only as expected source values, explicitly marked unverified.
+- The ZIP at `C:\project\ai\input\em-an-toan\EAT-UX03-HF01.02-15-Mockups.zip` was not present. The owner supplied its extracted contents at `C:\project\ai\input\EAT-UX03-HF01.02-15-Mockups`. Inventory: 48 expected files, no symlinks or unexpected paths. Extracted manifest is semantically equal to the committed manifest. All 15 PNGs and 9 WebPs match their manifest SHA-256, byte count and dimensions. Final repository sync is **15 PNG + 9 WebP**: all PNGs newly added; five WebPs replaced (an, minh, linh, star, world-map); four WebPs already matched and were retained. Three contact sheets and missing `screens.json` metadata were added. ZIP-container SHA-256 and byte count remain unverified because the ZIP itself was not supplied. See `docs/UX03/PM/evidence/EAT-UX03-HF01.02-SYNC.json` for per-file evidence and exact boundary.
+- Source comparison: all 15 HTML artboards and `index.html` match byte-for-byte. `design.css`, `README.md`, `render-check.json`, and `MANIFEST.json` differ only in line endings; they were preserved unchanged. `screens.json` was absent from the repository and added from the extracted package.
+- Native-size review: opened all 15 PNGs at 1440×810. All 15 HTML artboards loaded in Chromium; image load failures 0, external requests 0, console/page errors 0, clickable targets below 44 CSS px 0 (minimum observed short side 48 px). Vietnamese text and hierarchy were legible. S12 decorative route edges cross while nodes remain distinct; this is recorded as a review note. Rights and independent design/phase review remain pending.
 - GitHub issue #19 and #20 were updated with the lane claim and missing ZIP blocker. Existing PR #16 checks were green on run `47079396626` (dependency-audit, mariadb, verify); these are not the CI result for this branch.
 
 ## Deliverables
 
 - Fifteen screen contracts in `docs/UX03/design-review/HF01.03/landscape-contracts.json`, with runtime IDs, expected PNG path/hash and verification boundary, action events and targets, anchors/hit rectangles, regions, focus order, z-order, responsive/text fallback and state/data notes.
 - `S04` references four canonical place IDs. `S10` binds all sixteen actual scene hotspots to the runtime coordinates and validates nonoverlapping 44px+ hit rectangles. `S11` documents six existing game adapters and does not claim six new finished designs. `S12` uses the actual fictional A–E graph/checkpoints.
-- Pure contain/coordinate/safe-bounds/collision/touch/fallback helpers, a machine contract validator and unit tests. Compact phones use the labeled native list in S10 when scene hotspots would overlap.
+- Pure contain/coordinate/safe-bounds/collision/touch/fallback helpers, a machine contract validator and unit tests. `scripts/verify-ux03-review-package.mjs` repeats extracted-package manifest, inventory, image metadata, source comparison and Chromium artboard checks. Compact phones use the labeled native list in S10 when scene hotspots would overlap.
 - Runtime adjustment: S10 hotspot cap set to 88 CSS px to prevent landscape scene overlap; footer, showcase and adult links meet 44px minimum; portrait scene list is expanded by default and hotspots are hidden where they would collide. No Phaser/game logic, content approval state, release gate, or publication scope was changed.
-- Source handoff now states the Windows ZIP limitation; contract README and browser evidence summary are included.
+- Source handoff now records the extracted package and ZIP-container boundary; contract README and browser evidence summary are included.
+- Exact extracted review package items are under `docs/UX03/design-review/HF01.02/`: 15 PNGs, 9 verified WebPs, three contact sheets and `screens.json`. ZIP-container hash/size remain unavailable; per-file evidence is in `EAT-UX03-HF01.02-SYNC.json`.
 - Local Chromium screenshots and detailed per-case measurements are at ignored `.eat-review/ux03-layout/` (15 screenshots and a detailed geometry report); no draft learner data is included.
 
 ## Checks executed
 
 | Command | Result |
 |---|---|
-| `npm run ux03:queue -- --json` | PASS; HF01.03 READY at start, no duplicate executor claimed |
+| `npm run ux03:queue -- --json` | PASS; HF01.03 READY at start and after integration reconciliation, no duplicate executor claimed |
 | `npm ci` | PASS; Node/npm versions above |
 | `node scripts/validate-ux03-layout-contracts.mjs` | PASS; 15 runtime IDs, all places/scenes, rectangle validation |
+| `node scripts/verify-ux03-review-package.mjs` | PASS; 48-file inventory, 15 PNG + 9 WebP hashes/dimensions, 15 Chromium artboards, 35/35 images, 0 external requests/errors, no target below 44px |
 | `node --test tests/ux03-layout.test.ts` | PASS; 4 geometry/schema tests, including malformed and overlap rejection |
 | `npm run lint` | PASS |
 | `npm test` | PASS; 61 tests plus draft-art byte check (Windows CRLF-normalized comparison) |
@@ -41,11 +45,11 @@ Viewport geometry detail: `landscape-browser-summary.json` reports 135/135 check
 
 ## Remaining status
 
-- Exact HF01.02 archive verification/import and native-size inspection are BLOCKED by the missing file at the specified path. Existing branch source HTML can be opened, but cannot substitute for exact delivered PNGs.
-- HF01.02 remains REVIEW; HF01.03 remains REVIEW pending PR CI; final branch checks are recorded above. No task is marked `PROVISIONAL_PASS` from existing PR #16 CI.
+- ZIP-container verification (expected 21,838,369 bytes, SHA-256 `54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876`) is BLOCKED because only the extracted folder was supplied. Item-level hashes/dimensions and native-size review pass against the committed manifest.
+- HF01.02 and HF01.03 remain REVIEW pending ZIP-container provenance and independent art/rights/phase review. Earlier PR #94 CI passed on head `61b2fec`; CI for the asset-sync head is pending. No task is marked `PROVISIONAL_PASS` from stale CI.
 - `docs/UX03/PM/TASK-REGISTRY.json` and the integration branch registry were not changed from this worktree. Seven protected gates and the 76-task dependency graph remain unchanged. Content catalog remains at zero approved entries; release preflight HOLD is expected.
 - No production deploy, merge, adult/child release, art freeze, rights approval, educational approval, or real-device/accessibility review is claimed.
 
 ## Handoff
 
-Local preview is running at `http://127.0.0.1:3000/ux03/`; showcase is `http://127.0.0.1:3000/ux03/showcase/`. The branch PR/CI rows will be completed after push. Complete the exact ZIP sync only when the specified archive is made available at the local input path. HF01.04 is not promoted by this review-only candidate; dependencies and PM registry evidence must be reconciled by the integration owner.
+Local preview is running at `http://127.0.0.1:3000/ux03/`; showcase is `http://127.0.0.1:3000/ux03/showcase/`. PR #94 remains draft and targets `feature/ux03-premium`. Push the asset-sync update and wait for CI on its exact head. To close the remaining provenance blocker, provide the original ZIP at the specified input path so its size, digest and entry safety can be verified. HF01.04 is not promoted by this review-only candidate; dependencies and PM registry evidence must be reconciled by the integration owner.

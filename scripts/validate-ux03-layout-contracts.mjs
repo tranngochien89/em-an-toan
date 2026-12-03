@@ -16,7 +16,7 @@ export function validateContracts(data) {
   for (const contract of data?.screens ?? []) {
     if (!/^docs\/UX03\/design-review\/HF01\.02\/screens\/[0-9]{2}-[a-z-]+\.png$/.test(contract.sourcePng ?? '')) fail(`${contract.id}: invalid source PNG path`);
     if (!/^[a-f0-9]{64}$/.test(contract.sourceSha256 ?? '')) fail(`${contract.id}: source hash must be SHA-256`);
-    if (!contract.sourceSha256Status?.includes('archive absent')) fail(`${contract.id}: unverified archive status must be explicit`);
+    if (!contract.sourceSha256Status?.includes('matched-extracted-package') || !contract.sourceSha256Status?.includes('ZIP container hash unavailable')) fail(`${contract.id}: item verification and ZIP container boundary must be explicit`);
     if (!Array.isArray(contract.actions) || contract.actions.length === 0) fail(`${contract.id}: at least one action binding is required`);
     for (const action of contract.actions ?? []) {
       if (!eventAllowlist.has(action.event)) fail(`${contract.id}: unbound event ${action.event}`);

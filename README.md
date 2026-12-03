@@ -8,7 +8,7 @@ Dự án hướng đến miễn phí, không quảng cáo, không bắt buộc t
 
 ## Trạng thái
 
-**Bản duyệt kỹ thuật, chưa phát hành v1.0.** Next.js/TypeScript, 6 cơ chế game trung tính, NestJS/MariaDB tùy chọn, 60 storyboard, 12 câu hỏi nháp, 60 minh họa SVG concept và trình đọc offline G01. Catalog chính thức rỗng vì chưa có bài được chuyên gia duyệt. Không sử dụng bản này làm tài liệu huấn luyện trẻ. [Demo HTML hiện tại](https://tranngochien89.github.io/em-an-toan/) là prototype cũ, chưa thay bằng source mới.
+**Bản duyệt kỹ thuật, chưa phát hành v1.0.** Next.js/TypeScript, 6 cơ chế game trung tính, NestJS/MariaDB tùy chọn, 60 storyboard, 60 câu hỏi nháp, 60 minh họa SVG concept và trình đọc offline G01. Catalog chính thức rỗng vì chưa có bài được chuyên gia duyệt. Không sử dụng bản này làm tài liệu huấn luyện trẻ. [Demo HTML hiện tại](https://tranngochien89.github.io/em-an-toan/) là prototype cũ, chưa thay bằng source mới.
 
 ## MVP dự kiến
 

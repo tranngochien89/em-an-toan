@@ -6,3 +6,6 @@ Nguồn: [R01.02B](../../docs/R01/SOURCE-VERIFICATION-R01.02B.json). Bản đọ
 
 ## Concept art candidate (03/12/2026)
 60 original procedural vector concept boards in `art-drafts/`, with environment backdrop and prop tiles, not final narrative scenes or instructional graphics. The prior note about zero final illustrations remains true. `npm run authoring:art:check` verifies exact reproducibility; `npm run authoring:art:generate` regenerates from source. Asset manifest records pending rights/review. Local HTML preview embeds a draft concept image and review request includes its SHA-256. All stay outside runtime/public export. No review approval.
+
+## R04 question coverage extension
+60/60 scenarios now have exactly one original candidate question and 3 proposed options/feedback (180). The 12 pilot slots retain revision 1; the 48 new review-question records are revision 2. Source links and scope are candidates, not evidence of approved answers. In particular some personal/traffic records use context-only sources and explicitly require targeted evidence before release. Existing SVG concept revision 1 is unchanged and remains pending rights review. No draft is published. Source register has 13 candidate records, five new targeted source entries.

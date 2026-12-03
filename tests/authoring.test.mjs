@@ -5,11 +5,11 @@ import {validateDraftBundle,getDraft,nextRevision,renderReviewHtml} from '../scr
 const read=async p=>JSON.parse(await readFile(new URL('../'+p,import.meta.url),'utf8'));
 const bundle=await read('content/authoring/scenarios.json'),sources=await read('docs/R01/SOURCE-VERIFICATION-R01.02B.json');
 test('all 60 authoring drafts reconcile with backlog and 12 pilot slots',async()=>{
- assert.deepEqual(validateDraftBundle(bundle,sources),{scenarios:60,pilots:12,questions:12,choices:36,artBriefs:60});
+ assert.deepEqual(validateDraftBundle(bundle,sources),{scenarios:60,pilots:12,questions:60,choices:180,artBriefs:60});
  const backlog=(await readFile(new URL('../content/SCENARIO-BACKLOG.csv',import.meta.url),'utf8')).trim().split(/\r?\n/).slice(1).map(x=>x.split(',')[0]);
  assert.deepEqual(bundle.scenarios.map(x=>x.id).sort(),backlog.sort());
  for(const topic of ['water-safety','fire-safety','personal-safety','road-safety']){
-  const rows=bundle.scenarios.filter(s=>s.topic===topic);assert.equal(rows.length,15);assert.equal(rows.filter(s=>s.grade==='lower-secondary').length,7);assert.equal(rows.filter(s=>s.draftLevel==='pilot-question').length,3);
+  const rows=bundle.scenarios.filter(s=>s.topic===topic);assert.equal(rows.length,15);assert.equal(rows.filter(s=>s.grade==='lower-secondary').length,7);assert.equal(rows.filter(s=>s.draftLevel==='pilot-question').length,3);assert.equal(rows.filter(s=>s.draftLevel==='review-question').length,12);assert.ok(rows.every(s=>s.questions.length===1&&s.releaseBlocked===true));
  }
  for(const grade of ['primary-early','primary-late','lower-secondary'])assert.equal(bundle.scenarios.filter(s=>s.grade===grade&&s.draftLevel==='pilot-question').length,4);
 });

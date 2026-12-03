@@ -26,7 +26,7 @@ export function validateDraftBundle(bundle,register){
   exact(s,['id','revision','locale','topic','grade','difficulty','title','gameKind','status','draftLevel','scene','learningObjective','prompt','art','sourceRefs','questions','storyboard','adultNote','limits','review','releaseBlocked'],'Draft');
   need(typeof s.id==='string'&&/^(WATER|FIRE|PERSONAL|ROAD)-[0-9]{3}$/.test(s.id)&&topics[s.id.split('-')[0]]===s.topic&&!ids.has(s.id),'Invalid or duplicate scenario ID');ids.add(s.id);
   need(Number.isSafeInteger(s.revision)&&s.revision>=1&&s.revision<=4294967295&&s.locale==='vi-VN'&&['primary-early','primary-late','lower-secondary'].includes(s.grade)&&['L1','L2','L3'].includes(s.difficulty)&&/^G0[1-6]$/.test(s.gameKind),'Draft classification '+s.id);
-  need(s.status==='draft'&&s.releaseBlocked===true&&['pilot-question','storyboard'].includes(s.draftLevel)&&[s.title,s.scene,s.learningObjective,s.prompt,s.adultNote,s.limits].every(text),'Draft release boundary '+s.id);
+  need(s.status==='draft'&&s.releaseBlocked===true&&['pilot-question','review-question','storyboard'].includes(s.draftLevel)&&[s.title,s.scene,s.learningObjective,s.prompt,s.adultNote,s.limits].every(text),'Draft release boundary '+s.id);
   exact(s.art,['id','brief','status','rights','altDraft'],'Art');
   need(token(s.art.id)&&!artIds.has(s.art.id)&&text(s.art.brief)&&text(s.art.altDraft)&&s.art.status==='brief_only'&&s.art.rights==='pending','Art is not a cleared asset');artIds.add(s.art.id);
   exact(s.review,['expert','pedagogy','rights'],'Review');need(Object.values(s.review).every(v=>v===null),'Authoring cannot grant review approval');
@@ -34,7 +34,7 @@ export function validateDraftBundle(bundle,register){
   for(const r of s.sourceRefs){exact(r,['id','locator','status'],'Source ref');need(sources.has(r.id)&&text(r.locator)&&r.status==='candidate','Unknown or non-candidate source')}
   distinct(s.sourceRefs.map(r=>r.id),'Source refs');
   need(Array.isArray(s.questions)&&s.questions.length<=12,'Questions');
-  if(s.draftLevel==='pilot-question'){need(s.questions.length>=1,'Pilot has no questions');pilots++}else need(s.questions.length===0,'Storyboard cannot have answer keys');
+  if(s.draftLevel==='pilot-question'||s.draftLevel==='review-question'){need(s.questions.length>=1,'Question draft has no questions');if(s.draftLevel==='pilot-question')pilots++}else need(s.questions.length===0,'Storyboard cannot have answer keys');
   distinct(s.questions.map(q=>q?.id),'Question IDs');
   for(const q of s.questions){
    exact(q,['id','prompt','options','sourceRef','locator','review'],'Question');

@@ -1,5 +1,5 @@
 {
-  "version": "0.2",
+  "version": "0.3",
   "status": "research_draft",
   "checkedOn": "2026-12-03",
   "sources": [
@@ -95,6 +95,66 @@
       "locator": "Giới thiệu hiệu lực 01/07/2026",
       "access": "official_summary_checked",
       "scope": "Cảnh báo về thay đổi văn bản hướng dẫn; không dùng làm đáp án cụ thể.",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-WATER-05",
+      "title": "Khuyến cáo phòng chống đuối nước ở trẻ em hè năm 2025",
+      "publisher": "Trường Đại học PCCC / Bộ Công an",
+      "url": "https://hocvienpccc.bocongan.gov.vn/blog/khuyen-cao-phong-chong-duoi-nuoc-o-tre-em-he-nam-2025_6710",
+      "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+      "scope": "Giám sát, tránh nguồn nước tự nhiên và vùng nguy hiểm. Phần cứu nạn dành cho người được tập huấn không chuyển thành thao tác trẻ.",
+      "access": "targeted_search_excerpt_checked",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-FIRE-05",
+      "title": "Hướng dẫn về Phòng cháy, chữa cháy và cứu nạn, cứu hộ cho hộ gia đình",
+      "publisher": "Trường Đại học PCCC / Bộ Công an",
+      "url": "https://hocvienpccc.bocongan.gov.vn/blog/huong-dan-ve-phong-chay-chua-chay-va-cuu-nan-cuu-ho-cho-ho-gia-dinh_5895",
+      "locator": "Đoạn phòng cháy trong sinh hoạt hàng ngày, 13/05/2024",
+      "scope": "Quản lý nguồn lửa/điện, lối thoát, người lớn hướng dẫn trẻ. Bản tóm tắt HTML; chưa đọc bộ tài liệu đính kèm.",
+      "access": "targeted_search_excerpt_checked",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-FIRE-06",
+      "title": "Thực hành kế hoạch thoát nạn khi cháy tại nhà của bạn",
+      "publisher": "Trường Đại học PCCC / Cục Cảnh sát PCCC&CNCH",
+      "url": "https://hocvienpccc.bocongan.gov.vn/blog/thuc-hanh-ke-hoach-thoat-nan-khi-chay-tai-nha-cua-ban_4688",
+      "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+      "scope": "Lập kế hoạch và tập trung dưới hướng dẫn người lớn. Không sao chép thao tác thoát nạn nguy hiểm, hẹn giờ hay thưởng tốc độ; không thay hướng dẫn cho tòa nhà thật.",
+      "access": "targeted_search_excerpt_checked",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-ROAD-06",
+      "title": "Tăng cường bảo đảm an toàn cho học sinh sử dụng dịch vụ đưa đón bằng xe ô tô",
+      "publisher": "Báo Điện tử Chính phủ / Bộ GDĐT",
+      "url": "https://baochinhphu.vn/tang-cuong-bao-dam-an-toan-cho-hoc-sinh-su-dung-dich-vu-dua-don-bang-xe-o-to-102260176.htm",
+      "locator": "Đoạn yêu cầu nhà trường tập huấn học sinh và giáo viên",
+      "scope": "Chỉ dùng cho mục tiêu hỏi và hiểu quy trình nhà trường. Tài liệu năm 2019; chưa đối chiếu toàn bộ quy định mới, không dùng làm hướng dẫn phá kính hoặc thoát xe.",
+      "access": "targeted_search_excerpt_checked",
+      "checkedOn": "2026-12-03",
+      "rights": "reference_only_until_cleared",
+      "humanReview": "pending"
+    },
+    {
+      "id": "VN-ROAD-07",
+      "title": "Bảo đảm an toàn cho học sinh trên đường đến trường",
+      "publisher": "Báo Điện tử Chính phủ TP.HCM",
+      "url": "https://tphcm.baochinhphu.vn/bao-dam-an-toan-cho-hoc-sinh-tren-duong-den-truong-101260922104010671.htm",
+      "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+      "scope": "Nguồn bối cảnh về thay đổi đường đi và thời tiết, không xác định tuyến an toàn hay quy tắc điểm mù.",
+      "access": "targeted_search_excerpt_checked",
       "checkedOn": "2026-12-03",
       "rights": "reference_only_until_cleared",
       "humanReview": "pending"

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "purpose": "review-only authoring candidate; NOT runtime or published",
+  "purpose": "review-only authoring candidate; 12 pilot-question + 48 review-question; NOT runtime or published",
   "status": "draft",
   "scenarios": [
     {
@@ -89,7 +89,7 @@
     },
     {
       "id": "WATER-002",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-early",
@@ -97,7 +97,7 @@
       "title": "Đi chơi gần bờ sông",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Đường làng ven sông; nhóm bạn rủ nhau xuống bãi đất sát nước.",
       "learningObjective": "Nhận diện rủi ro do thiếu giám sát.",
       "prompt": "Em chọn hoạt động nào khi chưa có người lớn giám sát?",
@@ -118,9 +118,42 @@
           "id": "VN-WATER-02",
           "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
           "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Chưa có người lớn đi cùng, bạn rủ An chơi sát bờ sông. An chọn chơi ở đâu?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Xuống nước cùng bạn",
+              "proposedCorrect": false,
+              "feedback": "Bạn cùng tuổi không thay thế người giám sát."
+            },
+            {
+              "id": "o2",
+              "label": "Sân chơi khô, xa bờ",
+              "proposedCorrect": true,
+              "feedback": "Sân ở xa nguồn nước; đợi người lớn hướng dẫn."
+            },
+            {
+              "id": "o3",
+              "label": "Bãi đất sát mép sông",
+              "proposedCorrect": false,
+              "feedback": "Mé bờ có thể nguy hiểm dù chưa xuống nước."
+            }
+          ],
+          "sourceRef": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -132,7 +165,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -140,7 +173,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Xác nhận vị trí sân trên tranh; không đặt khoảng cách an toàn cố định. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -150,7 +183,7 @@
     },
     {
       "id": "WATER-003",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-early",
@@ -158,7 +191,7 @@
       "title": "Hồ bơi và người giám sát",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Hồ bơi hư cấu: khu chờ, người lớn đi cùng, nhân viên trực.",
       "learningObjective": "Nhận diện người giám sát; không coi nhân viên thay thế người chăm sóc.",
       "prompt": "Ghép vai trò hỗ trợ với người có thể giúp trong cảnh.",
@@ -181,7 +214,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An đến hồ bơi với người chăm sóc. Ai cần biết và theo dõi An khi An muốn xuống nước?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Người lớn đi cùng và người có trách nhiệm tại hồ",
+              "proposedCorrect": true,
+              "feedback": "Cần điều kiện giám sát phù hợp; An hỏi trước khi tham gia."
+            },
+            {
+              "id": "o2",
+              "label": "Chỉ bạn nhỏ đang chơi cạnh đó",
+              "proposedCorrect": false,
+              "feedback": "Bạn nhỏ không chịu trách nhiệm giám sát."
+            },
+            {
+              "id": "o3",
+              "label": "Không cần ai biết vì đã có biển hồ bơi",
+              "proposedCorrect": false,
+              "feedback": "Biển thông tin không thay thế giám sát."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -193,7 +254,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -201,7 +262,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần chuyên gia làm rõ vai trò người chăm sóc, nhân viên hồ và quy trình cơ sở. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -211,7 +272,7 @@
     },
     {
       "id": "WATER-004",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-early",
@@ -219,7 +280,7 @@
       "title": "Đồ chơi rơi xuống nước",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một món đồ chơi nổi gần bờ ao, nhân vật ở sân khô.",
       "learningObjective": "Không tự lấy đồ ở nơi nguy hiểm; tìm người lớn.",
       "prompt": "Khi đồ chơi rơi xuống nước, em có thể tìm sự hỗ trợ thế nào?",
@@ -240,9 +301,42 @@
           "id": "VN-WATER-02",
           "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
           "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Quả bóng rơi xuống ao. An còn đang ở trên sân khô. An nên nói gì với người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Con sẽ tự đi sát mép ao",
+              "proposedCorrect": false,
+              "feedback": "Đồ chơi không đáng để tiến gần nguồn nước nguy hiểm."
+            },
+            {
+              "id": "o2",
+              "label": "Con sẽ rủ một bạn xuống lấy",
+              "proposedCorrect": false,
+              "feedback": "Rủ bạn vào vùng nguy hiểm không giải quyết được an toàn."
+            },
+            {
+              "id": "o3",
+              "label": "Bóng rơi xuống ao, con cần người lớn giúp",
+              "proposedCorrect": true,
+              "feedback": "Tìm trợ giúp từ nơi an toàn thay vì tự lấy bóng."
+            }
+          ],
+          "sourceRef": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -254,7 +348,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -262,7 +356,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Suy ra từ phòng ngừa gần nguồn nước; chưa có hướng dẫn riêng về lấy đồ rơi, chờ duyệt. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -272,7 +366,7 @@
     },
     {
       "id": "WATER-005",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-late",
@@ -280,7 +374,7 @@
       "title": "Đi qua nơi ngập",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Đường đi học bị nước che phủ; có tuyến khô trên sơ đồ.",
       "learningObjective": "Nhận diện nước che khuất đường; không mô phỏng lội nước.",
       "prompt": "Em cần quan sát những dấu hiệu nào trước khi chọn tuyến với người lớn?",
@@ -303,7 +397,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Đường đến lớp bị nước che kín mặt đường. Thông tin nào cần báo người lớn để quyết định cách đi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chỉ còn bao lâu tới giờ học",
+              "proposedCorrect": false,
+              "feedback": "Thời gian không cho biết điều kiện của đoạn đường."
+            },
+            {
+              "id": "o2",
+              "label": "Đoạn đường bị ngập và chưa nhìn thấy mặt đường",
+              "proposedCorrect": true,
+              "feedback": "Nước che khuất điều kiện bên dưới; người lớn cần xác minh phương án."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ màu cặp sách của em",
+              "proposedCorrect": false,
+              "feedback": "Màu cặp không giúp đánh giá đoạn ngập."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -315,7 +437,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -323,7 +445,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn cảnh báo mưa lũ nói chung; chưa có quy trình giao thông vùng ngập. Không hướng dẫn lội nước. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -333,7 +455,7 @@
     },
     {
       "id": "WATER-006",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-late",
@@ -341,7 +463,7 @@
       "title": "Áo phao trong chuyến đi",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Bến đò hư cấu có người lớn chuẩn bị thiết bị bảo hộ.",
       "learningObjective": "Nhận biết áo phao và việc người lớn kiểm tra phù hợp.",
       "prompt": "Các thẻ nào liên quan chuẩn bị trước chuyến đi?",
@@ -364,7 +486,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước chuyến đi đò, An cùng người lớn xem đồ chuẩn bị. Món nào cần người lớn kiểm tra phù hợp với An?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Áo phao phù hợp",
+              "proposedCorrect": true,
+              "feedback": "Người lớn có trách nhiệm kiểm tra và hướng dẫn trang bị bảo hộ."
+            },
+            {
+              "id": "o2",
+              "label": "Gối ôm",
+              "proposedCorrect": false,
+              "feedback": "Gối ôm không phải trang bị bảo hộ được xác nhận."
+            },
+            {
+              "id": "o3",
+              "label": "Túi đựng sách",
+              "proposedCorrect": false,
+              "feedback": "Túi sách không thay thế áo phao."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -376,7 +526,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -384,7 +534,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không hướng dẫn cài/mặc chi tiết khi chưa review trang bị và điều kiện tàu. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -478,7 +628,7 @@
     },
     {
       "id": "WATER-008",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "primary-late",
@@ -486,7 +636,7 @@
       "title": "Tìm người lớn hỗ trợ",
       "gameKind": "G06",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Ở công viên ven sông có người chăm sóc và nhân viên trực.",
       "learningObjective": "Ghi nhớ vai trò người lớn phù hợp.",
       "prompt": "Những người nào có thể giúp khi em lo lắng về nước?",
@@ -507,9 +657,42 @@
           "id": "VN-WATER-02",
           "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
           "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An ở công viên ven sông và thấy lo. Ai có thể giúp An tìm hướng dẫn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Một món đồ chơi",
+              "proposedCorrect": false,
+              "feedback": "Đồ chơi không thể thay người hỗ trợ."
+            },
+            {
+              "id": "o2",
+              "label": "Người lớn đi cùng hoặc người phụ trách đã được xác định",
+              "proposedCorrect": true,
+              "feedback": "Người lớn có trách nhiệm có thể hỗ trợ; An không cần tự đến gần nước."
+            },
+            {
+              "id": "o3",
+              "label": "Bạn nhỏ đang bơi",
+              "proposedCorrect": false,
+              "feedback": "Không giao trách nhiệm cứu hộ cho bạn nhỏ."
+            }
+          ],
+          "sourceRef": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -521,7 +704,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -529,7 +712,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Đề xuất nhận diện vai trò; cần review cách xác định người phụ trách. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -623,7 +806,7 @@
     },
     {
       "id": "WATER-010",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -631,7 +814,7 @@
       "title": "Nhận diện dòng nước nguy hiểm",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Kênh sau mưa, mặt nước đục và dòng chảy mạnh trong tranh.",
       "learningObjective": "Nhận diện dòng nước nguy hiểm từ nơi an toàn.",
       "prompt": "Những thông tin nào cần báo cho người lớn trước khi tới gần?",
@@ -654,7 +837,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Từ vị trí khô xa kênh, Minh thấy nước chảy mạnh sau mưa. Thông tin nào quan trọng để báo người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Màu áo của nhóm bạn",
+              "proposedCorrect": false,
+              "feedback": "Màu áo không phản ánh điều kiện nước."
+            },
+            {
+              "id": "o2",
+              "label": "Chỉ số người đang đứng chơi",
+              "proposedCorrect": false,
+              "feedback": "Có người ở đó không chứng minh nước an toàn."
+            },
+            {
+              "id": "o3",
+              "label": "Dòng chảy mạnh và điều kiện sau mưa",
+              "proposedCorrect": true,
+              "feedback": "Đây là dấu hiệu cần người lớn xem xét; không cần tiếp cận để đo."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -666,7 +877,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -674,7 +885,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không mô phỏng ước lượng dòng chảy hoặc cách thoát dòng nước. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -684,7 +895,7 @@
     },
     {
       "id": "WATER-011",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -692,7 +903,7 @@
       "title": "Bối cảnh bến đò",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Bến đò có hàng chờ, khu lên xuống, áo phao và người điều khiển.",
       "learningObjective": "Nhận biết thiết bị bảo hộ và giám sát.",
       "prompt": "Ghép các dấu hiệu chuẩn bị với vai trò người lớn.",
@@ -715,7 +926,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Bến đò có áo phao, người điều khiển và khu vực chờ. Câu hỏi nào nên hỏi người lớn trước chuyến đi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Có thể không cần kiểm tra áo phao không?",
+              "proposedCorrect": false,
+              "feedback": "Không bỏ qua việc chuẩn bị trang bị."
+            },
+            {
+              "id": "o2",
+              "label": "Ai kiểm tra trang bị bảo hộ và hướng dẫn lên đò?",
+              "proposedCorrect": true,
+              "feedback": "Việc chuẩn bị và hướng dẫn thuộc người lớn có trách nhiệm."
+            },
+            {
+              "id": "o3",
+              "label": "Đò nào đi nhanh nhất?",
+              "proposedCorrect": false,
+              "feedback": "Tốc độ không cho biết điều kiện bảo hộ."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -727,7 +966,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -735,7 +974,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần chuyên gia đường thủy xác nhận từng vai trò và cách thể hiện. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -745,7 +984,7 @@
     },
     {
       "id": "WATER-012",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -753,7 +992,7 @@
       "title": "Khu vực nước sau mưa",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Sân chơi sau mưa cạnh khu nước dâng; có vùng khô.",
       "learningObjective": "Phân tích bối cảnh sau mưa, xin người lớn hỗ trợ.",
       "prompt": "Vì sao không nên chọn khu vực nước chưa rõ độ sâu?",
@@ -776,7 +1015,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một khu đất sau mưa có vùng nước đục chưa biết độ sâu. Vì sao Minh cần tránh vùng đó và hỏi người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Không biết điều kiện bên dưới và mức độ nguy hiểm",
+              "proposedCorrect": true,
+              "feedback": "Mặt nước không cung cấp đủ thông tin; tránh tự kiểm tra."
+            },
+            {
+              "id": "o2",
+              "label": "Vì trời đã tạnh nên chắc chắn an toàn",
+              "proposedCorrect": false,
+              "feedback": "Tạnh mưa không xác nhận tình trạng nguồn nước."
+            },
+            {
+              "id": "o3",
+              "label": "Vì bạn đã đi qua nên chắc chắn an toàn",
+              "proposedCorrect": false,
+              "feedback": "Hành động của bạn không thay đánh giá điều kiện."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -788,7 +1055,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -796,7 +1063,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không đưa ngưỡng độ sâu hoặc kỹ thuật kiểm tra nước. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -806,7 +1073,7 @@
     },
     {
       "id": "WATER-013",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -814,7 +1081,7 @@
       "title": "Lựa chọn điểm hoạt động an toàn",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Bản đồ hư cấu: sân khô, hồ có giám sát, khu kênh vắng.",
       "learningObjective": "Phân biệt địa điểm và điều kiện giám sát.",
       "prompt": "Em cần những điều kiện nào để lựa chọn địa điểm vui chơi?",
@@ -835,9 +1102,42 @@
           "id": "VN-WATER-02",
           "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
           "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong bản đồ giả định, khu A là sân khô; khu B là kênh có cảnh báo; khu C là hồ bơi chưa có người giám sát. Hôm nay chưa có người lớn đi cùng, em chọn khu nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Khu B vì gần nhất",
+              "proposedCorrect": false,
+              "feedback": "Gần không đồng nghĩa phù hợp với cảnh báo."
+            },
+            {
+              "id": "o2",
+              "label": "Khu C vì có tên là hồ bơi",
+              "proposedCorrect": false,
+              "feedback": "Tên địa điểm không thay điều kiện giám sát."
+            },
+            {
+              "id": "o3",
+              "label": "Khu A, sân khô được phép chơi",
+              "proposedCorrect": true,
+              "feedback": "Trong điều kiện giả định này, sân khô tránh hoạt động gần nước."
+            }
+          ],
+          "sourceRef": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -849,7 +1149,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -857,7 +1157,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Bản đồ hư cấu, không dùng dẫn đường; review cảnh và điều kiện sân. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -867,7 +1167,7 @@
     },
     {
       "id": "WATER-014",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -875,7 +1175,7 @@
       "title": "Nhìn lại tình huống bạn gặp nạn",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Hai bạn kể lại sự cố giả định từ vị trí an toàn.",
       "learningObjective": "Diễn đạt nhu cầu trợ giúp.",
       "prompt": "Sắp xếp thông tin cần nói với người lớn; không mô phỏng cứu hộ.",
@@ -898,7 +1198,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Từ nơi an toàn, Minh báo người lớn về một bạn gặp sự cố dưới nước. Nội dung nào giúp người lớn hiểu điều đang xảy ra?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Đợi có đủ mọi chi tiết mới báo",
+              "proposedCorrect": false,
+              "feedback": "Có thể báo ngay điều mình đã thấy."
+            },
+            {
+              "id": "o2",
+              "label": "Có bạn cần giúp và vị trí nhìn thấy từ nơi an toàn",
+              "proposedCorrect": true,
+              "feedback": "Thông báo điều quan sát được; người lớn tổ chức trợ giúp."
+            },
+            {
+              "id": "o3",
+              "label": "Đoán chính xác nguyên nhân dù chưa biết",
+              "proposedCorrect": false,
+              "feedback": "Không cần suy đoán để thông báo sự cố."
+            }
+          ],
+          "sourceRef": "VN-WATER-04",
+          "locator": "Mục 2–3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -910,7 +1238,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -918,7 +1246,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không biến thông tin thành quy trình cứu hộ; xác nhận lời gọi trợ giúp với chuyên gia. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -928,7 +1256,7 @@
     },
     {
       "id": "WATER-015",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "water-safety",
       "grade": "lower-secondary",
@@ -936,7 +1264,7 @@
       "title": "Ôn tập bối cảnh sông nước mới",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Thăm quê có ao, cầu nhỏ và khu chơi trên sân.",
       "learningObjective": "Chuyển giao kiến thức phòng ngừa.",
       "prompt": "Em sẽ nhận ra các dấu hiệu cảnh báo nào trong bối cảnh mới?",
@@ -957,9 +1285,42 @@
           "id": "VN-WATER-02",
           "locator": "Thông tin Quyết định 2993/QĐ-BGDĐT",
           "status": "candidate"
+        },
+        {
+          "id": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Về quê, Minh thấy ao có biển cảnh báo bên cạnh sân khô. Điều nào cần lưu ý dù nơi đó quen thuộc?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Vẫn tránh mép ao và hỏi người lớn trước hoạt động gần nước",
+              "proposedCorrect": true,
+              "feedback": "Quen địa điểm không làm mất nguy cơ."
+            },
+            {
+              "id": "o2",
+              "label": "Bỏ qua biển vì từng đến đây",
+              "proposedCorrect": false,
+              "feedback": "Cảnh báo vẫn cần được tôn trọng."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ xem có bạn đi xuống không",
+              "proposedCorrect": false,
+              "feedback": "Hành động của bạn không xác định mức an toàn."
+            }
+          ],
+          "sourceRef": "VN-WATER-05",
+          "locator": "Phần khuyến cáo phòng ngừa, 23/05/2025",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -971,7 +1332,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -979,7 +1340,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cảnh thực tế và biển báo phải được chuyên gia duyệt. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1073,7 +1434,7 @@
     },
     {
       "id": "FIRE-002",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-early",
@@ -1081,7 +1442,7 @@
       "title": "Nguy cơ trong căn bếp",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Căn bếp hư cấu có diêm, bếp và người chăm sóc.",
       "learningObjective": "Không khuyến khích trẻ thử nguồn lửa.",
       "prompt": "Em cần trao đổi với ai khi thấy vật có thể gây cháy?",
@@ -1097,9 +1458,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-05",
+          "locator": "Đoạn phòng cháy trong sinh hoạt hàng ngày, 13/05/2024",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An thấy diêm trên bàn bếp. Ai cần biết để cất giữ phù hợp?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Không cần báo, cứ để em thử",
+              "proposedCorrect": false,
+              "feedback": "Không tự thử nguồn lửa."
+            },
+            {
+              "id": "o2",
+              "label": "Người lớn đang chăm sóc An",
+              "proposedCorrect": true,
+              "feedback": "Người lớn quản lý nguồn lửa; An không thử dùng diêm."
+            },
+            {
+              "id": "o3",
+              "label": "Một bạn nhỏ để cùng chơi",
+              "proposedCorrect": false,
+              "feedback": "Diêm không phải đồ chơi."
+            }
+          ],
+          "sourceRef": "VN-FIRE-05",
+          "locator": "Đoạn phòng cháy trong sinh hoạt hàng ngày, 13/05/2024",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1111,7 +1505,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1119,7 +1513,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Chỉ nhận diện nguy cơ, không minh họa cách tạo lửa. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1129,7 +1523,7 @@
     },
     {
       "id": "FIRE-003",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-early",
@@ -1137,7 +1531,7 @@
       "title": "Nhìn thấy khói trong nhà",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhân vật thấy dấu hiệu khói từ xa, người lớn ở khu vực an toàn.",
       "learningObjective": "Nhận biết báo người lớn; không tự vào kiểm tra khói.",
       "prompt": "Ghép dấu hiệu bất thường với người cần thông báo.",
@@ -1155,7 +1549,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An thấy khói bất thường từ xa, đang cạnh người chăm sóc ở nơi an toàn. An chọn lời báo nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Con thấy có khói ở phía kia",
+              "proposedCorrect": true,
+              "feedback": "Thông báo dấu hiệu cho người lớn; không tự đi kiểm tra."
+            },
+            {
+              "id": "o2",
+              "label": "Con sẽ đi vào xem khói",
+              "proposedCorrect": false,
+              "feedback": "Không cần tới gần khói để báo."
+            },
+            {
+              "id": "o3",
+              "label": "Con không nói vì chưa biết nguyên nhân",
+              "proposedCorrect": false,
+              "feedback": "Không phải biết nguyên nhân mới được báo."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1167,7 +1589,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1175,7 +1597,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Giới hạn ở tình huống người lớn ngay bên cạnh, không thay quy trình khẩn cấp. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1185,7 +1607,7 @@
     },
     {
       "id": "FIRE-004",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-early",
@@ -1193,7 +1615,7 @@
       "title": "Tìm người lớn khi có báo động",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Trong diễn tập trường học, chuông báo và giáo viên hướng dẫn.",
       "learningObjective": "Theo kế hoạch được người lớn hướng dẫn.",
       "prompt": "Em sẽ chú ý lời hướng dẫn của ai?",
@@ -1211,7 +1633,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong buổi diễn tập ở trường, cô giáo đang hướng dẫn cả lớp. An lắng nghe ai?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bạn đang muốn tách nhóm",
+              "proposedCorrect": false,
+              "feedback": "Tách nhóm không phù hợp với buổi diễn tập."
+            },
+            {
+              "id": "o2",
+              "label": "Không cần nghe ai vì từng diễn tập",
+              "proposedCorrect": false,
+              "feedback": "Mỗi lần cần theo chỉ dẫn đang được xác nhận."
+            },
+            {
+              "id": "o3",
+              "label": "Cô giáo phụ trách buổi diễn tập",
+              "proposedCorrect": true,
+              "feedback": "Giáo viên hướng dẫn theo kế hoạch của trường."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1223,7 +1673,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1231,7 +1681,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không dùng như quy tắc tuyệt đối trong mọi vụ cháy. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1241,7 +1691,7 @@
     },
     {
       "id": "FIRE-005",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-late",
@@ -1249,7 +1699,7 @@
       "title": "Biển chỉ dẫn ở trường",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Hành lang trường hư cấu có sơ đồ chỉ dẫn.",
       "learningObjective": "Nhận biết biển chỉ dẫn, không suy ra đường đi thực.",
       "prompt": "Biểu tượng nào là thông tin cần tìm hiểu cùng giáo viên?",
@@ -1265,9 +1715,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Giáo viên đưa sơ đồ của trường trước buổi diễn tập. An muốn hiểu ký hiệu lối ra, nên làm gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chỉ nhìn màu để đoán",
+              "proposedCorrect": false,
+              "feedback": "Màu sắc riêng lẻ không đủ xác định chỉ dẫn."
+            },
+            {
+              "id": "o2",
+              "label": "Hỏi giáo viên ý nghĩa ký hiệu và lối được hướng dẫn",
+              "proposedCorrect": true,
+              "feedback": "Sơ đồ cần được người phụ trách giải thích theo công trình."
+            },
+            {
+              "id": "o3",
+              "label": "Tự chọn bất cứ đường nào trên hình",
+              "proposedCorrect": false,
+              "feedback": "Hình không tự chứng minh tuyến thực tế phù hợp."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1279,7 +1762,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1287,7 +1770,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn về kế hoạch nhà ở, kết hợp hướng dẫn học đường; cần kiểm định ký hiệu trường. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1297,7 +1780,7 @@
     },
     {
       "id": "FIRE-006",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-late",
@@ -1305,7 +1788,7 @@
       "title": "Lối đi bị cản trở",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Sơ đồ diễn tập có hành lang bị cản và giáo viên ở cạnh lớp.",
       "learningObjective": "Nhận diện trở ngại; không tự chọn đường chưa kiểm tra.",
       "prompt": "Em cần báo thông tin gì để giáo viên chọn phương án phù hợp?",
@@ -1321,9 +1804,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-05",
+          "locator": "Đoạn phòng cháy trong sinh hoạt hàng ngày, 13/05/2024",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong buổi diễn tập giả định, An thấy lối được chỉ trên sơ đồ có vật cản. An cần báo thông tin nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Vị trí vật cản trên lối đi để giáo viên xem xét",
+              "proposedCorrect": true,
+              "feedback": "Người phụ trách cần biết trở ngại trước khi xác định phương án."
+            },
+            {
+              "id": "o2",
+              "label": "Chỉ nói em muốn đi nhanh hơn",
+              "proposedCorrect": false,
+              "feedback": "Tốc độ không giải quyết vật cản."
+            },
+            {
+              "id": "o3",
+              "label": "Tự chọn tuyến chưa được kiểm tra",
+              "proposedCorrect": false,
+              "feedback": "Không suy ra tuyến an toàn từ hình giả lập."
+            }
+          ],
+          "sourceRef": "VN-FIRE-05",
+          "locator": "Đoạn phòng cháy trong sinh hoạt hàng ngày, 13/05/2024",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1335,7 +1851,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1343,7 +1859,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không dạy di chuyển vật cản trong sự cố hoặc chọn lối thật. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1437,7 +1953,7 @@
     },
     {
       "id": "FIRE-008",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "primary-late",
@@ -1445,7 +1961,7 @@
       "title": "Nhận diện đồ vật gây cháy",
       "gameKind": "G06",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Tranh đồ dùng gia đình gồm bút, sách, diêm và bật lửa.",
       "learningObjective": "Nhận diện vật có nguy cơ cháy.",
       "prompt": "Những vật nào cần tránh nghịch và hỏi người lớn?",
@@ -1463,7 +1979,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong tranh có sách, bút và bật lửa. Vật nào cần để người lớn quản lý, không dùng để chơi?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bút chì",
+              "proposedCorrect": false,
+              "feedback": "Bút chì không phải vật tạo lửa trong câu hỏi này."
+            },
+            {
+              "id": "o2",
+              "label": "Bật lửa",
+              "proposedCorrect": true,
+              "feedback": "Đây là nguồn lửa, người lớn quản lý."
+            },
+            {
+              "id": "o3",
+              "label": "Cuốn sách",
+              "proposedCorrect": false,
+              "feedback": "Sách không phải vật tạo lửa trong câu hỏi này."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1475,7 +2019,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1483,7 +2027,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không mô phỏng bật lửa; không khẳng định các vật khác luôn vô hại. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1577,7 +2121,7 @@
     },
     {
       "id": "FIRE-010",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1585,7 +2129,7 @@
       "title": "Tình huống báo động chung cư",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Chung cư trong buổi hướng dẫn an toàn; người lớn giải thích sơ đồ.",
       "learningObjective": "Nhận diện điều kiện cụ thể của công trình.",
       "prompt": "Khi nghe báo động, em cần biết thông tin nào từ người có trách nhiệm?",
@@ -1601,9 +2145,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước buổi diễn tập ở chung cư, người phụ trách giới thiệu kế hoạch. Minh cần xác nhận thông tin nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chỉ thời gian đi xuống nhanh nhất",
+              "proposedCorrect": false,
+              "feedback": "Không lấy tốc độ làm mục tiêu."
+            },
+            {
+              "id": "o2",
+              "label": "Tuyến của một tòa nhà khác",
+              "proposedCorrect": false,
+              "feedback": "Mỗi công trình có điều kiện riêng."
+            },
+            {
+              "id": "o3",
+              "label": "Lối đã kiểm tra, điểm tập trung và người hướng dẫn",
+              "proposedCorrect": true,
+              "feedback": "Kế hoạch phụ thuộc tòa nhà và điều kiện thực tế."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1615,7 +2192,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1623,7 +2200,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Chỉ hỏi trong chuẩn bị diễn tập, không tư vấn xử lý báo động thực tế. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1633,7 +2210,7 @@
     },
     {
       "id": "FIRE-011",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1641,7 +2218,7 @@
       "title": "Lựa chọn khi lối quen không dùng được",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Sơ đồ nhà có đường quen được đánh dấu không dùng; người lớn hướng dẫn.",
       "learningObjective": "Không coi một tuyến cố định đúng cho mọi tình huống.",
       "prompt": "Ghép thông tin về đường bị cản và phương án đã kiểm tra.",
@@ -1657,9 +2234,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong bài tập trên giấy, lối A bị đánh dấu không sử dụng, người hướng dẫn đã kiểm tra lối B. Minh hiểu thế nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Lối B đúng trong mọi đám cháy",
+              "proposedCorrect": false,
+              "feedback": "Không có một tuyến đúng cho tất cả sự cố."
+            },
+            {
+              "id": "o2",
+              "label": "Lối A không dùng trong tình huống giả định; xác nhận và theo hướng dẫn về B",
+              "proposedCorrect": true,
+              "feedback": "Tuyến được xác định theo điều kiện và người phụ trách."
+            },
+            {
+              "id": "o3",
+              "label": "Lối A vẫn đúng vì quen thuộc",
+              "proposedCorrect": false,
+              "feedback": "Quen thuộc không có nghĩa luôn dùng được."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1671,7 +2281,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1679,7 +2289,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không xuất bản sơ đồ như chỉ dẫn thoát nạn thực. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1689,7 +2299,7 @@
     },
     {
       "id": "FIRE-012",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1697,7 +2307,7 @@
       "title": "Trao đổi kế hoạch an toàn gia đình",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Gia đình thảo luận tại bàn, có sơ đồ nhà giả định.",
       "learningObjective": "Lập kế hoạch cùng người lớn, không thực hành một mình.",
       "prompt": "Các câu hỏi nào cần trao đổi để hiểu kế hoạch gia đình?",
@@ -1713,9 +2323,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Gia đình đang bàn kế hoạch an toàn. Câu hỏi nào giúp Minh hiểu trách nhiệm của người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Ai hướng dẫn và gia đình tập trung ở đâu theo kế hoạch đã kiểm tra?",
+              "proposedCorrect": true,
+              "feedback": "Kế hoạch cần rõ người hỗ trợ và vị trí tập trung phù hợp."
+            },
+            {
+              "id": "o2",
+              "label": "Ai sẽ hoàn thành nhanh nhất?",
+              "proposedCorrect": false,
+              "feedback": "Không tổ chức thi tốc độ."
+            },
+            {
+              "id": "o3",
+              "label": "Có thể tự thử tình huống có khói không?",
+              "proposedCorrect": false,
+              "feedback": "Không tự tạo nguy hiểm để luyện tập."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1727,7 +2370,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1735,7 +2378,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không hướng dẫn dùng phương tiện thoát hiểm hoặc diễn tập có lửa/khói. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1745,7 +2388,7 @@
     },
     {
       "id": "FIRE-013",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1753,7 +2396,7 @@
       "title": "Nhận diện nguy cơ điện",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Phòng học có ổ cắm và dây điện được đánh dấu bất thường.",
       "learningObjective": "Không tự chạm/sửa thiết bị.",
       "prompt": "Em cần báo dấu hiệu nào cho giáo viên?",
@@ -1771,7 +2414,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Minh thấy dây điện ở lớp có dấu hiệu bất thường trên tranh. Cách trao đổi nào phù hợp?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tự chạm vào để xác định nguyên nhân",
+              "proposedCorrect": false,
+              "feedback": "Không cần chạm thiết bị để báo."
+            },
+            {
+              "id": "o2",
+              "label": "Để bạn nhỏ tự kiểm tra",
+              "proposedCorrect": false,
+              "feedback": "Không giao việc kiểm tra điện cho học sinh."
+            },
+            {
+              "id": "o3",
+              "label": "Báo giáo viên vị trí dây điện có dấu hiệu bất thường",
+              "proposedCorrect": true,
+              "feedback": "Người có trách nhiệm kiểm tra; học sinh không tự sửa."
+            }
+          ],
+          "sourceRef": "VN-FIRE-03",
+          "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1783,7 +2454,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1791,7 +2462,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Dấu hiệu cụ thể và khoảng cách minh họa cần chuyên gia điện/PCCC duyệt. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1801,7 +2472,7 @@
     },
     {
       "id": "FIRE-014",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1809,7 +2480,7 @@
       "title": "Tìm điểm tập trung theo hướng dẫn",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Diễn tập có giáo viên kiểm tra nhóm tại điểm tập trung.",
       "learningObjective": "Hiểu trách nhiệm điểm danh thuộc người lớn.",
       "prompt": "Các thông tin nào cần làm theo hướng dẫn tại điểm tập trung?",
@@ -1825,9 +2496,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Cả lớp đã tới điểm tập trung trong buổi diễn tập. Ai chịu trách nhiệm kiểm tra nhóm?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mỗi bạn tự chọn nơi tập trung khác",
+              "proposedCorrect": false,
+              "feedback": "Cần giữ liên hệ theo kế hoạch diễn tập."
+            },
+            {
+              "id": "o2",
+              "label": "Giáo viên hoặc người được phân công",
+              "proposedCorrect": true,
+              "feedback": "Người có trách nhiệm kiểm tra và hướng dẫn bước tiếp theo."
+            },
+            {
+              "id": "o3",
+              "label": "Một bạn tự quay lại lớp",
+              "proposedCorrect": false,
+              "feedback": "Không giao việc quay lại kiểm tra cho học sinh."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1839,7 +2543,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1847,7 +2551,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Đối chiếu riêng quy trình điểm danh của trường; không yêu cầu trẻ tìm người mất tích. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1857,7 +2561,7 @@
     },
     {
       "id": "FIRE-015",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "fire-safety",
       "grade": "lower-secondary",
@@ -1865,7 +2569,7 @@
       "title": "Ôn tập bối cảnh thoát hiểm mới",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhà văn hóa mới có sơ đồ và người phụ trách.",
       "learningObjective": "Chuyển giao theo bối cảnh và nguồn được duyệt.",
       "prompt": "Em sẽ hỏi thông tin gì trước hoạt động diễn tập?",
@@ -1881,9 +2585,42 @@
           "id": "VN-FIRE-03",
           "locator": "Chung tay xây dựng môi trường học đường an toàn; phần thực tập tại trường",
           "status": "candidate"
+        },
+        {
+          "id": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước buổi diễn tập ở nhà văn hóa chưa từng đến, Minh cần hỏi gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Người phụ trách sẽ hướng dẫn lối và điểm tập trung nào?",
+              "proposedCorrect": true,
+              "feedback": "Công trình mới cần được giới thiệu kế hoạch phù hợp."
+            },
+            {
+              "id": "o2",
+              "label": "Có thể dùng sơ đồ trường cũ không cần kiểm tra?",
+              "proposedCorrect": false,
+              "feedback": "Sơ đồ ở nơi khác không thay kiểm tra."
+            },
+            {
+              "id": "o3",
+              "label": "Ai chạy nhanh nhất sẽ thắng?",
+              "proposedCorrect": false,
+              "feedback": "An toàn không được đo bằng thi tốc độ."
+            }
+          ],
+          "sourceRef": "VN-FIRE-06",
+          "locator": "Mục Lập phương án thoát nạn và An toàn cháy, nổ đối với trẻ em, 07/12/2022",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -1895,7 +2632,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -1903,7 +2640,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần nguồn và review theo địa điểm; chỉ là chuẩn bị trước diễn tập. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -1997,7 +2734,7 @@
     },
     {
       "id": "PERSONAL-002",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-early",
@@ -2005,7 +2742,7 @@
       "title": "Cảm giác không thoải mái",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một lời trêu đùa khiến nhân vật không thoải mái; giáo viên ở gần.",
       "learningObjective": "Nhận diện cảm xúc; không đổ lỗi.",
       "prompt": "Nhân vật có thể tìm sự hỗ trợ như thế nào?",
@@ -2033,7 +2770,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một lời trêu chọc làm An buồn. An muốn được nghe và giúp đỡ. An có thể làm gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tự nhận lỗi về lời trêu của người khác",
+              "proposedCorrect": false,
+              "feedback": "Trách nhiệm không đặt lên người bị trêu."
+            },
+            {
+              "id": "o2",
+              "label": "Nói với giáo viên hoặc người chăm sóc tin cậy",
+              "proposedCorrect": true,
+              "feedback": "An có quyền tìm hỗ trợ; người lớn cần lắng nghe."
+            },
+            {
+              "id": "o3",
+              "label": "Giấu mọi chuyện vì sợ bị trách",
+              "proposedCorrect": false,
+              "feedback": "An không cần giữ chuyện khiến mình lo chỉ vì sợ bị trách."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2045,7 +2810,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2053,7 +2818,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn 111 xác nhận vai trò hỗ trợ, không phải bộ quy tắc chống bắt nạt; cần giáo viên duyệt. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2063,7 +2828,7 @@
     },
     {
       "id": "PERSONAL-003",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-early",
@@ -2071,7 +2836,7 @@
       "title": "Quà tặng và yêu cầu đi theo",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một người đưa quà và đề nghị nhân vật đi theo; người chăm sóc ở gần.",
       "learningObjective": "Nhận ra cần hỗ trợ, không đánh giá qua vẻ ngoài.",
       "prompt": "Nhân vật cần xác nhận điều gì với người lớn tin cậy?",
@@ -2099,7 +2864,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Có người đưa quà và rủ An đi theo. Người chăm sóc tin cậy đang ở gần. An có thể nói gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Con muốn hỏi người đang chăm sóc con trước",
+              "proposedCorrect": true,
+              "feedback": "An có thể tìm người lớn hỗ trợ khi chưa rõ lời đề nghị."
+            },
+            {
+              "id": "o2",
+              "label": "Con phải đi theo vì được tặng quà",
+              "proposedCorrect": false,
+              "feedback": "Món quà không tạo nghĩa vụ đi theo."
+            },
+            {
+              "id": "o3",
+              "label": "Con không được hỏi ai vì người đó muốn vậy",
+              "proposedCorrect": false,
+              "feedback": "An có thể hỏi người tin cậy."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2111,7 +2904,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2119,7 +2912,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Suy ra từ quyền tìm hỗ trợ; cần nguồn riêng về tình huống dụ dỗ; không phân loại người theo vẻ ngoài. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2129,7 +2922,7 @@
     },
     {
       "id": "PERSONAL-004",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-early",
@@ -2137,7 +2930,7 @@
       "title": "Tìm người lớn tin cậy",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhân vật muốn nói về chuyện khiến mình lo; nhiều người lớn hư cấu.",
       "learningObjective": "Nhận diện vai trò hỗ trợ.",
       "prompt": "Ai có thể lắng nghe và giúp nhân vật tìm hỗ trợ?",
@@ -2165,7 +2958,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An muốn kể một chuyện làm mình lo. Người nào có thể giúp An tìm hỗ trợ?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bất cứ tài khoản lạ trên mạng",
+              "proposedCorrect": false,
+              "feedback": "Không cần chia sẻ chuyện riêng với tài khoản không xác định."
+            },
+            {
+              "id": "o2",
+              "label": "Không ai cả",
+              "proposedCorrect": false,
+              "feedback": "Có người và dịch vụ có trách nhiệm hỗ trợ trẻ."
+            },
+            {
+              "id": "o3",
+              "label": "Một người lớn An tin cậy và sẵn sàng lắng nghe",
+              "proposedCorrect": true,
+              "feedback": "Người lớn cần giúp trẻ được bảo vệ và tìm kênh phù hợp."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2177,7 +2998,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2185,7 +3006,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Không yêu cầu ghi tên người thật; chuyên gia duyệt tiêu chí người tin cậy. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2195,7 +3016,7 @@
     },
     {
       "id": "PERSONAL-005",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-late",
@@ -2203,7 +3024,7 @@
       "title": "Bị lạc nơi đông người",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Hội chợ đông người; nhân vật không nhìn thấy người đi cùng.",
       "learningObjective": "Cần quy trình theo bối cảnh và xác minh người hỗ trợ.",
       "prompt": "Nhân vật có thể tìm hỗ trợ ở đâu trong bối cảnh này?",
@@ -2231,7 +3052,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước khi đi hội chợ, An và người chăm sóc đang thống nhất cách tìm trợ giúp nếu bị lạc. An nên hỏi điều gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Có phải nhớ đường bằng cách tự đi thử không?",
+              "proposedCorrect": false,
+              "feedback": "Không yêu cầu An tự tách khỏi người chăm sóc để luyện."
+            },
+            {
+              "id": "o2",
+              "label": "Người hoặc điểm hỗ trợ nào được ban tổ chức và người chăm sóc xác nhận?",
+              "proposedCorrect": true,
+              "feedback": "Nên có kế hoạch trước, không suy đoán người hỗ trợ theo hình thức."
+            },
+            {
+              "id": "o3",
+              "label": "Có thể đi theo bất cứ người nào vẫy tay không?",
+              "proposedCorrect": false,
+              "feedback": "Cần xác nhận người có trách nhiệm."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2243,7 +3092,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2251,7 +3100,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn 111 chỉ là kênh hỗ trợ chung; cần quy trình bị lạc tại địa điểm cụ thể. Câu hỏi chuẩn bị trước, không phải xử lý thật. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2345,7 +3194,7 @@
     },
     {
       "id": "PERSONAL-007",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-late",
@@ -2353,7 +3202,7 @@
       "title": "Lời nói từ chối",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Trong trò chơi nhóm, nhân vật không muốn tham gia một hành động.",
       "learningObjective": "Tập câu nói trung tính, không đánh giá phản ứng thật.",
       "prompt": "Nhân vật có thể diễn đạt lời từ chối thế nào?",
@@ -2381,7 +3230,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong trò chơi nhóm, An không muốn tham gia một cử chỉ chào hỏi. An có thể nói câu nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mình phải làm dù không muốn",
+              "proposedCorrect": false,
+              "feedback": "Không nên ép buộc một cử chỉ giao tiếp."
+            },
+            {
+              "id": "o2",
+              "label": "Mình phải làm bạn vui bằng mọi cách",
+              "proposedCorrect": false,
+              "feedback": "An không chịu trách nhiệm đáp ứng mọi mong muốn của bạn."
+            },
+            {
+              "id": "o3",
+              "label": "Mình không muốn làm vậy, mình chọn cách chào khác",
+              "proposedCorrect": true,
+              "feedback": "Mong muốn của An cần được tôn trọng."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-04",
+          "locator": "Trang in 49; phần bảo vệ trẻ khỏi xâm hại; điều khoản bản quyền đầu sách",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2393,7 +3270,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2401,7 +3278,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn cho người chăm sóc 0–8 tuổi; cần nguồn phù hợp lớp 3–5 và ngoại lệ chăm sóc/y tế. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2411,7 +3288,7 @@
     },
     {
       "id": "PERSONAL-008",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "primary-late",
@@ -2419,7 +3296,7 @@
       "title": "Khi người đầu tiên chưa lắng nghe",
       "gameKind": "G06",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "An đã nhờ một người lớn nhưng chưa được lắng nghe.",
       "learningObjective": "Tìm tiếp người tin cậy, không bắt trẻ chịu trách nhiệm.",
       "prompt": "Còn những vai trò nào có thể hỗ trợ An?",
@@ -2447,7 +3324,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An đã tìm một người lớn nhưng chưa được nghe. An có thể tìm sự hỗ trợ ở đâu nữa?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Đăng chuyện riêng công khai để mọi người biết",
+              "proposedCorrect": false,
+              "feedback": "Có thể tìm kênh hỗ trợ mà không phải công khai chuyện riêng."
+            },
+            {
+              "id": "o2",
+              "label": "Người lớn tin cậy khác hoặc kênh bảo vệ trẻ em phù hợp",
+              "proposedCorrect": true,
+              "feedback": "Có nhiều kênh hỗ trợ; không phải chỉ có một lần tìm giúp đỡ."
+            },
+            {
+              "id": "o3",
+              "label": "Không cần tìm nữa vì đã hỏi một lần",
+              "proposedCorrect": false,
+              "feedback": "Lần đầu chưa được nghe không làm mất quyền được bảo vệ."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-02",
+          "locator": "Nhiệm vụ, liên hệ",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2459,7 +3364,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2467,7 +3372,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn xác nhận chức năng 111; quy trình theo độ tuổi và tình huống cần review. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2477,7 +3382,7 @@
     },
     {
       "id": "PERSONAL-009",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2485,7 +3390,7 @@
       "title": "Áp lực từ nhóm bạn",
       "gameKind": "G02",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhóm bạn gây áp lực để nhân vật làm điều không muốn.",
       "learningObjective": "Nhận diện áp lực, quyền tìm trợ giúp.",
       "prompt": "Dấu hiệu nào cho thấy mong muốn của bạn chưa được tôn trọng?",
@@ -2513,7 +3418,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Nhóm bạn vẫn ép Minh tham gia dù Minh nói không muốn. Dấu hiệu nào cho thấy lựa chọn của Minh chưa được tôn trọng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Nhóm vẫn gây sức ép sau khi Minh bày tỏ mong muốn",
+              "proposedCorrect": true,
+              "feedback": "Minh có quyền tìm người lớn hỗ trợ."
+            },
+            {
+              "id": "o2",
+              "label": "Các bạn cùng mặc một kiểu áo",
+              "proposedCorrect": false,
+              "feedback": "Trang phục không quyết định sự tôn trọng."
+            },
+            {
+              "id": "o3",
+              "label": "Nhóm có đông người",
+              "proposedCorrect": false,
+              "feedback": "Số người không tự xác định hành vi gây áp lực."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2525,7 +3458,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2533,7 +3466,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn THCS mới đọc trích đoạn mục tiêu; cần căn cứ cụ thể về áp lực bạn bè. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2543,7 +3476,7 @@
     },
     {
       "id": "PERSONAL-010",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2551,7 +3484,7 @@
       "title": "Yêu cầu gặp riêng gây bất an",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một lời mời gặp riêng khiến nhân vật thấy lo.",
       "learningObjective": "Tìm hỗ trợ, không mô tả hành vi xâm hại.",
       "prompt": "Nhân vật có thể trao đổi với ai trước khi quyết định?",
@@ -2579,7 +3512,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một lời mời gặp riêng khiến Minh thấy bất an. Minh có thể làm gì trước khi quyết định?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Giữ kín chỉ vì người mời muốn thế",
+              "proposedCorrect": false,
+              "feedback": "Mong muốn của người mời không ngăn Minh tìm hỗ trợ."
+            },
+            {
+              "id": "o2",
+              "label": "Cho rằng phải đồng ý vì đã quen người đó",
+              "proposedCorrect": false,
+              "feedback": "Quen biết không tạo nghĩa vụ đồng ý."
+            },
+            {
+              "id": "o3",
+              "label": "Trao đổi với người lớn tin cậy để được hỗ trợ",
+              "proposedCorrect": true,
+              "feedback": "Minh có thể chia sẻ mối lo mà không cần tự xử lý."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2591,7 +3552,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2599,7 +3560,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần chuyên gia xác nhận các ngoại lệ và cách tìm hỗ trợ; không yêu cầu tiết lộ trải nghiệm thật. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2609,7 +3570,7 @@
     },
     {
       "id": "PERSONAL-011",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2617,7 +3578,7 @@
       "title": "Ranh giới cá nhân trong nhóm",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhóm học sinh thảo luận các cách chào hỏi.",
       "learningObjective": "Hiểu sự đồng thuận trong giao tiếp thông thường.",
       "prompt": "Ghép lời nói tôn trọng với tình huống phù hợp.",
@@ -2645,7 +3606,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một bạn nói muốn vẫy tay thay vì ôm. Câu trả lời nào thể hiện tôn trọng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Bạn từ chối thì phải giải thích chuyện riêng",
+              "proposedCorrect": false,
+              "feedback": "Bạn không cần kể chuyện riêng để được tôn trọng."
+            },
+            {
+              "id": "o2",
+              "label": "Được, chúng mình vẫy tay chào nhé",
+              "proposedCorrect": true,
+              "feedback": "Tôn trọng lựa chọn giao tiếp của bạn."
+            },
+            {
+              "id": "o3",
+              "label": "Bạn phải ôm mình mới được",
+              "proposedCorrect": false,
+              "feedback": "Không ép một cử chỉ thân mật."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2657,7 +3646,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2665,7 +3654,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn THCS chỉ xác nhận mục tiêu tìm hỗ trợ; cần nguồn bổ sung về đồng thuận. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2675,7 +3664,7 @@
     },
     {
       "id": "PERSONAL-012",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2683,7 +3672,7 @@
       "title": "Nhận biết thao túng bằng quà tặng",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một món quà được dùng để gây áp lực trong câu chuyện hư cấu.",
       "learningObjective": "Nhận biết áp lực không phụ thuộc quà tặng.",
       "prompt": "Dấu hiệu nào cho thấy cần hỏi người lớn tin cậy?",
@@ -2711,7 +3700,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong câu chuyện, một món quà được dùng để ép Minh làm điều Minh không muốn. Điều nào cần được chú ý?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Sự gây áp lực và quyền tìm hỗ trợ của Minh",
+              "proposedCorrect": true,
+              "feedback": "Món quà không tạo nghĩa vụ chấp nhận yêu cầu."
+            },
+            {
+              "id": "o2",
+              "label": "Giá tiền món quà",
+              "proposedCorrect": false,
+              "feedback": "Giá không xác định yêu cầu có phù hợp hay không."
+            },
+            {
+              "id": "o3",
+              "label": "Người đưa quà ăn mặc thế nào",
+              "proposedCorrect": false,
+              "feedback": "Vẻ ngoài không xác định hành vi."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2723,7 +3740,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2731,7 +3748,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần nguồn trực tiếp về thao túng và review bảo vệ trẻ; không mô tả phương thức xâm hại. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2830,7 +3847,7 @@
     },
     {
       "id": "PERSONAL-014",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2838,7 +3855,7 @@
       "title": "Hỗ trợ bạn tìm người lớn tin cậy",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một người bạn kể rằng đang lo lắng; hai bạn ở sân trường.",
       "learningObjective": "Lắng nghe và kết nối người có trách nhiệm.",
       "prompt": "Những cách hỗ trợ nào không buộc bạn kể chi tiết?",
@@ -2866,7 +3883,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Bạn nói với Minh rằng đang lo lắng nhưng chưa muốn kể chi tiết. Minh có thể đáp lại thế nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Mình sẽ đăng câu chuyện của bạn lên mạng",
+              "proposedCorrect": false,
+              "feedback": "Không công khai chuyện riêng của bạn."
+            },
+            {
+              "id": "o2",
+              "label": "Mình sẽ lắng nghe và cùng tìm người lớn có trách nhiệm nếu bạn muốn",
+              "proposedCorrect": true,
+              "feedback": "Có thể hỗ trợ mà không ép bạn kể lại; người lớn chịu trách nhiệm bảo vệ."
+            },
+            {
+              "id": "o3",
+              "label": "Bạn phải kể hết để mình tin",
+              "proposedCorrect": false,
+              "feedback": "Không đặt điều kiện phải kể chi tiết mới được giúp."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2878,7 +3923,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2886,7 +3931,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần safeguarding reviewer xác nhận trường hợp cần báo nguy hiểm ngay; không hứa giữ bí mật tuyệt đối. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -2896,7 +3941,7 @@
     },
     {
       "id": "PERSONAL-015",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "personal-safety",
       "grade": "lower-secondary",
@@ -2904,7 +3949,7 @@
       "title": "Ôn tập tình huống ranh giới mới",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Tình huống mới về một lời đề nghị gây khó chịu.",
       "learningObjective": "Chuyển giao ranh giới và tìm hỗ trợ.",
       "prompt": "Nhân vật có thể nhận diện và tìm trợ giúp ra sao?",
@@ -2932,7 +3977,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một yêu cầu làm Minh khó chịu và Minh chưa biết xử lý thế nào. Điều nào vẫn đúng dù là người quen hay bạn bè?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Minh có thể tìm người lớn tin cậy hỗ trợ",
+              "proposedCorrect": true,
+              "feedback": "Quan hệ quen biết không làm mất quyền tìm giúp đỡ."
+            },
+            {
+              "id": "o2",
+              "label": "Minh phải tự giải quyết mọi chuyện",
+              "proposedCorrect": false,
+              "feedback": "Trẻ không chịu trách nhiệm tự xử lý mọi nguy cơ."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ người lạ mới có thể gây bất an",
+              "proposedCorrect": false,
+              "feedback": "Không đánh giá nguy cơ chỉ bằng việc có quen hay không."
+            }
+          ],
+          "sourceRef": "VN-PERSONAL-05",
+          "locator": "Mục tiêu chuyên đề; trang in 10–11 (trích đoạn tìm kiếm)",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -2944,7 +4017,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -2952,7 +4025,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần nguồn theo độ tuổi về ranh giới, không suy ra một phản ứng luôn bắt buộc. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3046,7 +4119,7 @@
     },
     {
       "id": "ROAD-002",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-early",
@@ -3054,7 +4127,7 @@
       "title": "Đèn tín hiệu",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Nhân vật chờ cùng người lớn tại tín hiệu dành cho người đi bộ.",
       "learningObjective": "Phân biệt tín hiệu phù hợp với người đi bộ.",
       "prompt": "Tín hiệu nào cho thấy chưa được đi?",
@@ -3077,7 +4150,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "An đang chờ cùng người lớn ở đèn dành cho người đi bộ. Đèn báo chưa được đi. An làm gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Đi vì sắp muộn học",
+              "proposedCorrect": false,
+              "feedback": "Thời gian không thay điều kiện sang đường."
+            },
+            {
+              "id": "o2",
+              "label": "Chờ và làm theo báo hiệu cùng người lớn",
+              "proposedCorrect": true,
+              "feedback": "Không sang đường khi tín hiệu chưa cho phép."
+            },
+            {
+              "id": "o3",
+              "label": "Chạy theo một bạn vừa đi",
+              "proposedCorrect": false,
+              "feedback": "Hành động của bạn không thay báo hiệu."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3089,7 +4190,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3097,7 +4198,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Điều 11 và 30: xác nhận loại tín hiệu dành cho người đi bộ, thứ tự hiệu lệnh; không chỉ dựa màu. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3107,7 +4208,7 @@
     },
     {
       "id": "ROAD-003",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-early",
@@ -3115,7 +4216,7 @@
       "title": "Cổng trường đông xe",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Cổng trường có xe đang di chuyển và khu vực chờ.",
       "learningObjective": "Nhận diện môi trường đông xe.",
       "prompt": "Ghép khu vực được người lớn hướng dẫn với tình huống.",
@@ -3138,7 +4239,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Cổng trường đông xe, cô giáo chỉ khu vực chờ trên vỉa hè. An chọn vị trí nào trong tranh?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Khu vực chờ cô đã xác nhận trên vỉa hè",
+              "proposedCorrect": true,
+              "feedback": "Tranh có khu vực người đi bộ được chỉ dẫn."
+            },
+            {
+              "id": "o2",
+              "label": "Giữa dòng xe đang chạy",
+              "proposedCorrect": false,
+              "feedback": "Không phải khu vực chờ được xác nhận."
+            },
+            {
+              "id": "o3",
+              "label": "Một chỗ không rõ có thuộc đường xe hay không",
+              "proposedCorrect": false,
+              "feedback": "Cần người lớn xác nhận trước."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3150,7 +4279,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3158,7 +4287,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Điều 30 về người đi bộ; hình minh họa và khu vực chờ riêng của trường cần review. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3252,7 +4381,7 @@
     },
     {
       "id": "ROAD-005",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-late",
@@ -3260,7 +4389,7 @@
       "title": "Đi bộ cùng người lớn",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Sơ đồ đường có vỉa hè, vạch sang đường và người lớn đi cùng.",
       "learningObjective": "Nhận diện không gian dành cho người đi bộ.",
       "prompt": "Em nhận ra tuyến đi bộ nào cần thảo luận cùng người lớn?",
@@ -3283,7 +4412,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trên sơ đồ có vỉa hè, vạch sang đường và đường xe chạy. Khi đi cùng người lớn, An muốn hỏi tuyến đi bộ nào?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Tuyến không rõ báo hiệu",
+              "proposedCorrect": false,
+              "feedback": "Cần xác nhận trước khi chọn."
+            },
+            {
+              "id": "o2",
+              "label": "Tuyến trên vỉa hè và vị trí sang đường được báo hiệu",
+              "proposedCorrect": true,
+              "feedback": "Nhận diện không gian người đi bộ và hỏi người lớn về điều kiện."
+            },
+            {
+              "id": "o3",
+              "label": "Tuyến giữa dòng xe vì ngắn hơn",
+              "proposedCorrect": false,
+              "feedback": "Độ ngắn không thay quy định đi bộ."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3295,7 +4452,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3303,7 +4460,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Điều 30, không coi đường vẽ là bảo đảm an toàn tuyệt đối. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3313,7 +4470,7 @@
     },
     {
       "id": "ROAD-006",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-late",
@@ -3321,7 +4478,7 @@
       "title": "Đi xe đưa đón",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Xe đưa đón hư cấu đang dừng; người phụ trách hướng dẫn.",
       "learningObjective": "Nguồn riêng về xe đưa đón cần bổ sung.",
       "prompt": "Những thông tin nào cần nghe trước khi lên hoặc xuống xe?",
@@ -3342,9 +4499,42 @@
           "id": "VN-ROAD-05",
           "locator": "Giới thiệu hiệu lực 01/07/2026",
           "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-06",
+          "locator": "Đoạn yêu cầu nhà trường tập huấn học sinh và giáo viên",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trước lần đầu đi xe đưa đón của trường, An cần hỏi người phụ trách điều gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Quy trình lên xuống và người hướng dẫn của chuyến xe",
+              "proposedCorrect": true,
+              "feedback": "Nhà trường cần hướng dẫn kỹ năng phù hợp; An hỏi người có trách nhiệm."
+            },
+            {
+              "id": "o2",
+              "label": "Xe nào chạy nhanh nhất",
+              "proposedCorrect": false,
+              "feedback": "Tốc độ không phải tiêu chí an toàn."
+            },
+            {
+              "id": "o3",
+              "label": "Có thể tự thử thiết bị thoát hiểm không",
+              "proposedCorrect": false,
+              "feedback": "Không yêu cầu trẻ tự thử thiết bị nguy hiểm."
+            }
+          ],
+          "sourceRef": "VN-ROAD-06",
+          "locator": "Đoạn yêu cầu nhà trường tập huấn học sinh và giáo viên",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3356,7 +4546,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3364,7 +4554,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn 2019 chỉ hỗ trợ mục tiêu được tập huấn; cần luật hiện hành và quy trình nhà trường. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3374,7 +4564,7 @@
     },
     {
       "id": "ROAD-007",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-late",
@@ -3382,7 +4572,7 @@
       "title": "Đồ vật rơi ra đường",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một đồ chơi lăn ra đường, người lớn đứng cạnh nhân vật.",
       "learningObjective": "Không khuyến khích chạy ra đường lấy đồ.",
       "prompt": "Nhân vật nên tìm sự hỗ trợ thế nào?",
@@ -3405,7 +4595,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Bóng lăn ra đường có xe, người lớn đứng cạnh An trên vỉa hè. An chọn nói gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Con chạy theo bóng ngay",
+              "proposedCorrect": false,
+              "feedback": "Đồ chơi không đáng để chạy vào đường xe."
+            },
+            {
+              "id": "o2",
+              "label": "Con nhờ bạn nhỏ chạy ra lấy",
+              "proposedCorrect": false,
+              "feedback": "Không chuyển nguy cơ cho bạn nhỏ."
+            },
+            {
+              "id": "o3",
+              "label": "Bóng ra đường rồi, con cần người lớn giúp",
+              "proposedCorrect": true,
+              "feedback": "Không tự chạy ra đường lấy bóng."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3417,7 +4635,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3425,7 +4643,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Suy ra từ nguyên tắc không gian đi bộ; cần nguồn riêng về đồ rơi, không hướng dẫn người lớn lấy đồ. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3435,7 +4653,7 @@
     },
     {
       "id": "ROAD-008",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "primary-late",
@@ -3443,7 +4661,7 @@
       "title": "Nhận diện xe đang di chuyển",
       "gameKind": "G06",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Tranh cổng trường có xe đang chạy và xe đỗ.",
       "learningObjective": "Quan sát từ nơi an toàn; cần kiểm duyệt hình.",
       "prompt": "Những dấu hiệu nào cho thấy phương tiện có thể di chuyển?",
@@ -3466,7 +4684,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong tranh cổng trường có xe đang di chuyển và xe đỗ. Điều nào An không được kết luận chỉ vì thấy một xe đang đứng?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Có thể hỏi người lớn về khu vực chờ",
+              "proposedCorrect": false,
+              "feedback": "Hỏi người lớn là một cách tìm hướng dẫn."
+            },
+            {
+              "id": "o2",
+              "label": "Xe đó sẽ luôn đứng yên",
+              "proposedCorrect": true,
+              "feedback": "Trạng thái hiện tại không xác nhận xe sẽ không di chuyển."
+            },
+            {
+              "id": "o3",
+              "label": "Cổng trường có cả xe và người đi bộ",
+              "proposedCorrect": false,
+              "feedback": "Đó là thông tin nhìn thấy trong tranh."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3478,7 +4724,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3486,7 +4732,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Câu hỏi nhận diện giới hạn quan sát; cần nguồn về chuyển động phương tiện và hình ảnh thực tế. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3496,7 +4742,7 @@
     },
     {
       "id": "ROAD-009",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3504,7 +4750,7 @@
       "title": "Điểm mù phương tiện",
       "gameKind": "G02",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Xe tải hư cấu đứng ở bãi; sơ đồ tầm nhìn dành cho người lớn duyệt.",
       "learningObjective": "Không dạy khoảng cách cụ thể khi chưa có căn cứ.",
       "prompt": "Những vùng nào cần chuyên gia giải thích về điểm mù?",
@@ -3525,9 +4771,42 @@
           "id": "VN-ROAD-05",
           "locator": "Giới thiệu hiệu lực 01/07/2026",
           "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trong buổi học có sơ đồ xe tải, Minh muốn hiểu vùng người lái khó quan sát. Câu hỏi nào nên đặt cho chuyên gia?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Những khu vực nào trên sơ đồ cần người hướng dẫn kiểm chứng?",
+              "proposedCorrect": true,
+              "feedback": "Không tự suy ra vùng nhìn từ hình minh họa."
+            },
+            {
+              "id": "o2",
+              "label": "Một khoảng cách cố định có đúng với mọi xe không cần kiểm tra?",
+              "proposedCorrect": false,
+              "feedback": "Loại xe và điều kiện có thể khác nhau."
+            },
+            {
+              "id": "o3",
+              "label": "Có thể tới gần xe để tự thử không?",
+              "proposedCorrect": false,
+              "feedback": "Không yêu cầu học sinh tới gần phương tiện để thử."
+            }
+          ],
+          "sourceRef": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3539,7 +4818,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3547,7 +4826,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn hiện tại chỉ bối cảnh ATGT; chưa có căn cứ chuyên biệt điểm mù. Không đưa khoảng cách, sơ đồ điểm mù hay thao tác. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3641,7 +4920,7 @@
     },
     {
       "id": "ROAD-011",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3649,7 +4928,7 @@
       "title": "Đi đường trong mưa",
       "gameKind": "G03",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Đường mưa hư cấu, vũng nước và tầm nhìn hạn chế.",
       "learningObjective": "Nhận diện điều kiện thời tiết ảnh hưởng an toàn.",
       "prompt": "Những dấu hiệu nào cần cân nhắc khi chọn cách đi cùng người lớn?",
@@ -3670,9 +4949,42 @@
           "id": "VN-ROAD-05",
           "locator": "Giới thiệu hiệu lực 01/07/2026",
           "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Trên đường sau mưa, Minh thấy tầm nhìn hạn chế và đoạn đường có nước. Thông tin nào nên trao đổi với người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Chỉ giờ tan học",
+              "proposedCorrect": false,
+              "feedback": "Thời gian không thay kiểm tra tuyến."
+            },
+            {
+              "id": "o2",
+              "label": "Điều kiện quan sát và đoạn đường bị ảnh hưởng",
+              "proposedCorrect": true,
+              "feedback": "Người lớn cần kiểm tra điều kiện và phương án đi lại."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ màu xe đi qua",
+              "proposedCorrect": false,
+              "feedback": "Màu xe không xác định điều kiện đường."
+            }
+          ],
+          "sourceRef": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3684,7 +4996,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3692,7 +5004,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn bối cảnh, không hướng dẫn chạy xe trong mưa hoặc qua nước. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3702,7 +5014,7 @@
     },
     {
       "id": "ROAD-012",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3710,7 +5022,7 @@
       "title": "Quan sát khi tầm nhìn bị che",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một xe đỗ che tầm nhìn tại nơi sang đường.",
       "learningObjective": "Không suy ra điểm mù hoặc khoảng cách cố định.",
       "prompt": "Em cần hỏi người lớn điều gì trước khi qua đường?",
@@ -3733,7 +5045,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Một xe đỗ làm Minh chưa nhìn rõ đường tại vị trí sang đường. Minh đi cùng người lớn và cần hỏi gì?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Điều kiện quan sát và báo hiệu đã được người lớn kiểm tra chưa?",
+              "proposedCorrect": true,
+              "feedback": "Không suy ra có thể sang đường chỉ vì có vạch."
+            },
+            {
+              "id": "o2",
+              "label": "Có thể đi ngay nếu thấy một bạn qua?",
+              "proposedCorrect": false,
+              "feedback": "Hành động của bạn không thay quan sát và báo hiệu."
+            },
+            {
+              "id": "o3",
+              "label": "Có thể coi xe đỗ luôn không ảnh hưởng tầm nhìn?",
+              "proposedCorrect": false,
+              "feedback": "Xe đỗ có thể che thông tin cần quan sát."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3745,7 +5085,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3753,7 +5093,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Điều 30 về sang đường; cần căn cứ chuyên biệt tầm nhìn, không mô phỏng cách bước ra sau xe. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3763,7 +5103,7 @@
     },
     {
       "id": "ROAD-013",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3771,7 +5111,7 @@
       "title": "Áp lực bạn bè vi phạm an toàn",
       "gameKind": "G05",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Bạn rủ đi tắt không tuân thủ báo hiệu trong sơ đồ giả lập.",
       "learningObjective": "Không chạy theo áp lực vi phạm.",
       "prompt": "Nhân vật có thể lựa chọn và giải thích ra sao?",
@@ -3794,7 +5134,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Bạn rủ Minh đi tắt qua nơi không tuân thủ báo hiệu vì sắp muộn. Cách giải thích nào phù hợp?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Đi theo vì cả nhóm đồng ý",
+              "proposedCorrect": false,
+              "feedback": "Số người không thay quy định."
+            },
+            {
+              "id": "o2",
+              "label": "Bỏ qua báo hiệu nếu thấy đường vắng",
+              "proposedCorrect": false,
+              "feedback": "Đường vắng không thay hiệu lệnh."
+            },
+            {
+              "id": "o3",
+              "label": "Mình chọn cách tuân thủ báo hiệu và tìm hướng dẫn nếu cần",
+              "proposedCorrect": true,
+              "feedback": "Áp lực thời gian và bạn bè không thay quy định."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3806,7 +5174,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3814,7 +5182,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Cần kiểm tra tình huống báo hiệu cụ thể; bản đồ hư cấu. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3824,7 +5192,7 @@
     },
     {
       "id": "ROAD-014",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3832,7 +5200,7 @@
       "title": "Lựa chọn tuyến đường quen thuộc",
       "gameKind": "G04",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Bản đồ tuyến quen có đoạn đường thi công.",
       "learningObjective": "Nhận diện điều kiện thay đổi, không dùng như dẫn đường thật.",
       "prompt": "Các thông tin nào cần kiểm tra lại với người lớn?",
@@ -3853,9 +5221,42 @@
           "id": "VN-ROAD-05",
           "locator": "Giới thiệu hiệu lực 01/07/2026",
           "status": "candidate"
+        },
+        {
+          "id": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tuyến quen đến trường có đoạn thi công và thông báo thay đổi. Minh cần xác nhận gì với người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Đi theo tuyến cũ vì từng quen",
+              "proposedCorrect": false,
+              "feedback": "Quen tuyến không bảo đảm hiện tại còn phù hợp."
+            },
+            {
+              "id": "o2",
+              "label": "Cảnh báo mới và phương án đi lại đã được kiểm tra",
+              "proposedCorrect": true,
+              "feedback": "Điều kiện tuyến có thể thay đổi; không dùng bản đồ cũ một cách máy móc."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ thời gian đi nhanh nhất",
+              "proposedCorrect": false,
+              "feedback": "Tốc độ không thay kiểm tra."
+            }
+          ],
+          "sourceRef": "VN-ROAD-07",
+          "locator": "Phần cảnh báo, phương án đi lại thay thế, trao đổi với cha mẹ học sinh",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3867,7 +5268,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3875,7 +5276,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Nguồn bối cảnh về cảnh báo và phương án thay thế; không tạo tuyến dẫn đường thật. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,
@@ -3885,7 +5286,7 @@
     },
     {
       "id": "ROAD-015",
-      "revision": 1,
+      "revision": 2,
       "locale": "vi-VN",
       "topic": "road-safety",
       "grade": "lower-secondary",
@@ -3893,7 +5294,7 @@
       "title": "Ôn tập bối cảnh giao thông mới",
       "gameKind": "G01",
       "status": "draft",
-      "draftLevel": "storyboard",
+      "draftLevel": "review-question",
       "scene": "Một cổng trường khác có nhiều báo hiệu và lối đi.",
       "learningObjective": "Chuyển giao kiến thức giao thông.",
       "prompt": "Nhân vật cần quan sát và giải thích thông tin nào?",
@@ -3916,7 +5317,35 @@
           "status": "candidate"
         }
       ],
-      "questions": [],
+      "questions": [
+        {
+          "id": "q1",
+          "prompt": "Tại cổng trường mới, Minh thấy vỉa hè, vạch sang đường và tín hiệu. Thông tin nào cần giải thích với người lớn?",
+          "options": [
+            {
+              "id": "o1",
+              "label": "Vị trí dành cho người đi bộ và báo hiệu đang áp dụng",
+              "proposedCorrect": true,
+              "feedback": "Cần hiểu điều kiện cụ thể tại địa điểm mới."
+            },
+            {
+              "id": "o2",
+              "label": "Chỉ màu sơn của tòa nhà",
+              "proposedCorrect": false,
+              "feedback": "Màu tòa nhà không xác định quy định giao thông."
+            },
+            {
+              "id": "o3",
+              "label": "Chỉ xem người khác có đi qua không",
+              "proposedCorrect": false,
+              "feedback": "Người khác không thay báo hiệu và điều kiện quan sát."
+            }
+          ],
+          "sourceRef": "VN-ROAD-04",
+          "locator": "Trang in 11, 22–23; Điều 11 khoản 4, Điều 30, Điều 31 khoản 3",
+          "review": "pending"
+        }
+      ],
       "storyboard": [
         {
           "step": "intro",
@@ -3928,7 +5357,7 @@
         },
         {
           "step": "feedback",
-          "text": "Chưa có đáp án; reviewer xác định nội dung, không đưa vào runtime."
+          "text": "Hiển thị phản hồi ứng viên riêng từng lựa chọn sau khi có thẩm định. Chưa đưa vào runtime."
         },
         {
           "step": "transfer",
@@ -3936,7 +5365,7 @@
         }
       ],
       "adultNote": "Bản nháp chỉ dành cho nhóm biên soạn. Cho trẻ quyền dừng; không hỏi chuyện cá nhân, không tự thực hành nguy hiểm. Người lớn chịu trách nhiệm bảo vệ trẻ.",
-      "limits": "Mục tiêu và căn cứ mới ở mức ứng viên; cần đối chiếu nguồn riêng theo tình huống trước khi biên soạn đáp án.",
+      "limits": "Điều 11 và 30; chuyên gia xác nhận hình và luật hiện hành. Bản nháp suy luận/đối chiếu theo nguồn ứng viên; chưa xác minh đáp án chuyên môn và quyền.",
       "review": {
         "expert": null,
         "pedagogy": null,

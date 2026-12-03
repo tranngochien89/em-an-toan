@@ -165,10 +165,43 @@
       ],
       "acceptance": "Original scalable logo, usage rules, palette and contrast; no third-party branding.",
       "externalGate": false,
-      "status": "READY",
+      "status": "PROVISIONAL_PASS",
       "issue": 22,
-      "evidence": [],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22"
+      "evidence": [
+        {
+          "kind": "original-vector-brand-candidate",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.05.md",
+          "baseline": "5794252b9e68df0bde74fa82aef2f6fb52733549",
+          "baseCI": 47079396626,
+          "files": [
+            "docs/UX03/design-review/HF01.05/mark.svg",
+            "docs/UX03/design-review/HF01.05/lockup.svg",
+            "docs/UX03/design-review/HF01.05/BRAND-GUIDE.md"
+          ],
+          "localRender": "CairoSVG 2.8.2; both SVGs and four mark sizes inspected",
+          "contrastRatios": [
+            10.61,
+            6.95,
+            5.04,
+            6.62,
+            6.3
+          ],
+          "reviewer": "phase-pending",
+          "candidateCI": "success",
+          "candidate": "5e28d347ec92bbb724a98e7508afb020a8bb6962",
+          "ciRun": 47080748669
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22",
+      "provisionalAcceptance": {
+        "candidate": "5e28d347ec92bbb724a98e7508afb020a8bb6962",
+        "ciRun": 47080748669,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.05.md",
+        "scope": "Original scalable SVG mark and Vietnamese lockup, brand guide, local render/visual inspection and five specified sRGB contrast pairs; exact CI success. No runtime integration, font platform certification, rights approval or phase acceptance.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF01.06",
@@ -274,7 +307,7 @@
       ],
       "acceptance": "Original character sheets, consistent proportions, age-appropriate representation, palette, poses and provenance.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 28,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/28"
@@ -1508,7 +1541,7 @@
     "dependencyGraph": "acyclic",
     "actualAgentSessions": 0,
     "verifiedCompleted": 0,
-    "provisionalPassed": 2,
+    "provisionalPassed": 3,
     "phaseReviewsAccepted": 0
   },
   "executionPolicy": {

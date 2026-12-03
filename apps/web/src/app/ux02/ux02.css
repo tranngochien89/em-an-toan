@@ -121,3 +121,9 @@
 
 /* Keep the foreground child clear of the lower-left object hotspot. */
 .ux-stage[data-scene=school] .ux-scene-child,.ux-stage[data-scene=park] .ux-scene-child,.ux-stage[data-scene=neighborhood] .ux-scene-child{left:53%}
+
+/* Visual QA correction: override the legacy painted-scene mobile selector. */
+.ux-stage[data-painted=true] .ux-welcome-star{left:71%;top:auto!important;bottom:8%;width:15%;max-height:25%}
+.ux02 .game-preview[data-presentation=storybook] .mission-header .eyebrow,.ux02 .game-preview[data-presentation=storybook] .mission-toolbar .mission-kicker{display:none}
+.ux02 .game-preview[data-presentation=storybook] .mission-toolbar{justify-content:flex-end}
+@media(max-width:550px){.ux-stage[data-painted=true] .ux-welcome-star{left:72%;width:19%;max-height:24%}.ux02 .ux-game-shell{padding-top:4px}.ux02 .game-preview[data-presentation=storybook] .mission-header{margin:3px 0 8px}.ux02 .game-preview[data-presentation=storybook] .mission-header h1{font-size:1.55rem}.ux02 .game-preview[data-presentation=storybook] .mission-header p:last-child{font-size:.8rem;margin-bottom:4px}}

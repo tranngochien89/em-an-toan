@@ -5,6 +5,7 @@ test('HF02 sprites, continuous map, actual journal stamps and vector fallback',a
  const screenshot=async(name:string)=>{expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);if(process.env.EAT_TEST_EXPORT==='1')await page.screenshot({path:info.outputPath('visual-hf02-'+name+'.png'),fullPage:true,animations:'disabled'})};
  await page.emulateMedia({reducedMotion:'reduce'});await page.goto('./ux02/');
  await expect.poll(()=>page.locator('img[data-character=star]').first().evaluate((el:HTMLImageElement)=>el.complete&&el.naturalWidth===216&&el.naturalHeight===240)).toBe(true);
+ const child=await page.locator('.ux-welcome-minh').boundingBox(),star=await page.locator('.ux-welcome-star').boundingBox();expect(child).not.toBeNull();expect(star).not.toBeNull();expect(star!.x).toBeGreaterThanOrEqual(child!.x+child!.width-1);
  await screenshot('welcome');await page.getByRole('button',{name:'Bắt đầu khám phá'}).click();
  for(const [id,w] of [['an',153],['minh',151],['linh',120]] as const)await expect.poll(()=>page.locator('img[data-character='+id+']').evaluate((el:HTMLImageElement,width)=>el.complete&&el.naturalWidth===width&&el.naturalHeight===360,w)).toBe(true);
  await screenshot('grade');await page.getByRole('button',{name:/Lớp 1–2/}).click();await page.getByRole('button',{name:'Tiếp tục',exact:true}).click();

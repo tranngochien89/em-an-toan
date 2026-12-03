@@ -26,3 +26,32 @@
  .u3-story-panel{flex-direction:column}
 }
 .u3-asset-grid article strong{max-width:100%;overflow-wrap:anywhere;text-align:center}
+.ux03-game-hud{min-width:0}
+.ux03-context-title{min-width:0}
+.ux03-companion-badge{min-width:0}
+.ux03-dialogue-panel{min-width:0}
+.ux03-settings-row{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:7px 0;border-bottom:1px solid #d7c39b}
+.ux03-settings-row input{width:24px;height:24px;accent-color:#32745b}
+.ux03-confirmation-dialog{width:min(92vw,480px);max-height:min(80dvh,620px);padding:20px;border:2px solid #ad8250;border-radius:14px;background:#fff8e7;color:#30483a;box-shadow:0 12px 48px #17261c55}
+.ux03-confirmation-dialog::backdrop{background:#14251db3}
+.ux03-confirmation-dialog>div{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap;margin-top:16px}
+.ux03-confirmation-dialog button{min-width:88px;min-height:44px;padding:8px 14px;border:1px solid #668361;border-radius:8px;background:#315d43;color:#fff8e5;font:700 1rem system-ui;cursor:pointer}
+.ux03-confirmation-dialog button:first-child{background:#fff3d8;color:#315d43}
+.ux03-component-gallery{color:#30483a}
+.ux03-component-gallery>h2{margin:0 0 6px}
+.ux03-component-gallery>p{margin:6px 0 12px}
+.ux03-gallery-status{position:sticky;top:0;z-index:2;min-height:44px;display:flex;align-items:center;padding:7px 10px;border-left:4px solid #32745b;background:#e8efdc;color:#244a34;font-weight:650}
+.ux03-component-grid article>h3{margin:0;font-size:.9rem;line-height:1.25;color:#254a35}
+.ux03-component-grid article[data-interactive=true]{border-color:#6f8e65}
+.ux03-component-grid article[data-interactive=false]>div{min-height:44px}
+.ux03-component-grid article button:disabled{opacity:.55}
+.ux03-component-grid article [aria-pressed=true],.ux03-component-grid article [data-seen=true]{outline:2px solid #32745b;outline-offset:1px}
+.ux03-game-frame,.ux03-playfield,.ux03-dialogue-panel,.ux03-scene-fallback,.ux03-album-empty-state,.ux03-recall-card,.ux03-journal-entry,.ux03-journal-page,.ux03-adult-preview-notice,.ux03-confirmation-dialog{max-width:100%;padding:10px;border:1px solid #c7b68e;border-radius:8px;background:#fff8e8;color:#30483a}
+.ux03-grade-selector,.ux03-region-filter{min-width:0;margin:0;padding:8px;border:1px solid #c7b68e;border-radius:8px}
+.ux03-grade-selector>div,.ux03-region-filter>div,.ux03-game-selector{display:flex;flex-wrap:wrap;gap:8px}
+.ux03-scene-placeholder{width:100%;min-height:64px;display:grid;place-items:center;padding:8px;border-radius:6px;background:linear-gradient(145deg,#dcebd4,#fff3d8);text-align:center}
+.ux03-match-connector{width:100%;max-width:140px;color:#32745b;fill:#32745b}
+.ux03-sequence-card{min-height:44px;margin:5px 0;padding:8px;border:1px solid #c7b68e;border-radius:6px;background:#fff8e8}
+.ux03-error-notice{padding:8px;border-left:4px solid #985b46;background:#f8e8dc}
+.ux03-loading-notice,.ux03-inline-status,.ux03-observation-marker{display:inline-flex;min-height:32px;align-items:center;padding:4px 8px;border-radius:6px;background:#edf2df}
+.ux03-gallery-end{min-height:44px;padding:8px;color:#52634d}

@@ -68,3 +68,50 @@ p{margin:0}
 @media(max-width:360px){.portrait-artboard{width:100%;padding-left:12px;padding-right:12px}.portrait-option{font-size:12px}.portrait-choices .portrait-option{font-size:11px}.portrait-content{gap:7px}.portrait-scene{height:clamp(116px,22vh,178px);min-height:116px}.portrait-artboard[data-screen="S04"] .portrait-scene{height:160px;min-height:160px}}
 @media(max-height:700px){.portrait-artboard{height:auto;min-height:100dvh;overflow:visible}.portrait-content{flex:auto}.portrait-bottom{position:sticky;bottom:0;background:#fff3d8}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
+/* HF01 corrective portrait composition: a scrollable adult review canvas with no simulated progress meter. */
+.portrait-artboard{height:auto;min-height:844px;overflow:visible;gap:12px}
+.portrait-topbar{flex:none}
+.review-chip{max-width:120px;text-align:center;line-height:1.25}
+.portrait-content{flex:none;gap:11px;padding:6px 0 12px}
+.portrait-content h1{max-width:22ch}
+.portrait-scene{height:clamp(205px,30vh,260px);min-height:190px;flex:none}
+.portrait-scene>img{object-fit:contain}
+.portrait-scene:has(.portrait-characters)>img{opacity:.72}
+.portrait-scene .portrait-characters{height:72%;max-height:176px;inset:auto 7px 2px}
+.portrait-character{max-width:34%}
+.portrait-character.character-star{height:62%;max-width:27%}
+.portrait-choices{flex:none;grid-template-rows:repeat(2,minmax(128px,auto));gap:9px}
+.portrait-choices .portrait-option{padding:8px;gap:6px}
+.choice-avatar{height:106px;max-width:82%}
+.game-preview-card{gap:9px}
+.g03-preview{display:grid;gap:7px;padding:10px;border:1px solid #aab98f;border-radius:10px;background:#edf2df;color:#31523c}
+.g03-preview>span{font-weight:800}
+.g03-preview>div{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:7px}
+.g03-preview i{min-height:44px;display:grid;place-items:center;padding:6px;border:1px solid #b9a77b;border-radius:8px;background:#fff8e8;font-style:normal;font-weight:700;text-align:center}
+.g03-preview small{font-size:10px;color:#56684e}
+.collection-preview{overflow:visible;grid-template-rows:repeat(2,minmax(66px,auto))}
+.collection-preview .object-mark{font-size:22px}
+.portrait-bottom{position:static;flex:none;min-height:36px}
+@media(max-height:700px){.portrait-artboard{min-height:100dvh;overflow:visible}.portrait-content{flex:none}.portrait-scene{height:clamp(180px,29vh,230px);min-height:168px}}
+@media(max-width:359px){.portrait-artboard{padding-left:12px;padding-right:12px}.portrait-scene{height:clamp(180px,29vh,230px);min-height:170px}.portrait-choices{grid-template-rows:repeat(2,minmax(118px,auto))}.choice-avatar{height:88px}.portrait-action{white-space:normal;text-align:center}}
+.portrait-content{flex:1}
+.portrait-artboard[data-screen="S01"] .portrait-scene{height:clamp(300px,39vh,330px);min-height:290px}
+.portrait-artboard[data-screen="S01"] .portrait-footer{margin-top:auto}
+.portrait-artboard[data-screen="S02"] .portrait-choices{grid-template-rows:repeat(2,minmax(142px,1fr))}
+.portrait-artboard[data-screen="S03"] .portrait-scene{height:clamp(230px,30vh,255px);min-height:220px}
+.portrait-artboard[data-screen="S03"] .portrait-options{flex:1;grid-template-rows:repeat(3,minmax(58px,1fr));align-content:stretch}
+.portrait-artboard[data-screen="S03"]>.portrait-content>.portrait-action{margin-top:auto}
+.portrait-artboard[data-screen="S04"] .portrait-scene{height:clamp(230px,30vh,255px);min-height:220px}
+.portrait-artboard[data-screen="S04"] .map-options{flex:1;grid-template-rows:repeat(2,minmax(66px,1fr));align-content:stretch}
+.portrait-artboard[data-screen="S05"] .portrait-scene,.portrait-artboard[data-screen="S06"] .portrait-scene,.portrait-artboard[data-screen="S07"] .portrait-scene,.portrait-artboard[data-screen="S08"] .portrait-scene{height:clamp(250px,32vh,275px);min-height:238px}
+.portrait-artboard[data-screen="S05"] .story-card,.portrait-artboard[data-screen="S06"] .story-card,.portrait-artboard[data-screen="S07"] .story-card,.portrait-artboard[data-screen="S08"] .story-card{flex:none;align-content:start}
+.portrait-artboard[data-screen="S11"] .portrait-scene{height:clamp(185px,25vh,210px);min-height:175px}
+.portrait-artboard[data-screen="S11"] .game-options{flex:1;grid-auto-rows:minmax(54px,1fr);align-content:stretch}
+.portrait-artboard[data-screen="S12"] .portrait-scene{height:clamp(225px,29vh,250px);min-height:216px}
+.portrait-artboard[data-screen="S13"] .portrait-scene{height:clamp(205px,27vh,230px);min-height:195px}
+.portrait-artboard[data-screen="S13"] .portrait-filters .portrait-option{min-height:58px}
+.portrait-artboard[data-screen="S13"] .collection-preview{flex:1;grid-template-rows:repeat(2,minmax(76px,1fr))}
+.portrait-artboard[data-screen="S14"] .portrait-scene{height:clamp(220px,29vh,250px);min-height:210px}
+.portrait-artboard[data-screen="S14"] .journal-page{flex:1}
+.portrait-artboard[data-screen="S15"] .portrait-characters{min-height:104px;max-height:124px}

@@ -1,136 +1,108 @@
-import {createElement,useState,type ButtonHTMLAttributes,type HTMLAttributes,type ReactNode} from 'react';
-export type UX03ComponentProps = { children?: ReactNode; label?: string; className?: string; };
-const semanticTags:Record<string,string>={GameHUD:'header',ContextTitle:'h2',CompanionBadge:'span',GradeSelector:'fieldset',CompactMenu:'nav',SceneNavigation:'nav',AspectFitScene:'figure',LandmarkSign:'button',ObjectHotspot:'button',AccessibleObjectList:'ul',SceneCaption:'figcaption',ObservationMarker:'output',SceneFallback:'aside',DialoguePanel:'aside',SpeakerPortrait:'figure',SpeakerName:'span',DialogueText:'p',PageIndicator:'nav',VoiceControl:'button',GameSelector:'nav',Playfield:'section',MatchTile:'button',MatchConnector:'div',SequenceCard:'article',RouteNode:'button',RecallCard:'article',RegionFilter:'nav',CollectionTile:'article',AlbumEmptyState:'section',JournalEntry:'article',JournalPage:'article',InlineStatus:'p',ErrorNotice:'p',LoadingNotice:'p',SettingsRow:'section',ConfirmationDialog:'section',AdultPreviewNotice:'aside'};
-const box=(name:string,children:ReactNode,className='')=>{const tag=semanticTags[name]||'div';return createElement(tag,{className:`ux03-${name.toLowerCase()} ${className}`.trim(),'data-ux03-component':name,...(['LandmarkSign','ObjectHotspot','VoiceControl','MatchTile','RouteNode'].includes(name)?{type:'button'}:{}),...(name==='ErrorNotice'?{role:'alert'}:{}),...(['InlineStatus','LoadingNotice','ObservationMarker'].includes(name)?{role:'status'}:{})},children)};
-export function ActionButton({children,label,className,...props}:ButtonHTMLAttributes<HTMLButtonElement>&UX03ComponentProps){return <button className={`ux03-action-button ${className||''}`} aria-label={label} {...props}>{children}</button>}
-export function IconButton({children,label,className,...props}:ButtonHTMLAttributes<HTMLButtonElement>&UX03ComponentProps){return <button className={`ux03-icon-button ${className||''}`} aria-label={label} {...props}>{children}</button>}
-export function BackControl({children='‹ Quay lại',...props}:ButtonHTMLAttributes<HTMLButtonElement>&UX03ComponentProps){return <button className="ux03-back-control" {...props}>{children}</button>}
-export function TextLink({children,label,className,...props}:HTMLAttributes<HTMLAnchorElement>&UX03ComponentProps){return <a className={`ux03-text-link ${className||''}`} aria-label={label} href="#demo" {...props}>{children}</a>}
-export function ToggleControl({children,label,className,...props}:ButtonHTMLAttributes<HTMLButtonElement>&UX03ComponentProps){return <button className={`ux03-toggle ${className||''}`} aria-pressed="false" aria-label={label} {...props}>{children}</button>}
-export function ChoiceTile({children,label,className,...props}:ButtonHTMLAttributes<HTMLButtonElement>&UX03ComponentProps){return <button className={`ux03-choice-tile ${className||''}`} aria-label={label} {...props}>{children}</button>}
-export function GameFrame({children,label,className}:UX03ComponentProps){return box('GameFrame',children??label??'GameFrame',className)}
+'use client';
+import {useEffect,useId,useRef,useState,type ButtonHTMLAttributes,type HTMLAttributes,type ReactNode} from 'react';
 
-export function GameHUD({children,label,className}:UX03ComponentProps){return box('GameHUD',children??label??'GameHUD',className)}
+export type SlotProps={children?:ReactNode;className?:string;label?:string};
+export type Choice={id:string;label:string;description?:string};
+export function ActionButton({children,label,className='',...props}:ButtonHTMLAttributes<HTMLButtonElement>&SlotProps){return <button type="button" className={`ux03-action-button ${className}`} aria-label={label} {...props}>{children}</button>}
+export function IconButton({children,label,className='',...props}:ButtonHTMLAttributes<HTMLButtonElement>&SlotProps){return <button type="button" className={`ux03-icon-button ${className}`} aria-label={label} title={label} {...props}>{children}</button>}
+export function BackControl({children='Quay lại',className='',...props}:ButtonHTMLAttributes<HTMLButtonElement>&SlotProps){return <button type="button" className={`ux03-back-control ${className}`} {...props}><span aria-hidden="true">← </span>{children}</button>}
+export function TextLink({children,label,className='',...props}:React.AnchorHTMLAttributes<HTMLAnchorElement>&SlotProps){return <a className={`ux03-text-link ${className}`} aria-label={label} {...props}>{children}</a>}
+export function ToggleControl({children,label,pressed=false,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{pressed:boolean}){return <button type="button" className={`ux03-toggle ${className}`} aria-pressed={pressed} aria-label={label} {...props}>{children}</button>}
+export function ChoiceTile({children,label,selected=false,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{selected:boolean}){return <button type="button" className={`ux03-choice-tile ${selected?'is-selected':''} ${className}`} aria-pressed={selected} aria-label={label} {...props}>{children}</button>}
 
-export function ContextTitle({children,label,className}:UX03ComponentProps){return box('ContextTitle',children??label??'ContextTitle',className)}
+export function GameFrame({children,label='Khung trò chơi',className=''}:SlotProps){return <section className={`ux03-game-frame ${className}`} aria-label={label} data-ux03-component="GameFrame">{children}</section>}
+export function GameHUD({children,label='Điều khiển hành trình',className=''}:SlotProps){return <header className={`ux03-game-hud ${className}`} aria-label={label} data-ux03-component="GameHUD">{children}</header>}
+export function ContextTitle({children,label,className=''}:SlotProps){return <header className={`ux03-context-title ${className}`} aria-label={label} data-ux03-component="ContextTitle">{children}</header>}
+export function CompanionBadge({children,name='Bạn đồng hành',className=''}:SlotProps&{name?:string}){return <span className={`ux03-companion-badge ${className}`} aria-label={name} data-ux03-component="CompanionBadge">{children}</span>}
+export function GradeSelector({choices,selected,onSelect,label='Chọn nhóm lớp',className=''}:{choices:Choice[];selected:string;onSelect:(id:string)=>void;label?:string;className?:string}){return <fieldset className={`ux03-grade-selector ${className}`}><legend>{label}</legend><div>{choices.map(c=><ChoiceTile key={c.id} selected={selected===c.id} onClick={()=>onSelect(c.id)}><strong>{c.label}</strong>{c.description&&<small>{c.description}</small>}</ChoiceTile>)}</div></fieldset>}
+export function CompactMenu({children,label='Menu',className=''}:SlotProps){return <details className={`ux03-compact-menu ${className}`}><summary>{label}</summary><nav aria-label={label}>{children}</nav></details>}
+export function SceneNavigation({children,label='Điều hướng màn hình',className=''}:SlotProps){return <nav className={`ux03-scene-navigation ${className}`} aria-label={label}>{children}</nav>}
 
-export function CompanionBadge({children,label,className}:UX03ComponentProps){return box('CompanionBadge',children??label??'CompanionBadge',className)}
+export function AspectFitScene({children,src,alt='Cảnh minh họa',className='',...props}:HTMLAttributes<HTMLElement>&SlotProps&{src?:string;alt?:string}){return <figure className={`ux03-aspect-fit-scene ${className}`} data-ux03-component="AspectFitScene" {...props}>{src&&<img src={src} alt={alt}/>}{children}</figure>}
+export function LandmarkSign({children,label,onSelect,className='',...props}:ButtonHTMLAttributes<HTMLButtonElement>&SlotProps&{onSelect?:()=>void}){return <button {...props} type="button" className={`ux03-landmark-sign ${className}`} aria-label={label} onClick={onSelect??props.onClick}>{children}</button>}
+export function ObjectHotspot({children,label,selected=false,onSelect,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{selected?:boolean;onSelect?:()=>void}){return <button {...props} type="button" className={`ux03-object-hotspot ${className}`} aria-label={label} aria-pressed={selected} onClick={onSelect??props.onClick}>{children}</button>}
+export function AccessibleObjectList({children,label='Đồ vật trong cảnh',className=''}:SlotProps){return <section className={`ux03-accessible-object-list ${className}`} aria-label={label} data-ux03-component="AccessibleObjectList"><h3>{label}</h3><ul>{children}</ul></section>}
+export function SceneCaption({children,className=''}:SlotProps){return <figcaption className={`ux03-scene-caption ${className}`} data-ux03-component="SceneCaption">{children}</figcaption>}
+export function ObservationMarker({children,count,label='Đã quan sát',className=''}:SlotProps&{count:number}){return <output className={`ux03-observation-marker ${className}`} aria-label={label} data-ux03-component="ObservationMarker">{count} {children}</output>}
+export function SceneFallback({children, title='Cảnh chưa tải',className=''}:SlotProps&{title?:string}){return <aside className={`ux03-scene-fallback ${className}`} role="status" data-ux03-component="SceneFallback"><strong>{title}</strong><div>{children}</div></aside>}
 
-export function GradeSelector({children,label,className}:UX03ComponentProps){return box('GradeSelector',children??label??'GradeSelector',className)}
+export function DialoguePanel({children,label='Lời kể',className=''}:SlotProps){return <aside className={`ux03-dialogue-panel ${className}`} aria-label={label} role="region" data-ux03-component="DialoguePanel">{children}</aside>}
+export function SpeakerPortrait({children,src,alt='Chân dung người kể',className=''}:SlotProps&{src?:string;alt?:string}){return <figure className={`ux03-speaker-portrait ${className}`} data-ux03-component="SpeakerPortrait">{src?<img src={src} alt={alt}/>:children}</figure>}
+export function SpeakerName({children,className=''}:SlotProps){return <strong className={`ux03-speaker-name ${className}`} data-ux03-component="SpeakerName">{children}</strong>}
+export function DialogueText({children,className=''}:SlotProps){return <p className={`ux03-dialogue-text ${className}`} data-ux03-component="DialogueText">{children}</p>}
+export function PageIndicator({page,total,className=''}:{page:number;total:number;className?:string}){return <output className={`ux03-page-indicator ${className}`} aria-label={`Trang ${page} trên ${total}`} aria-live="polite">Trang {page}/{total}</output>}
+export function VoiceControl({children,label='Đọc lời kể',pressed=false,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{pressed?:boolean}){return <button type="button" className={`ux03-voice-control ${className}`} aria-label={label} aria-pressed={pressed} {...props}>{children}</button>}
 
-export function CompactMenu({children,label,className}:UX03ComponentProps){return box('CompactMenu',children??label??'CompactMenu',className)}
+export function GameSelector({choices,selected,onSelect,label='Chọn trò chơi',className=''}:{choices:Choice[];selected:string;onSelect:(id:string)=>void;label?:string;className?:string}){return <nav className={`ux03-game-selector ${className}`} aria-label={label}>{choices.map(c=><ChoiceTile key={c.id} selected={selected===c.id} onClick={()=>onSelect(c.id)}>{c.label}</ChoiceTile>)}</nav>}
+export function Playfield({children,label='Khu vực trò chơi',className=''}:SlotProps){return <section className={`ux03-playfield ${className}`} aria-label={label} data-ux03-component="Playfield">{children}</section>}
+export function MatchTile({children,label,selected=false,onSelect,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{selected?:boolean;onSelect?:()=>void}){return <button {...props} type="button" className={`ux03-match-tile ${selected?'is-selected':''} ${className}`} aria-label={label} aria-pressed={selected} onClick={onSelect??props.onClick}>{children}</button>}
+export function MatchConnector({from,to,className=''}:{from:string;to:string;className?:string}){return <svg className={`ux03-match-connector ${className}`} role="img" aria-label={`Kết nối ${from} với ${to}`} viewBox="0 0 120 32"><path d="M8 16H112" stroke="currentColor" strokeWidth="4" strokeLinecap="round"/><circle cx="8" cy="16" r="6"/><circle cx="112" cy="16" r="6"/></svg>}
+export function SequenceCard({children,position,className=''}:SlotProps&{position:number}){return <li className={`ux03-sequence-card ${className}`} value={position} data-ux03-component="SequenceCard"><span aria-label={`Vị trí ${position}`}>{position}</span>{children}</li>}
+export function RouteNode({children,label,selected=false,onSelect,className='',...props}:Omit<ButtonHTMLAttributes<HTMLButtonElement>,'aria-pressed'>&SlotProps&{selected?:boolean;onSelect?:()=>void}){return <button {...props} type="button" className={`ux03-route-node ${className}`} aria-label={label} aria-pressed={selected} onClick={onSelect??props.onClick}>{children}</button>}
+export function RecallCard({children,prompt,className=''}:SlotProps&{prompt:string}){return <article className={`ux03-recall-card ${className}`}><p>{prompt}</p><div>{children}</div></article>}
 
-export function SceneNavigation({children,label,className}:UX03ComponentProps){return box('SceneNavigation',children??label??'SceneNavigation',className)}
+export function RegionFilter({regions,selected,onSelect,label='Lọc theo địa điểm',className=''}:{regions:Choice[];selected:string;onSelect:(id:string)=>void;label?:string;className?:string}){return <fieldset className={`ux03-region-filter ${className}`}><legend>{label}</legend><div>{regions.map(r=><ChoiceTile key={r.id} selected={selected===r.id} onClick={()=>onSelect(r.id)}>{r.label}</ChoiceTile>)}</div></fieldset>}
+export function CollectionTile({children,label,seen=false,className=''}:SlotProps&{seen?:boolean}){return <article className={`ux03-collection-tile ${className}`} aria-label={label} data-seen={seen}>{children}<small>{seen?'Đã quan sát':'Chưa ghi vào sổ'}</small></article>}
+export function AlbumEmptyState({children='Chưa có hình ảnh trong phiên này.',className=''}:SlotProps){return <section className={`ux03-album-empty-state ${className}`} role="status"><span aria-hidden="true">◇</span><p>{children}</p></section>}
+export function JournalEntry({children,place,observedAt,className=''}:SlotProps&{place:string;observedAt?:string}){return <article className={`ux03-journal-entry ${className}`}><header><strong>{place}</strong>{observedAt&&<time>{observedAt}</time>}</header><div>{children}</div></article>}
+export function JournalPage({children,page=1,className=''}:SlotProps&{page?:number}){return <article className={`ux03-journal-page ${className}`} aria-label={`Trang nhật ký ${page}`}><header><span aria-hidden="true">📖</span><span>Nhật ký phiên · {page}</span></header>{children}</article>}
 
-export function AspectFitScene({children,label,className}:UX03ComponentProps){return box('AspectFitScene',children??label??'AspectFitScene',className)}
+export function InlineStatus({children,className=''}:SlotProps){return <output className={`ux03-inline-status ${className}`} aria-live="polite">{children}</output>}
+export function ErrorNotice({children,title='Có thể thử lại',className=''}:SlotProps&{title?:string}){return <p className={`ux03-error-notice ${className}`} role="alert"><strong>{title}.</strong> {children}</p>}
+export function LoadingNotice({children='Đang tải cảnh…',className=''}:SlotProps){return <p className={`ux03-loading-notice ${className}`} role="status" aria-live="polite"><span aria-hidden="true">◌ </span>{children}</p>}
+export function SettingsRow({children,label,checked=false,onChange,className=''}:SlotProps&{checked:boolean;onChange:(checked:boolean)=>void}){const id=useId();return <div className={`ux03-settings-row ${className}`}><label htmlFor={id}>{label??children}</label><input id={id} type="checkbox" checked={checked} onChange={e=>onChange(e.currentTarget.checked)}/></div>}
+export function ConfirmationDialog({open,title='Xác nhận thao tác',children,onConfirm,onCancel,className=''}:{open:boolean;title?:string;children:ReactNode;onConfirm:()=>void;onCancel:()=>void;className?:string}){const ref=useRef<HTMLDialogElement>(null),titleId=useId();useEffect(()=>{const dialog=ref.current;if(!dialog)return;if(open&&!dialog.open)dialog.showModal();else if(!open&&dialog.open)dialog.close()},[open]);return <dialog ref={ref} className={`ux03-confirmation-dialog ${className}`} aria-labelledby={titleId} onCancel={e=>{e.preventDefault();onCancel()}}><h2 id={titleId}>{title}</h2><p>{children}</p><div><ActionButton onClick={onCancel}>Hủy</ActionButton><ActionButton onClick={onConfirm}>Xác nhận</ActionButton></div></dialog>}
+export function AdultPreviewNotice({children='Bản xem trước dành cho người lớn; chưa phải học liệu phát hành.',className=''}:SlotProps){return <aside className={`ux03-adult-preview-notice ${className}`} aria-label="Thông báo bản xem trước">{children}</aside>}
 
-export function LandmarkSign({children,label,className}:UX03ComponentProps){return box('LandmarkSign',children??label??'LandmarkSign',className)}
-
-export function ObjectHotspot({children,label,className}:UX03ComponentProps){return box('ObjectHotspot',children??label??'ObjectHotspot',className)}
-
-export function AccessibleObjectList({children,label,className}:UX03ComponentProps){return box('AccessibleObjectList',children??label??'AccessibleObjectList',className)}
-
-export function SceneCaption({children,label,className}:UX03ComponentProps){return box('SceneCaption',children??label??'SceneCaption',className)}
-
-export function ObservationMarker({children,label,className}:UX03ComponentProps){return box('ObservationMarker',children??label??'ObservationMarker',className)}
-
-export function SceneFallback({children,label,className}:UX03ComponentProps){return box('SceneFallback',children??label??'SceneFallback',className)}
-
-export function DialoguePanel({children,label,className}:UX03ComponentProps){return box('DialoguePanel',children??label??'DialoguePanel',className)}
-
-export function SpeakerPortrait({children,label,className}:UX03ComponentProps){return box('SpeakerPortrait',children??label??'SpeakerPortrait',className)}
-
-export function SpeakerName({children,label,className}:UX03ComponentProps){return box('SpeakerName',children??label??'SpeakerName',className)}
-
-export function DialogueText({children,label,className}:UX03ComponentProps){return box('DialogueText',children??label??'DialogueText',className)}
-
-export function PageIndicator({children,label,className}:UX03ComponentProps){return box('PageIndicator',children??label??'PageIndicator',className)}
-
-export function VoiceControl({children,label,className}:UX03ComponentProps){return box('VoiceControl',children??label??'VoiceControl',className)}
-
-export function GameSelector({children,label,className}:UX03ComponentProps){return box('GameSelector',children??label??'GameSelector',className)}
-
-export function Playfield({children,label,className}:UX03ComponentProps){return box('Playfield',children??label??'Playfield',className)}
-
-export function MatchTile({children,label,className}:UX03ComponentProps){return box('MatchTile',children??label??'MatchTile',className)}
-
-export function MatchConnector({children,label,className}:UX03ComponentProps){return box('MatchConnector',children??label??'MatchConnector',className)}
-
-export function SequenceCard({children,label,className}:UX03ComponentProps){return box('SequenceCard',children??label??'SequenceCard',className)}
-
-export function RouteNode({children,label,className}:UX03ComponentProps){return box('RouteNode',children??label??'RouteNode',className)}
-
-export function RecallCard({children,label,className}:UX03ComponentProps){return box('RecallCard',children??label??'RecallCard',className)}
-
-export function RegionFilter({children,label,className}:UX03ComponentProps){return box('RegionFilter',children??label??'RegionFilter',className)}
-
-export function CollectionTile({children,label,className}:UX03ComponentProps){return box('CollectionTile',children??label??'CollectionTile',className)}
-
-export function AlbumEmptyState({children,label,className}:UX03ComponentProps){return box('AlbumEmptyState',children??label??'AlbumEmptyState',className)}
-
-export function JournalEntry({children,label,className}:UX03ComponentProps){return box('JournalEntry',children??label??'JournalEntry',className)}
-
-export function JournalPage({children,label,className}:UX03ComponentProps){return box('JournalPage',children??label??'JournalPage',className)}
-
-export function InlineStatus({children,label,className}:UX03ComponentProps){return box('InlineStatus',children??label??'InlineStatus',className)}
-
-export function ErrorNotice({children,label,className}:UX03ComponentProps){return box('ErrorNotice',children??label??'ErrorNotice',className)}
-
-export function LoadingNotice({children,label,className}:UX03ComponentProps){return box('LoadingNotice',children??label??'LoadingNotice',className)}
-
-export function SettingsRow({children,label,className}:UX03ComponentProps){return box('SettingsRow',children??label??'SettingsRow',className)}
-
-export function ConfirmationDialog({children,label,className}:UX03ComponentProps){return box('ConfirmationDialog',children??label??'ConfirmationDialog',className)}
-
-export function AdultPreviewNotice({children,label,className}:UX03ComponentProps){return box('AdultPreviewNotice',children??label??'AdultPreviewNotice',className)}
-
+const choiceFixture:Choice[]=[{id:'early',label:'Lớp 1–2',description:'Quan sát bằng tranh'},{id:'late',label:'Lớp 3–5',description:'Kết nối điều đã thấy'},{id:'secondary',label:'Lớp 6–9',description:'Giải đố theo nhóm'}];
+const regionFixture:Choice[]=[{id:'river',label:'Ven sông'},{id:'home',label:'Ở nhà'},{id:'garden',label:'Khu phố'},{id:'school',label:'Đến trường'}];
 export function ComponentGallery(){
- const [selected,setSelected]=useState('ChoiceTile');
- const items:Array<[string,ReactNode]>=[['ActionButton', <ActionButton key="ActionButton">ActionButton demo</ActionButton>],
-['IconButton', <IconButton key="IconButton">IconButton demo</IconButton>],
-['BackControl', <BackControl key="BackControl">BackControl demo</BackControl>],
-['TextLink', <TextLink key="TextLink">TextLink demo</TextLink>],
-['ToggleControl', <ToggleControl key="ToggleControl" aria-pressed={selected==='ToggleControl'} onClick={()=>setSelected(selected==='ToggleControl'?'':'ToggleControl')}>ToggleControl demo</ToggleControl>],
-['ChoiceTile', <ChoiceTile key="ChoiceTile" aria-pressed={selected==='ChoiceTile'} onClick={()=>setSelected('ChoiceTile')}>ChoiceTile demo</ChoiceTile>],
-['GameFrame', <GameFrame key="GameFrame">GameFrame demo</GameFrame>],
-['GameHUD', <GameHUD key="GameHUD">GameHUD demo</GameHUD>],
-['ContextTitle', <ContextTitle key="ContextTitle">ContextTitle demo</ContextTitle>],
-['CompanionBadge', <CompanionBadge key="CompanionBadge">CompanionBadge demo</CompanionBadge>],
-['GradeSelector', <GradeSelector key="GradeSelector">GradeSelector demo</GradeSelector>],
-['CompactMenu', <CompactMenu key="CompactMenu">CompactMenu demo</CompactMenu>],
-['SceneNavigation', <SceneNavigation key="SceneNavigation">SceneNavigation demo</SceneNavigation>],
-['AspectFitScene', <AspectFitScene key="AspectFitScene">AspectFitScene demo</AspectFitScene>],
-['LandmarkSign', <LandmarkSign key="LandmarkSign">LandmarkSign demo</LandmarkSign>],
-['ObjectHotspot', <ObjectHotspot key="ObjectHotspot">ObjectHotspot demo</ObjectHotspot>],
-['AccessibleObjectList', <AccessibleObjectList key="AccessibleObjectList">AccessibleObjectList demo</AccessibleObjectList>],
-['SceneCaption', <SceneCaption key="SceneCaption">SceneCaption demo</SceneCaption>],
-['ObservationMarker', <ObservationMarker key="ObservationMarker">ObservationMarker demo</ObservationMarker>],
-['SceneFallback', <SceneFallback key="SceneFallback">SceneFallback demo</SceneFallback>],
-['DialoguePanel', <DialoguePanel key="DialoguePanel">DialoguePanel demo</DialoguePanel>],
-['SpeakerPortrait', <SpeakerPortrait key="SpeakerPortrait">SpeakerPortrait demo</SpeakerPortrait>],
-['SpeakerName', <SpeakerName key="SpeakerName">SpeakerName demo</SpeakerName>],
-['DialogueText', <DialogueText key="DialogueText">DialogueText demo</DialogueText>],
-['PageIndicator', <PageIndicator key="PageIndicator">PageIndicator demo</PageIndicator>],
-['VoiceControl', <VoiceControl key="VoiceControl">VoiceControl demo</VoiceControl>],
-['GameSelector', <GameSelector key="GameSelector">GameSelector demo</GameSelector>],
-['Playfield', <Playfield key="Playfield">Playfield demo</Playfield>],
-['MatchTile', <MatchTile key="MatchTile">MatchTile demo</MatchTile>],
-['MatchConnector', <MatchConnector key="MatchConnector">MatchConnector demo</MatchConnector>],
-['SequenceCard', <SequenceCard key="SequenceCard">SequenceCard demo</SequenceCard>],
-['RouteNode', <RouteNode key="RouteNode">RouteNode demo</RouteNode>],
-['RecallCard', <RecallCard key="RecallCard">RecallCard demo</RecallCard>],
-['RegionFilter', <RegionFilter key="RegionFilter">RegionFilter demo</RegionFilter>],
-['CollectionTile', <CollectionTile key="CollectionTile">CollectionTile demo</CollectionTile>],
-['AlbumEmptyState', <AlbumEmptyState key="AlbumEmptyState">AlbumEmptyState demo</AlbumEmptyState>],
-['JournalEntry', <JournalEntry key="JournalEntry">JournalEntry demo</JournalEntry>],
-['JournalPage', <JournalPage key="JournalPage">JournalPage demo</JournalPage>],
-['InlineStatus', <InlineStatus key="InlineStatus">InlineStatus demo</InlineStatus>],
-['ErrorNotice', <ErrorNotice key="ErrorNotice">ErrorNotice demo</ErrorNotice>],
-['LoadingNotice', <LoadingNotice key="LoadingNotice">LoadingNotice demo</LoadingNotice>],
-['SettingsRow', <SettingsRow key="SettingsRow">SettingsRow demo</SettingsRow>],
-['ConfirmationDialog', <ConfirmationDialog key="ConfirmationDialog">ConfirmationDialog demo</ConfirmationDialog>],
-['AdultPreviewNotice', <AdultPreviewNotice key="AdultPreviewNotice">AdultPreviewNotice demo</AdultPreviewNotice>] ];
- return <section className="ux03-component-gallery" aria-label="UX03 component gallery"><h2>Component library · local review</h2><p>44 real typed React exports. Demo controls only change local display state.</p><div className="ux03-component-grid">{items.map(([name,demo])=><article key={name} data-component={name}><strong>{name}</strong><div>{demo}</div></article>)}</div></section>
+ const [grade,setGrade]=useState('late'),[game,setGame]=useState('G03'),[region,setRegion]=useState('river'),[voice,setVoice]=useState(false),[dialog,setDialog]=useState(false),[status,setStatus]=useState('Chưa chọn vật.'),[seen,setSeen]=useState(false),[enabled,setEnabled]=useState(true),[chosen,setChosen]=useState('leaf'),[seq,setSeq]=useState('a');
+ const demos:Array<[string,ReactNode,string]>=[
+ ['ActionButton',<ActionButton data-demo-action onClick={()=>setStatus('Đã bắt đầu lượt khám phá.')}>Bắt đầu khám phá</ActionButton>,'interactive'],
+ ['IconButton',<IconButton label="Đánh dấu trang nhật ký" onClick={()=>setStatus('Đã đánh dấu trang nhật ký.')}>☆</IconButton>,'interactive'],
+ ['BackControl',<BackControl onClick={()=>setStatus('Quay lại bản đồ thử.')}>Về bản đồ</BackControl>,'interactive'],
+ ['TextLink',<TextLink href="#gallery-nav">Xem hợp đồng màn hình</TextLink>,'interactive'],
+ ['ToggleControl',<ToggleControl pressed={enabled} onClick={()=>setEnabled(v=>!v)}>Âm thanh tùy chọn</ToggleControl>,'interactive'],
+ ['ChoiceTile',<ChoiceTile selected={chosen==='leaf'} onClick={()=>setChosen(chosen==='leaf'?'star':'leaf')}>Bạn Lá · thích quan sát</ChoiceTile>,'interactive'],
+ ['GameFrame',<GameFrame><p>Phiên thử khám phá khu vườn.</p></GameFrame>,'static'],
+ ['GameHUD',<GameHUD><span>Em An Toàn</span><SceneNavigation><BackControl onClick={()=>setStatus('Trở về màn trước.')}>Trở lại</BackControl><ActionButton onClick={()=>setStatus('Đã mở nhật ký phiên.')}>Nhật ký</ActionButton></SceneNavigation></GameHUD>,'interactive'],
+ ['ContextTitle',<ContextTitle><h2>Con đường đến trường</h2><p>Chọn điều em muốn quan sát.</p></ContextTitle>,'static'],
+ ['CompanionBadge',<CompanionBadge name="Bạn Sao">✦ Bạn Sao · luôn đồng hành</CompanionBadge>,'static'],
+ ['GradeSelector',<GradeSelector choices={choiceFixture} selected={grade} onSelect={setGrade}/>,'interactive'],
+ ['CompactMenu',<CompactMenu label="Tùy chọn xem trước"><ActionButton onClick={()=>setStatus('Đã mở trợ giúp thử.')}>Trợ giúp</ActionButton></CompactMenu>,'interactive'],
+ ['SceneNavigation',<SceneNavigation><BackControl onClick={()=>setStatus('Về bản đồ.')}>Bản đồ</BackControl><ActionButton onClick={()=>setStatus('Mở nhật ký.')}>Nhật ký</ActionButton></SceneNavigation>,'interactive'],
+ ['AspectFitScene',<AspectFitScene><div className="ux03-scene-placeholder">Cảnh công viên · hình giữ đúng tỉ lệ</div></AspectFitScene>,'static'],
+ ['LandmarkSign',<LandmarkSign label="Mở vườn ven sông" onClick={()=>setStatus('Đã mở Vườn ven sông.')}>Vườn ven sông</LandmarkSign>,'interactive'],
+ ['ObjectHotspot',<ObjectHotspot label="Quan sát ghế đá" selected={seen} onClick={()=>{setSeen(v=>!v);setStatus('Đã cập nhật trạng thái quan sát.')}}>Ghế đá · {seen?'đã quan sát':'chạm để quan sát'}</ObjectHotspot>,'interactive'],
+ ['AccessibleObjectList',<AccessibleObjectList><li><ActionButton onClick={()=>setStatus('Đã chọn cây phượng.')}>Cây phượng</ActionButton></li><li><ActionButton onClick={()=>setStatus('Đã chọn ghế đá.')}>Ghế đá</ActionButton></li></AccessibleObjectList>,'interactive'],
+ ['SceneCaption',<figure><div className="ux03-scene-placeholder">Vườn cộng đồng</div><SceneCaption>Một góc vườn xanh trong khu phố.</SceneCaption></figure>,'static'],
+ ['ObservationMarker',<ObservationMarker count={seen?1:0}>trong phiên</ObservationMarker>,'static'],
+ ['SceneFallback',<SceneFallback title="Cảnh minh họa đang chờ">Tên địa điểm và danh sách vẫn dùng được.</SceneFallback>,'static'],
+ ['DialoguePanel',<DialoguePanel><SpeakerName>Bạn Sao</SpeakerName><DialogueText>“Mình cùng quan sát những điều quanh sân trường nhé.”</DialogueText><PageIndicator page={1} total={2}/></DialoguePanel>,'static'],
+ ['SpeakerPortrait',<SpeakerPortrait><span aria-label="Bạn Sao">✦</span></SpeakerPortrait>,'static'],
+ ['SpeakerName',<SpeakerName>An</SpeakerName>,'static'],
+ ['DialogueText',<DialogueText>“Em nhìn thấy gì ở khu vườn?”</DialogueText>,'static'],
+ ['PageIndicator',<PageIndicator page={1} total={2}/>,'static'],
+ ['VoiceControl',<VoiceControl pressed={voice} onClick={()=>setVoice(v=>!v)}>{voice?'Dừng giọng đọc':'Nghe lời kể'}</VoiceControl>,'interactive'],
+ ['GameSelector',<GameSelector choices={[{id:'G01',label:'Tìm cặp'},{id:'G03',label:'Nối đồ vật'},{id:'G06',label:'Nhớ tranh'}]} selected={game} onSelect={setGame}/>,'interactive'],
+ ['Playfield',<Playfield><MatchTile label="Chiếc lá" selected={seq==='leaf'} onClick={()=>setSeq('leaf')}>Chiếc lá</MatchTile><MatchConnector from="chiếc lá" to="cây xanh"/></Playfield>,'interactive'],
+ ['MatchTile',<MatchTile label="Ghép hình chiếc lá" selected={seq==='leaf'} onClick={()=>setSeq('leaf')}>Chiếc lá</MatchTile>,'interactive'],
+ ['MatchConnector',<MatchConnector from="chiếc lá" to="cây xanh"/>,'static'],
+ ['SequenceCard',<ol><SequenceCard position={1}>Quan sát chiếc lá</SequenceCard><SequenceCard position={2}>Tìm cây cùng loại</SequenceCard></ol>,'static'],
+ ['RouteNode',<RouteNode label="Vườn B" selected={seq==='garden'} onClick={()=>setSeq('garden')}>Vườn B</RouteNode>,'interactive'],
+ ['RecallCard',<RecallCard prompt="Em đã quan sát vật nào?"><ChoiceTile selected={seq==='leaf'} onClick={()=>setSeq('leaf')}>Chiếc lá</ChoiceTile></RecallCard>,'interactive'],
+ ['RegionFilter',<RegionFilter regions={regionFixture} selected={region} onSelect={setRegion}/>,'interactive'],
+ ['CollectionTile',<CollectionTile label="Cây phượng" seen={seen}><strong>Cây phượng</strong><p>Khu vườn · mục ghi chép</p></CollectionTile>,'static'],
+ ['AlbumEmptyState',<AlbumEmptyState>Chưa có vật nào được ghi lại trong phiên.</AlbumEmptyState>,'static'],
+ ['JournalEntry',<JournalEntry place="Sân trường" observedAt="Hôm nay"><p>Đã quan sát bóng cây và ghế đá.</p></JournalEntry>,'static'],
+ ['JournalPage',<JournalPage><h3>Điều em đã thấy</h3><p>Một phiên quan sát thử, không phải chứng nhận.</p></JournalPage>,'static'],
+ ['InlineStatus',<InlineStatus>{status}</InlineStatus>,'static'],
+ ['ErrorNotice',<ErrorNotice>Danh sách vẫn dùng được khi ảnh chưa tải.</ErrorNotice>,'static'],
+ ['LoadingNotice',<LoadingNotice>Đang chuẩn bị cảnh minh họa.</LoadingNotice>,'static'],
+ ['SettingsRow',<SettingsRow label="Âm thanh tùy chọn" checked={enabled} onChange={setEnabled}/>,'interactive'],
+ ['ConfirmationDialog',<><ActionButton onClick={()=>setDialog(true)}>Xóa ghi chép thử</ActionButton><ConfirmationDialog open={dialog} title="Xóa ghi chép trong phiên?" onCancel={()=>setDialog(false)} onConfirm={()=>{setDialog(false);setStatus('Đã xóa ghi chép thử.')}}>Thao tác này chỉ thay đổi ví dụ trên màn hình.</ConfirmationDialog></>,'interactive'],
+ ['AdultPreviewNotice',<AdultPreviewNotice>Chỉ dùng để xem giao diện; không phải học liệu đã duyệt.</AdultPreviewNotice>,'static']
+ ];
+ return <section className="ux03-component-gallery" aria-label="Thư viện component UX03"><h2>Thư viện thành phần giao diện</h2><p>Ví dụ tiếng Việt trung tính. Điều khiển tương tác chỉ cập nhật trạng thái xem trước tại chỗ.</p><div className="ux03-gallery-status" role="status" aria-live="polite">{status}</div><div className="ux03-component-grid">{demos.map(([name,demo,kind])=><article key={name} data-component={name} data-interactive={kind==='interactive'}><h3>{name}</h3><div>{demo}</div></article>)}</div><div id="gallery-nav" className="ux03-gallery-end">Kết thúc thư viện component</div></section>
 }
-
-

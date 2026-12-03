@@ -20,8 +20,8 @@
       "png": "screens/s01-welcome.png",
       "width": 390,
       "height": 844,
-      "bytes": 244124,
-      "sha256": "113bbd544e0393061794e4b8fc1df6f2a83b77785532a6713288b82e1a9d30ad",
+      "bytes": 264961,
+      "sha256": "bc347981dd1f7df2fae75561f514c97dcfcaaf105423bc0cfafb74274d70eb95",
       "sourceAssets": [
         "world-map.webp",
         "an.webp",
@@ -38,8 +38,8 @@
       "png": "screens/s02-companion.png",
       "width": 390,
       "height": 844,
-      "bytes": 93457,
-      "sha256": "e4da1a07730b12e2cf982ec0457eb1dd0590fe760944f3aae9cd7593f86f22a4",
+      "bytes": 122487,
+      "sha256": "488a388fa657e07eb68f19477c6efb421e91aa1d8f4d256ad69ae8de2a147777",
       "sourceAssets": [
         "star.webp",
         "an.webp",
@@ -56,10 +56,10 @@
       "png": "screens/s03-grade.png",
       "width": 390,
       "height": 844,
-      "bytes": 152123,
-      "sha256": "03fe9c240207bc9bb2f234a9985849752bd927e605aaebf06402645d48125c12",
+      "bytes": 234763,
+      "sha256": "77d412458d12e3b81669872314e8ad483e2db945f7e5d365db2a73e6550f15ba",
       "sourceAssets": [
-        "home.webp",
+        "world-map.webp",
         "an.webp",
         "minh.webp",
         "linh.webp"
@@ -74,8 +74,8 @@
       "png": "screens/s04-map.png",
       "width": 390,
       "height": 844,
-      "bytes": 240002,
-      "sha256": "b3de99fa1698ec41b220a23f144134d7fbf95455d6c7986aef539ecb394aff48",
+      "bytes": 234205,
+      "sha256": "236247c22a912ccc3b853e9d2c5c06b357dc9cc67a6268516b94990bada37a88",
       "sourceAssets": [
         "world-map.webp"
       ],
@@ -89,8 +89,8 @@
       "png": "screens/s05-riverside.png",
       "width": 390,
       "height": 844,
-      "bytes": 220844,
-      "sha256": "8ba66557d0c23185578df8ff3d2766e5c802cc9a11cd754731f38f3f53272113",
+      "bytes": 254736,
+      "sha256": "6a858b42f1d3958002df459d2e91df02ff46d08db05023036ab44a3e6d2f6bf1",
       "sourceAssets": [
         "park.webp",
         "an.webp",
@@ -106,8 +106,8 @@
       "png": "screens/s06-home.png",
       "width": 390,
       "height": 844,
-      "bytes": 191231,
-      "sha256": "51c2bed98fe2f700b3ed3940ba866bf46da6b35b97149a52005962a55e67c0b6",
+      "bytes": 222293,
+      "sha256": "d364abb3928757f73a88f809ffc15cd7403b81649230bfb4433eccc28bc3c5b6",
       "sourceAssets": [
         "home.webp",
         "minh.webp",
@@ -123,8 +123,8 @@
       "png": "screens/s07-neighborhood.png",
       "width": 390,
       "height": 844,
-      "bytes": 222656,
-      "sha256": "5106a8df1a68eb71f5c51f70e38b7429abec8f4475e7db7e7e7d9855da76bdc5",
+      "bytes": 257272,
+      "sha256": "bf7bf94792138a270583962c22ad079e32578b7260cebf8855ed6fa645ad25a7",
       "sourceAssets": [
         "neighborhood.webp",
         "linh.webp",
@@ -140,8 +140,8 @@
       "png": "screens/s08-school.png",
       "width": 390,
       "height": 844,
-      "bytes": 221795,
-      "sha256": "6c7753ccba7ac69b027730d82269448b10027327b79a6068090d0f173896c73d",
+      "bytes": 258134,
+      "sha256": "73376a094ee4919f068340d7e2fd464551e1a187aaabe222db61fb6237a2f1b9",
       "sourceAssets": [
         "school.webp",
         "an.webp",
@@ -158,8 +158,8 @@
       "png": "screens/s09-dialogue.png",
       "width": 390,
       "height": 844,
-      "bytes": 214725,
-      "sha256": "5d6ea6288301c3296218d7359474e22c49fce3dec84528aa3c64142edf3cda7f",
+      "bytes": 247371,
+      "sha256": "333547cc1adccb3a47ba7ae5097b457a3893092efc2e71593b19a57e9613e4eb",
       "sourceAssets": [
         "school.webp",
         "an.webp",
@@ -175,8 +175,8 @@
       "png": "screens/s10-discovery.png",
       "width": 390,
       "height": 844,
-      "bytes": 189279,
-      "sha256": "6c568e57824a549f2db1240f8db906619bb91bce3b2e7ed19424afe89d6f2a1b",
+      "bytes": 196990,
+      "sha256": "7384fbf0a8c70a91c5fd79cc1f7e291d9b3b0de36b88007ce7a22a36a3f89db9",
       "sourceAssets": [
         "school.webp",
         "an.webp"
@@ -191,10 +191,10 @@
       "png": "screens/s11-games.png",
       "width": 390,
       "height": 844,
-      "bytes": 156810,
-      "sha256": "a29a3e2b9b75243935a6b30697ee6ffa1042f9723e9450300ef8b76a602b461f",
+      "bytes": 229329,
+      "sha256": "342d2e952e549cb8d1ab333fbc837ef32da90561089db27f9dcd2a09ef259b83",
       "sourceAssets": [
-        "home.webp"
+        "park.webp"
       ],
       "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
       "rightsStatus": "inherited UX03 art; rights review pending"
@@ -206,8 +206,8 @@
       "png": "screens/s12-route.png",
       "width": 390,
       "height": 844,
-      "bytes": 229170,
-      "sha256": "a0600f3a3519421c02e5faf8b29a02193e0a1ebb7106e11729e5f71c345f1019",
+      "bytes": 251826,
+      "sha256": "30328bb96d883f004a30b23a797710f6f25394d6373b8f5c435be1a52fddf441",
       "sourceAssets": [
         "park.webp"
       ],
@@ -221,8 +221,8 @@
       "png": "screens/s13-collection.png",
       "width": 390,
       "height": 844,
-      "bytes": 169663,
-      "sha256": "735c25bc8b05d3976d48ca9f73dd4ddb8b1feaeed7dbe7db12de7b52366cd934",
+      "bytes": 239424,
+      "sha256": "b1b80b4abfa63b4af05f462636c71cd791b604b832ebe0908532eea2a6ae3a1f",
       "sourceAssets": [
         "world-map.webp"
       ],
@@ -236,8 +236,8 @@
       "png": "screens/s14-journal.png",
       "width": 390,
       "height": 844,
-      "bytes": 201178,
-      "sha256": "511f55f10232d980bf62a5a2583bf61f5b91a3aed1114e676c424a4ccd6f5fc7",
+      "bytes": 234867,
+      "sha256": "c93707f6652589db08cc42ff324e33cb57335403d2781cd1e085c9c88efb5e3c",
       "sourceAssets": [
         "school.webp",
         "star.webp"
@@ -252,8 +252,8 @@
       "png": "screens/s15-adult.png",
       "width": 390,
       "height": 844,
-      "bytes": 103045,
-      "sha256": "9cf58bdeeab0c2ca5c65f53cb91716e656f14d9a14bf3df619d7ea3ea430b63b",
+      "bytes": 117297,
+      "sha256": "7f94cbb9dbb21b580ed253b0ed91ebb133aa67040b340331617fd42ad1a1e33b",
       "sourceAssets": [
         "star.webp"
       ],

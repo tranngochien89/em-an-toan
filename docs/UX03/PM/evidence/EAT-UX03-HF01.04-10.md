@@ -1,5 +1,16 @@
 # HF01 technical evidence batch
 
+## Final corrections addendum — 2026-12-03
+
+The original candidate notes below are historical and superseded for HF01.09 by the coordinator's CR01–CR05 review. This addendum records the actual local close-candidate checks; exact push SHA/CI is pending and is documented separately in [`EAT-UX03-HF01-CLOSE-LOCAL.md`](EAT-UX03-HF01-CLOSE-LOCAL.md).
+
+- CR01: 44 purposeful, typed exports; 9 integrated in runtime; 22 interactive and 22 semantic/static examples; gallery browser test exercises every interactive specimen including keyboard, checkbox/details, toggle/selection, dialog Escape and confirmation.
+- CR02: runtime shares GameHUD, SceneNavigation, BackControl, ContextTitle, CompanionBadge, DialoguePanel, ConfirmationDialog, SettingsRow and ActionButton with existing reducer/local voice flow.
+- CR03–CR04: 15 portrait screens regenerated; S11 neutral G03 matching presentation and six selectors; S13 Ven sông fixture labels match selection; adult-only review index has no simulated score/progress. Native review repeated; S05–S08 story cards compacted.
+- CR05: 75 portrait cases PASS; 105 landscape cases PASS plus 30 portrait/narrow checks (135 total); 26/29 desktop dev browser tests and 26/29 static-export browser tests PASS, with three environment/development-only skips each. Two stale selector failures were fixed and focused tests rerun PASS.
+- `npm run check` PASS (lint, 62 unit/contract tests, typecheck, build, export verification); 0 approved lessons. Local screenshots/hash manifest refreshed; both runtime routes HTTP 200.
+- Remaining: exact CI on pushed HEAD, coordinator technical review, owner visual freeze, rights, education, safeguarding, physical-device and screen-reader audits. No approval is inferred.
+
 Base: `6b67c0a10df7a62958ceadad9b2c4bbe8a3f03` (`origin/feature/ux03-premium`). Branch: `feature/ux03-hf01-final-local`.
 
 - HF01.04: 15 standalone 390×844 portrait PNGs; 15 SHA-256 references; validator PASS (15 hashes, 4 canonical places, 16 region/object bindings, 2 negative checks); Playwright portrait 75/75 unique screen×viewport cases across 320×640, 390×844, 412×915, 430×932, 768×1024; all no overflow, no sub-44px targets, no broken images. Each source PNG inspected at native size.

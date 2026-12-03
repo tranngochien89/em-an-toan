@@ -19,7 +19,7 @@ const characterRow = (items = []) =>
     ? `<div class="portrait-characters" aria-label="Nhân vật minh họa">${items.map((name) => image(name, `portrait-character character-${name}`, name === "star" ? "Bạn Sao" : name[0].toUpperCase() + name.slice(1))).join("")}</div>`
     : "";
 const action = (label, primary = false) =>
-  `<button type="button" class="portrait-action${primary ? " is-primary" : ""}" disabled>${escape(label)}</button>`;
+  `<span class="portrait-action${primary ? " is-primary" : ""}" data-control-reference="review-only">${escape(label)}</span>`;
 const tileList = (items, className = "portrait-options") =>
   `<div class="${className}" role="list">${items.map((item, i) => { const selectedIndex = typeof item === "object" ? item.selectedIndex ?? 0 : 0; const label = typeof item === "object" ? item.label : item; const selected = i === selectedIndex; const avatar = typeof item === "object" && item.avatar ? image(item.avatar, "choice-avatar", item.avatar === "star" ? "Bạn Sao" : item.avatar) : ""; return `<button type="button" class="portrait-option${selected ? " is-selected" : ""}" aria-pressed="${selected}" disabled>${avatar}<span class="option-mark" aria-hidden="true">${selected ? "✓" : ""}</span><span>${escape(label)}</span></button>`; }).join("")}</div>`;
 
@@ -42,11 +42,11 @@ function body(screen) {
     case "discovery":
       return `${art}<section class="story-card"><h2>${escape(screen.title)}</h2><p>${escape(screen.copy)}</p></section>${tileList(screen.actions.slice(0, 4), "portrait-options discovery-options")}<p class="sync-note">Danh sách đồng bộ với cảnh</p><div class="portrait-footer">${action("Mở nhật ký", true)}</div>`;
     case "games":
-      return `${art}<section class="story-card"><p>${escape(screen.copy)}</p></section>${tileList(screen.actions.map((label) => ({ label, selectedIndex: 2 })), "portrait-options game-options")}`;
+      return `${art}<section class="story-card game-preview-card"><p>${escape(screen.copy)}</p><div class="g03-preview" aria-label="Ví dụ trình bày trò chơi G03, không có luật hay kết quả"><span>Ghép cặp thử</span><div><i>Quả cây</i><b aria-hidden="true">↔</b><i>Cây xanh</i></div><small>Ví dụ minh họa · không lưu tiến độ</small></div></section>${tileList(screen.actions.map((label) => ({ label, selectedIndex: 2 })), "portrait-options game-options")}`;
     case "route":
       return `${art}<section class="story-card"><p>${escape(screen.copy)}</p><p class="preview-note">Đồ thị minh họa · không phải tuyến đường thật</p></section>${tileList(screen.actions.slice(0, 5), "portrait-options route-options")}<div class="portrait-footer">${action("Lùi một điểm")}${action("Kiểm tra lựa chọn", true)}</div>`;
     case "collection":
-      return `${art}<section class="story-card"><p>${escape(screen.copy)}</p></section>${tileList(screen.actions, "portrait-filters")}<div class="collection-preview">${["Cặp sách", "Cây phượng", "Ghế đá", "Bảng thông tin"].map((name) => `<article><span aria-hidden="true">◇</span><strong>${name}</strong><small>Minh họa · trạng thái phiên</small></article>`).join("")}</div>`;
+      return `${art}<section class="story-card"><p>${escape(screen.copy)}</p></section>${tileList(screen.actions, "portrait-filters")}<div class="collection-preview" data-fixture-region="water-safety" aria-label="Ví dụ đồ vật thuộc địa điểm Ven sông">${[["Cây ven sông","tree"],["Ghế đá","bench"],["Bông hoa","flower"],["Cánh diều","kite"]].map(([name,kind]) => `<article><span aria-hidden="true" class="object-mark mark-${kind}">${({tree:"♧",bench:"▤",flower:"✿",kite:"◇"})[kind]}</span><strong>${name}</strong><small>Ven sông · ví dụ trạng thái phiên</small></article>`).join("")}</div>`;
     case "journal":
       return `${art}<section class="journal-page"><p class="page-indicator">Trang 1 · Nhật ký phiên</p><h2>Những điều em đã quan sát</h2><p>${escape(screen.copy)}</p><p class="journal-placeholder">Chưa có ghi chép trong phiên này.</p><p class="preview-note">Không phải hồ sơ năng lực hay chứng nhận.</p></section><div class="portrait-footer">${screen.actions.map((a, i) => action(a, i === 0)).join("")}</div>`;
     case "adult":
@@ -90,7 +90,7 @@ for (const screen of data.screens) {
   const filename = `${screen.id.toLowerCase()}-${screen.slug}.html`;
   const markup = `<!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>${screen.id} · ${escape(screen.title)} · Portrait review</title><link rel="stylesheet" href="../portrait.css"></head>
-<body><main class="portrait-artboard" data-screen="${screen.id}"><header class="portrait-topbar"><div class="brand-mark">✦</div><div><strong>Em An Toàn</strong><small>Hành trình khám phá</small></div><span class="review-chip">BẢN DUYỆT</span></header><div class="portrait-progress" aria-hidden="true"><span style="width:${Math.round((Number(screen.id.slice(1)) / 15) * 100)}%"></span></div><section class="portrait-content"><p class="eyebrow">${escape(screen.subtitle)}</p><h1>${escape(screen.title)}</h1>${body(screen)}</section><footer class="portrait-bottom"><span>Thiết kế tham khảo dành cho người lớn</span><span>${screen.id} · 390 × 844</span></footer></main></body></html>`;
+<body><main class="portrait-artboard" data-screen="${screen.id}"><header class="portrait-topbar"><div class="brand-mark">✦</div><div><strong>Em An Toàn</strong><small>Hành trình khám phá</small></div><span class="review-chip" aria-label="Chỉ mục xem xét dành cho người lớn: ${screen.id} trên 15">XEM XÉT · ${screen.id}/15</span></header><section class="portrait-content"><p class="eyebrow">${escape(screen.subtitle)}</p><h1>${escape(screen.title)}</h1>${body(screen)}</section><footer class="portrait-bottom"><span>Thiết kế tham khảo dành cho người lớn</span><span>${screen.id} · 390 × 844</span></footer></main></body></html>`;
   await fs.writeFile(path.join(out, filename), markup, "utf8");
   cards.push(`<a class="screen-card" href="screens/${filename}"><span>${screen.id}</span><strong>${escape(screen.title)}</strong><small>${escape(screen.subtitle)}</small></a>`);
 }

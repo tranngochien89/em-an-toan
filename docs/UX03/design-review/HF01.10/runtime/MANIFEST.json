@@ -4,19 +4,19 @@
   "screenshots": [
     {
       "name": "ux03-welcome-desktop",
-      "path": "docs\\UX03\\design-review\\HF01.10\\runtime\\ux03-welcome-desktop.png",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-welcome-desktop.png",
       "width": 1440,
       "height": 900,
-      "bytes": 1325589,
-      "sha256": "7da7ee2a77e7c3692545376aa11bf52c216b549d365a5d95749933be03dcaeea"
+      "bytes": 1327858,
+      "sha256": "4704a34fb9f4074894275c418f3d5963844682bc2fd67cc41fd0c8cb704e0935"
     },
     {
       "name": "ux03-dialogue-runtime-portrait",
-      "path": "docs\\UX03\\design-review\\HF01.10\\runtime\\ux03-dialogue-runtime-portrait.png",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-dialogue-runtime-portrait.png",
       "width": 390,
       "height": 844,
-      "bytes": 249238,
-      "sha256": "3ac0e2587c1e18b058ee926725ceb2e23a7ad5f42e08318896a98f97adc5fa3c"
+      "bytes": 248707,
+      "sha256": "1a0a6aa8113ce9a06bc79f73ef957c569390b31a1e8f8c4bc01b5794bef592bb"
     }
   ],
   "consoleOrRequestErrors": []

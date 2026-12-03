@@ -42,12 +42,12 @@ test('UX03 contracts render at required landscape viewports with real controls',
       if (viewport[0]===1440&&viewport[1]===810) await page.screenshot({path:path.join(output,'screenshots',`${id}.png`),fullPage:true});
     }
   }
-  await writeFile(path.join(output,'geometry-report.json'),JSON.stringify({schemaVersion:1,viewports,screenCount:screenIds.length,checks:report,pageErrors:errors},null,2)+'\n');
   expect(errors,`page errors: ${errors.join('; ')}`).toEqual([]);
   expect(report.filter(x=>x.overflow), 'document horizontal overflow cases').toEqual([]);
   expect(report.filter(x=>x.smallTargets), 'controls below 44 CSS px').toEqual([]);
   expect(report.filter(x=>x.badHitTests), 'blocked target hit tests').toEqual([]);
   expect(report.filter(x=>x.brokenImages), 'broken images').toEqual([]);
+  await writeFile(path.join(output,'geometry-report.json'),JSON.stringify({status:'PASS',schemaVersion:1,viewports,screenCount:screenIds.length,checks:report,pageErrors:errors},null,2)+'\n');
   expect(report).toHaveLength(viewports.length*screenIds.length);
 });
 
@@ -122,10 +122,10 @@ test('UX03 region, game, route, journal and adult states use canonical runtime a
 
   await page.locator('.u3-contract-nav button').filter({hasText:'S15'}).click();
   await page.getByRole('button',{name:'Xóa tiến độ'}).click();
-  await expect(page.getByRole('group',{name:'Xác nhận xóa'})).toBeVisible();
+  await expect(page.getByRole('dialog',{name:'Xác nhận xóa tiến độ?'})).toBeVisible();
   await page.getByRole('button',{name:'Hủy'}).click();
   await page.getByRole('button',{name:'Xóa tiến độ'}).click();
-  await page.getByRole('button',{name:'Xác nhận xóa'}).click();
+  await page.getByRole('button',{name:'Xác nhận'}).click();
   covered.push('S15:reset confirmation cancel and confirm');
   expect(covered).toHaveLength(11);
 });

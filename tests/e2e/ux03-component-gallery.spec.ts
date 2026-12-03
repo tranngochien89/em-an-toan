@@ -1,0 +1,50 @@
+import {test,expect} from '@playwright/test';
+
+test('UX03 gallery contains 44 meaningful specimens and exercises every interactive export',async({page})=>{
+ test.skip(process.env.EAT_TEST_EXPORT==='1','component gallery intentionally exists only in development');
+ test.setTimeout(120_000);
+ await page.setViewportSize({width:1440,height:900});
+ await page.goto('./ux03/showcase/');
+ const toggle=page.getByRole('button',{name:'Mở thư viện component review'});
+ await toggle.focus();await page.keyboard.press('Enter');
+ const cards=page.locator('.ux03-component-grid > article');
+ await expect(cards).toHaveCount(44);
+ const interactive=page.locator('.ux03-component-grid > article[data-interactive="true"]');
+ await expect(interactive).toHaveCount(22);
+ await expect(page.locator('.ux03-component-grid > article[data-interactive="false"]')).toHaveCount(22);
+ for(let i=0;i<22;i++){
+  const card=interactive.nth(i),control=card.locator('button,a[href],summary,input').first();
+  await expect(control).toBeVisible();
+  await expect(control,`interactive specimen ${i+1} has an accessible name`).toHaveAccessibleName(/.+/);
+  await control.focus();
+  await expect(control).toBeFocused();
+  if(await control.evaluate(e=>e.tagName==='INPUT')) await page.keyboard.press('Space');
+  else await page.keyboard.press('Enter');
+ }
+ await page.keyboard.press('Escape');
+ await expect(page.getByRole('dialog',{name:'Xóa ghi chép trong phiên?'})).toBeHidden();
+ await page.locator('[data-component="ToggleControl"] button').click();
+ await expect(page.locator('[data-component="ToggleControl"] button')).toHaveAttribute('aria-pressed','false');
+ await page.locator('[data-component="ChoiceTile"] button').click();
+ await expect(page.locator('[data-component="ChoiceTile"] button')).toHaveAttribute('aria-pressed','true');
+ await page.locator('[data-component="GradeSelector"] button').first().click();
+ await expect(page.locator('[data-component="GradeSelector"] button').first()).toHaveAttribute('aria-pressed','true');
+ await expect(page.locator('[data-component="CompactMenu"] details')).toHaveAttribute('open','');
+ await page.locator('[data-component="ObjectHotspot"] button').click();
+ await expect(page.locator('[data-component="ObjectHotspot"] button')).toHaveAttribute('aria-pressed','false');
+ await page.locator('[data-component="VoiceControl"] button').click();
+ await expect(page.locator('[data-component="VoiceControl"] button')).toHaveAttribute('aria-pressed','false');
+ await page.locator('[data-component="GameSelector"] button').first().click();
+ await expect(page.locator('[data-component="GameSelector"] button').first()).toHaveAttribute('aria-pressed','true');
+ const setting=page.locator('[data-component="SettingsRow"] input');
+ await setting.check();await expect(setting).toBeChecked();
+ const dialogCard=page.locator('[data-component="ConfirmationDialog"]');
+ const dialog=page.getByRole('dialog',{name:'Xóa ghi chép trong phiên?'});
+ await dialogCard.getByRole('button',{name:'Xóa ghi chép thử'}).click();
+ await expect(dialog).toBeVisible();await page.keyboard.press('Escape');await expect(dialog).toBeHidden();
+ await dialogCard.getByRole('button',{name:'Xóa ghi chép thử'}).click();
+ await dialog.getByRole('button',{name:'Xác nhận'}).click();
+ await expect(page.locator('.ux03-gallery-status')).toContainText('Đã xóa ghi chép thử');
+ await page.locator('.ux03-component-gallery').scrollIntoViewIfNeeded();
+ await page.screenshot({path:'docs/UX03/design-review/HF01.09/component-gallery.png'});
+});

@@ -81,7 +81,7 @@
       "layoutMode": "cinematic-portrait",
       "sourceArtboard": "screens/s01-welcome.html",
       "referencePng": "screens/s01-welcome.png",
-      "referenceSha256": "113bbd544e0393061794e4b8fc1df6f2a83b77785532a6713288b82e1a9d30ad",
+      "referenceSha256": "bc347981dd1f7df2fae75561f514c97dcfcaaf105423bc0cfafb74274d70eb95",
       "logicalViewport": [
         390,
         844
@@ -118,7 +118,7 @@
       "fallback": "vertical-flow; preserve adult link",
       "fixtureStatus": "neutral preview; no account or onboarding identity",
       "noLearnerData": true,
-      "referenceBytes": 244124
+      "referenceBytes": 264961
     },
     {
       "id": "S02",
@@ -127,7 +127,7 @@
       "layoutMode": "choice-grid-2x2",
       "sourceArtboard": "screens/s02-companion.html",
       "referencePng": "screens/s02-companion.png",
-      "referenceSha256": "e4da1a07730b12e2cf982ec0457eb1dd0590fe760944f3aae9cd7593f86f22a4",
+      "referenceSha256": "488a388fa657e07eb68f19477c6efb421e91aa1d8f4d256ad69ae8de2a147777",
       "logicalViewport": [
         390,
         844
@@ -170,7 +170,7 @@
       "fallback": "two-column tiles, one column below 340px",
       "fixtureStatus": "four options; selected state uses border, check and text",
       "noLearnerData": true,
-      "referenceBytes": 93457
+      "referenceBytes": 122487
     },
     {
       "id": "S03",
@@ -179,7 +179,7 @@
       "layoutMode": "grade-list",
       "sourceArtboard": "screens/s03-grade.html",
       "referencePng": "screens/s03-grade.png",
-      "referenceSha256": "03fe9c240207bc9bb2f234a9985849752bd927e605aaebf06402645d48125c12",
+      "referenceSha256": "77d412458d12e3b81669872314e8ad483e2db945f7e5d365db2a73e6550f15ba",
       "logicalViewport": [
         390,
         844
@@ -218,9 +218,9 @@
         "grade-change"
       ],
       "fallback": "stack three tiles with wrapped labels",
-      "fixtureStatus": "three grade bands; long labels wrap",
+      "fixtureStatus": "three grade-band choices over contained map scene; long labels wrap",
       "noLearnerData": true,
-      "referenceBytes": 152123
+      "referenceBytes": 234763
     },
     {
       "id": "S04",
@@ -229,7 +229,7 @@
       "layoutMode": "contain-map-with-native-list",
       "sourceArtboard": "screens/s04-map.html",
       "referencePng": "screens/s04-map.png",
-      "referenceSha256": "b3de99fa1698ec41b220a23f144134d7fbf95455d6c7986aef539ecb394aff48",
+      "referenceSha256": "236247c22a912ccc3b853e9d2c5c06b357dc9cc67a6268516b94990bada37a88",
       "logicalViewport": [
         390,
         844
@@ -266,7 +266,7 @@
       "fallback": "map stays contained; list is primary control",
       "fixtureStatus": "real visited markers from current session only",
       "noLearnerData": true,
-      "referenceBytes": 240002
+      "referenceBytes": 234205
     },
     {
       "id": "S05",
@@ -275,7 +275,7 @@
       "layoutMode": "scene-then-story",
       "sourceArtboard": "screens/s05-riverside.html",
       "referencePng": "screens/s05-riverside.png",
-      "referenceSha256": "8ba66557d0c23185578df8ff3d2766e5c802cc9a11cd754731f38f3f53272113",
+      "referenceSha256": "6a858b42f1d3958002df459d2e91df02ff46d08db05023036ab44a3e6d2f6bf1",
       "logicalViewport": [
         390,
         844
@@ -314,7 +314,7 @@
       "fallback": "scene above panel; scroll page when short",
       "fixtureStatus": "no water-edge interaction or unsafe instruction",
       "noLearnerData": true,
-      "referenceBytes": 220844
+      "referenceBytes": 254736
     },
     {
       "id": "S06",
@@ -323,7 +323,7 @@
       "layoutMode": "scene-then-story",
       "sourceArtboard": "screens/s06-home.html",
       "referencePng": "screens/s06-home.png",
-      "referenceSha256": "51c2bed98fe2f700b3ed3940ba866bf46da6b35b97149a52005962a55e67c0b6",
+      "referenceSha256": "d364abb3928757f73a88f809ffc15cd7403b81649230bfb4433eccc28bc3c5b6",
       "logicalViewport": [
         390,
         844
@@ -363,7 +363,7 @@
       "fallback": "objects listed below; placeholder furniture disclosed",
       "fixtureStatus": "furniture objects are labeled illustrative placeholders",
       "noLearnerData": true,
-      "referenceBytes": 191231
+      "referenceBytes": 222293
     },
     {
       "id": "S07",
@@ -372,7 +372,7 @@
       "layoutMode": "scene-then-story",
       "sourceArtboard": "screens/s07-neighborhood.html",
       "referencePng": "screens/s07-neighborhood.png",
-      "referenceSha256": "5106a8df1a68eb71f5c51f70e38b7429abec8f4475e7db7e7e7d9855da76bdc5",
+      "referenceSha256": "bf7bf94792138a270583962c22ad079e32578b7260cebf8855ed6fa645ad25a7",
       "logicalViewport": [
         390,
         844
@@ -411,7 +411,7 @@
       "fallback": "scene above panel; preserve garden identity",
       "fixtureStatus": "scene-specific story, distinct garden scenery",
       "noLearnerData": true,
-      "referenceBytes": 222656
+      "referenceBytes": 257272
     },
     {
       "id": "S08",
@@ -420,7 +420,7 @@
       "layoutMode": "scene-then-story",
       "sourceArtboard": "screens/s08-school.html",
       "referencePng": "screens/s08-school.png",
-      "referenceSha256": "6c7753ccba7ac69b027730d82269448b10027327b79a6068090d0f173896c73d",
+      "referenceSha256": "73376a094ee4919f068340d7e2fd464551e1a187aaabe222db61fb6237a2f1b9",
       "logicalViewport": [
         390,
         844
@@ -460,7 +460,7 @@
       "fallback": "route appears only for canonical grade and place state",
       "fixtureStatus": "route action only when canonical model allows",
       "noLearnerData": true,
-      "referenceBytes": 221795
+      "referenceBytes": 258134
     },
     {
       "id": "S09",
@@ -469,7 +469,7 @@
       "layoutMode": "dialogue-below-scene",
       "sourceArtboard": "screens/s09-dialogue.html",
       "referencePng": "screens/s09-dialogue.png",
-      "referenceSha256": "5d6ea6288301c3296218d7359474e22c49fce3dec84528aa3c64142edf3cda7f",
+      "referenceSha256": "333547cc1adccb3a47ba7ae5097b457a3893092efc2e71593b19a57e9613e4eb",
       "logicalViewport": [
         390,
         844
@@ -530,7 +530,7 @@
       "fallback": "text remains visible; no audio is required",
       "fixtureStatus": "text remains primary; optional local voice, available/unavailable/playing/stopped",
       "noLearnerData": true,
-      "referenceBytes": 214725
+      "referenceBytes": 247371
     },
     {
       "id": "S10",
@@ -539,7 +539,7 @@
       "layoutMode": "scene-and-synchronized-object-list",
       "sourceArtboard": "screens/s10-discovery.html",
       "referencePng": "screens/s10-discovery.png",
-      "referenceSha256": "6c568e57824a549f2db1240f8db906619bb91bce3b2e7ed19424afe89d6f2a1b",
+      "referenceSha256": "7384fbf0a8c70a91c5fd79cc1f7e291d9b3b0de36b88007ce7a22a36a3f89db9",
       "logicalViewport": [
         390,
         844
@@ -581,7 +581,7 @@
       "fallback": "DOM list is primary in portrait; selection and session state remain canonical",
       "fixtureStatus": "all four region sets have four canonical objects; 16 IDs total",
       "noLearnerData": true,
-      "referenceBytes": 189279
+      "referenceBytes": 196990
     },
     {
       "id": "S11",
@@ -590,7 +590,7 @@
       "layoutMode": "compact-selector-and-playfield",
       "sourceArtboard": "screens/s11-games.html",
       "referencePng": "screens/s11-games.png",
-      "referenceSha256": "a29a3e2b9b75243935a6b30697ee6ffa1042f9723e9450300ef8b76a602b461f",
+      "referenceSha256": "342d2e952e549cb8d1ab333fbc837ef32da90561089db27f9dcd2a09ef259b83",
       "logicalViewport": [
         390,
         844
@@ -634,9 +634,9 @@
         "adapter-fallback"
       ],
       "fallback": "selector list precedes playfield; HF04-specific art deferred",
-      "fixtureStatus": "existing adapters only; no new HF04 game art claim",
+      "fixtureStatus": "six existing adapters plus compact neutral G03 matching presentation; no new game logic",
       "noLearnerData": true,
-      "referenceBytes": 156810
+      "referenceBytes": 229329
     },
     {
       "id": "S12",
@@ -645,7 +645,7 @@
       "layoutMode": "graph-plus-ordered-list",
       "sourceArtboard": "screens/s12-route.html",
       "referencePng": "screens/s12-route.png",
-      "referenceSha256": "a0600f3a3519421c02e5faf8b29a02193e0a1ebb7106e11729e5f71c345f1019",
+      "referenceSha256": "30328bb96d883f004a30b23a797710f6f25394d6373b8f5c435be1a52fddf441",
       "logicalViewport": [
         390,
         844
@@ -700,7 +700,7 @@
       "fallback": "ordered list is canonical interaction in portrait; fictional only",
       "fixtureStatus": "canonical route validator; ordered list fallback",
       "noLearnerData": true,
-      "referenceBytes": 229170
+      "referenceBytes": 251826
     },
     {
       "id": "S13",
@@ -709,7 +709,7 @@
       "layoutMode": "compact-filter-and-collection",
       "sourceArtboard": "screens/s13-collection.html",
       "referencePng": "screens/s13-collection.png",
-      "referenceSha256": "735c25bc8b05d3976d48ca9f73dd4ddb8b1feaeed7dbe7db12de7b52366cd934",
+      "referenceSha256": "b1b80b4abfa63b4af05f462636c71cd791b604b832ebe0908532eea2a6ae3a1f",
       "logicalViewport": [
         390,
         844
@@ -748,9 +748,9 @@
         "filter-selected"
       ],
       "fallback": "two-column tiles with vertical scrolling; no rewards or locks",
-      "fixtureStatus": "empty, filled, long list and compact filter states",
+      "fixtureStatus": "Ven song selected fixture consistently shows its four canonical objects; session status remains illustrative",
       "noLearnerData": true,
-      "referenceBytes": 169663
+      "referenceBytes": 239424
     },
     {
       "id": "S14",
@@ -759,7 +759,7 @@
       "layoutMode": "single-page-stacked-journal",
       "sourceArtboard": "screens/s14-journal.html",
       "referencePng": "screens/s14-journal.png",
-      "referenceSha256": "511f55f10232d980bf62a5a2583bf61f5b91a3aed1114e676c424a4ccd6f5fc7",
+      "referenceSha256": "c93707f6652589db08cc42ff324e33cb57335403d2781cd1e085c9c88efb5e3c",
       "logicalViewport": [
         390,
         844
@@ -805,7 +805,7 @@
       "fallback": "single page with readable stacked entries; never a certificate",
       "fixtureStatus": "single-page portrait stack; empty and long text supported",
       "noLearnerData": true,
-      "referenceBytes": 201178
+      "referenceBytes": 234867
     },
     {
       "id": "S15",
@@ -814,7 +814,7 @@
       "layoutMode": "adult-status-and-settings-list",
       "sourceArtboard": "screens/s15-adult.html",
       "referencePng": "screens/s15-adult.png",
-      "referenceSha256": "9cf58bdeeab0c2ca5c65f53cb91716e656f14d9a14bf3df619d7ea3ea430b63b",
+      "referenceSha256": "7f94cbb9dbb21b580ed253b0ed91ebb133aa67040b340331617fd42ad1a1e33b",
       "logicalViewport": [
         390,
         844
@@ -868,7 +868,7 @@
       "fallback": "stack settings rows; disclose unsupported behavior",
       "fixtureStatus": "real settings/status; reset requires confirmation",
       "noLearnerData": true,
-      "referenceBytes": 103045
+      "referenceBytes": 117297
     }
   ]
 }

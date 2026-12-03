@@ -1,802 +1,1167 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "task": "EAT-UX03-HF01.09",
   "componentCount": 44,
+  "integratedRuntimeCount": 9,
+  "interactiveGalleryCount": 22,
   "source": "apps/web/src/components/ux03/ui.tsx",
-  "gallery": "apps/web/src/components/ux03/gallery-switch.tsx (development only)",
+  "gallery": "apps/web/src/components/ux03/ui.tsx#ComponentGallery (development only)",
   "publicRouteAdded": false,
   "components": [
     {
       "name": "ActionButton",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ActionButton",
-      "purpose": "Reusable ActionButton presentation primitive for the UX03 foundations interface.",
+      "purpose": "Runs a named action in onboarding, navigation, settings, and confirmation flows.",
+      "props": "native button attributes; children; optional label/className",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S01",
+        "S04",
+        "S09",
+        "S15"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ActionButton demo"
+        "fixture": "Bắt đầu khám phá hành trình",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "integrated",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "IconButton",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#IconButton",
-      "purpose": "Reusable IconButton presentation primitive for the UX03 foundations interface.",
+      "purpose": "Compact icon-only action with a required accessible name and tooltip.",
+      "props": "required label; button attributes; icon content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S14",
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "IconButton demo"
+        "fixture": "Đánh dấu trang nhật ký",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "BackControl",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#BackControl",
-      "purpose": "Reusable BackControl presentation primitive for the UX03 foundations interface.",
+      "purpose": "Returns to the prior canonical screen through a supplied navigation callback.",
+      "props": "button attributes; optional visible label",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S02",
+        "S03",
+        "S04",
+        "S09"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "BackControl demo"
+        "fixture": "Về bản đồ",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "TextLink",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#TextLink",
-      "purpose": "Reusable TextLink presentation primitive for the UX03 foundations interface.",
+      "purpose": "Navigates to a real help, review, or route destination using a supplied href.",
+      "props": "anchor attributes and required real href",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S01",
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "TextLink demo"
+        "fixture": "Xem hợp đồng màn hình",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ToggleControl",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ToggleControl",
-      "purpose": "Reusable ToggleControl presentation primitive for the UX03 foundations interface.",
+      "purpose": "Controlled on/off action exposing its current state through aria-pressed.",
+      "props": "pressed boolean and onClick callback",
+      "semantics": "native button; aria-pressed state",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ToggleControl demo"
+        "fixture": "Âm thanh tùy chọn",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ChoiceTile",
       "category": "Foundations",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ChoiceTile",
-      "purpose": "Reusable ChoiceTile presentation primitive for the UX03 foundations interface.",
+      "purpose": "Controlled mutually exclusive option tile exposing selection through aria-pressed.",
+      "props": "selected boolean and onClick callback",
+      "semantics": "native button; aria-pressed state",
+      "usageScreens": [
+        "S02",
+        "S03",
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ChoiceTile demo"
+        "fixture": "Bạn Lá · thích quan sát",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "GameFrame",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#GameFrame",
-      "purpose": "Reusable GameFrame presentation primitive for the UX03 shell interface.",
+      "purpose": "Groups one game preview with a named section boundary and responsive content slot.",
+      "props": "named section and content slot",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "GameFrame demo"
+        "fixture": "Phiên khám phá khu vườn",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "GameHUD",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#GameHUD",
-      "purpose": "Reusable GameHUD presentation primitive for the UX03 shell interface.",
+      "purpose": "Provides the runtime game header landmark and names the navigation context.",
+      "props": "named header landmark and content slot",
+      "semantics": "header landmark",
+      "usageScreens": [
+        "S01",
+        "S04",
+        "S09",
+        "S15"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "GameHUD demo"
+        "fixture": "Em An Toàn · Bản đồ · Nhật ký",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ContextTitle",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ContextTitle",
-      "purpose": "Reusable ContextTitle presentation primitive for the UX03 shell interface.",
+      "purpose": "Groups the current screen title, companion, and grade context.",
+      "props": "named title context and content slot",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S01",
+        "S04",
+        "S09"
+      ],
+      "runtime": "integrated",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ContextTitle demo"
+        "fixture": "Con đường đến trường",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "CompanionBadge",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#CompanionBadge",
-      "purpose": "Reusable CompanionBadge presentation primitive for the UX03 shell interface.",
+      "purpose": "Labels the currently selected companion and its visual identity.",
+      "props": "companion name and avatar content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S02",
+        "S04",
+        "S09"
+      ],
+      "runtime": "integrated",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "CompanionBadge demo"
+        "fixture": "Bạn Sao · luôn đồng hành",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "GradeSelector",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#GradeSelector",
-      "purpose": "Reusable GradeSelector presentation primitive for the UX03 shell interface.",
+      "purpose": "Renders labeled grade-band choices and returns the selected canonical choice id.",
+      "props": "choices, selected id, onSelect callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S03"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "GradeSelector demo"
+        "fixture": "Lớp 1–2 · Lớp 3–5 · Lớp 6–9",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "CompactMenu",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#CompactMenu",
-      "purpose": "Reusable CompactMenu presentation primitive for the UX03 shell interface.",
+      "purpose": "Uses native disclosure semantics for optional compact navigation actions.",
+      "props": "summary label and native disclosure content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "CompactMenu demo"
+        "fixture": "Tùy chọn xem trước",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SceneNavigation",
       "category": "Shell",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SceneNavigation",
-      "purpose": "Reusable SceneNavigation presentation primitive for the UX03 shell interface.",
+      "purpose": "Provides a named navigation landmark for in-game screen actions.",
+      "props": "accessible navigation label and links/actions",
+      "semantics": "named navigation landmark",
+      "usageScreens": [
+        "S01",
+        "S04",
+        "S15"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SceneNavigation demo"
+        "fixture": "Bản đồ · Nhật ký",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "AspectFitScene",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#AspectFitScene",
-      "purpose": "Reusable AspectFitScene presentation primitive for the UX03 scene interface.",
+      "purpose": "Keeps scene art in a figure with contain-fit media and an optional caption or overlay.",
+      "props": "optional src, alt, children, figure attributes",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "AspectFitScene demo"
+        "fixture": "Cảnh công viên đúng tỉ lệ",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "LandmarkSign",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#LandmarkSign",
-      "purpose": "Reusable LandmarkSign presentation primitive for the UX03 scene interface.",
+      "purpose": "Activates a named map location using a caller-provided selection callback.",
+      "props": "label and location selection callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S04"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "LandmarkSign demo"
+        "fixture": "Vườn ven sông",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ObjectHotspot",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ObjectHotspot",
-      "purpose": "Reusable ObjectHotspot presentation primitive for the UX03 scene interface.",
+      "purpose": "Selects one canonical scene object and exposes observed state with aria-pressed.",
+      "props": "label, selected state and object selection callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S10"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ObjectHotspot demo"
+        "fixture": "Ghế đá · trạng thái quan sát",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "AccessibleObjectList",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#AccessibleObjectList",
-      "purpose": "Reusable AccessibleObjectList presentation primitive for the UX03 scene interface.",
+      "purpose": "Provides a labeled native list of scene objects for non-canvas discovery.",
+      "props": "accessible label and list content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S10"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "AccessibleObjectList demo"
+        "fixture": "Cây phượng · Ghế đá",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SceneCaption",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SceneCaption",
-      "purpose": "Reusable SceneCaption presentation primitive for the UX03 scene interface.",
+      "purpose": "Supplies the semantic caption associated with a scene figure.",
+      "props": "caption content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SceneCaption demo"
+        "fixture": "Một góc vườn xanh trong khu phố.",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ObservationMarker",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ObservationMarker",
-      "purpose": "Reusable ObservationMarker presentation primitive for the UX03 scene interface.",
+      "purpose": "Announces the number of observations recorded in the current session.",
+      "props": "observation count and label",
+      "semantics": "polite status/output",
+      "usageScreens": [
+        "S10",
+        "S13",
+        "S14"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ObservationMarker demo"
+        "fixture": "1 vật trong phiên",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SceneFallback",
       "category": "Scene",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SceneFallback",
-      "purpose": "Reusable SceneFallback presentation primitive for the UX03 scene interface.",
+      "purpose": "Explains scene failure while leaving fallback content visible and readable.",
+      "props": "fallback title and readable content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S04",
+        "S05",
+        "S10"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SceneFallback demo"
+        "fixture": "Cảnh chưa tải · danh sách vẫn dùng được",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "DialoguePanel",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#DialoguePanel",
-      "purpose": "Reusable DialoguePanel presentation primitive for the UX03 dialogue interface.",
+      "purpose": "Groups speaker, story text, page state, and dialogue controls as a named region.",
+      "props": "accessible region label and story content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09"
+      ],
+      "runtime": "integrated",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "DialoguePanel demo"
+        "fixture": "Lời kể của Bạn Sao",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SpeakerPortrait",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SpeakerPortrait",
-      "purpose": "Reusable SpeakerPortrait presentation primitive for the UX03 dialogue interface.",
+      "purpose": "Renders a portrait with meaningful alternate text or supplied avatar content.",
+      "props": "optional src/alt or avatar content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SpeakerPortrait demo"
+        "fixture": "Chân dung Bạn Sao",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SpeakerName",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SpeakerName",
-      "purpose": "Reusable SpeakerName presentation primitive for the UX03 dialogue interface.",
+      "purpose": "Identifies the current story speaker in a distinct emphasis style.",
+      "props": "speaker text",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SpeakerName demo"
+        "fixture": "An",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "DialogueText",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#DialogueText",
-      "purpose": "Reusable DialogueText presentation primitive for the UX03 dialogue interface.",
+      "purpose": "Presents full story text as readable paragraph content.",
+      "props": "full paragraph text",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "DialogueText demo"
+        "fixture": "Mình cùng quan sát sân trường nhé!",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "PageIndicator",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#PageIndicator",
-      "purpose": "Reusable PageIndicator presentation primitive for the UX03 dialogue interface.",
+      "purpose": "Announces current and total dialogue pages without gating reading.",
+      "props": "current page and total page count",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "PageIndicator demo"
+        "fixture": "Trang 1 trên 2",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "VoiceControl",
       "category": "Dialogue",
       "implementation": "apps/web/src/components/ux03/ui.tsx#VoiceControl",
-      "purpose": "Reusable VoiceControl presentation primitive for the UX03 dialogue interface.",
+      "purpose": "User-initiated voice action that exposes playing or stopped state.",
+      "props": "accessible label, pressed state and user-initiated callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S09",
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "VoiceControl demo"
+        "fixture": "Nghe lời kể",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "GameSelector",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#GameSelector",
-      "purpose": "Reusable GameSelector presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Selects among the six existing game adapters without creating new game logic.",
+      "props": "choices, selected adapter id, onSelect callback",
+      "semantics": "named navigation landmark",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "GameSelector demo"
+        "fixture": "G01 · G03 · G06",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "Playfield",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#Playfield",
-      "purpose": "Reusable Playfield presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Names the region containing the current neutral or canonical game adapter.",
+      "props": "named section and game presentation content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "Playfield demo"
+        "fixture": "Ghép Quả cây với Cây xanh",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "MatchTile",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#MatchTile",
-      "purpose": "Reusable MatchTile presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Selects a labeled matching item and exposes its selected state.",
+      "props": "accessible label, selected state and onSelect callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "MatchTile demo"
+        "fixture": "Chiếc lá · đã chọn",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "MatchConnector",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#MatchConnector",
-      "purpose": "Reusable MatchConnector presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Visually and accessibly identifies the two endpoints of a match relation.",
+      "props": "from/to labels for visual and screen-reader identification",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "MatchConnector demo"
+        "fixture": "Nối chiếc lá với cây xanh",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SequenceCard",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SequenceCard",
-      "purpose": "Reusable SequenceCard presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Presents an ordered sequence step with a visible position.",
+      "props": "ordered position and step content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SequenceCard demo"
+        "fixture": "Bước 1 · Quan sát chiếc lá",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "RouteNode",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#RouteNode",
-      "purpose": "Reusable RouteNode presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Selects a named node while exposing availability and selection state.",
+      "props": "accessible label, available/disabled and selected state callbacks",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S12"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "RouteNode demo"
+        "fixture": "Vườn B · điểm đã chọn",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "RecallCard",
       "category": "Gameplay",
       "implementation": "apps/web/src/components/ux03/ui.tsx#RecallCard",
-      "purpose": "Reusable RecallCard presentation primitive for the UX03 gameplay interface.",
+      "purpose": "Pairs a recall prompt with selectable answer content.",
+      "props": "prompt and answer content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S11"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "RecallCard demo"
+        "fixture": "Em đã quan sát vật nào?",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "RegionFilter",
       "category": "JournalCollection",
       "implementation": "apps/web/src/components/ux03/ui.tsx#RegionFilter",
-      "purpose": "Reusable RegionFilter presentation primitive for the UX03 journalcollection interface.",
+      "purpose": "Filters the session collection by one of the four canonical locations.",
+      "props": "four region choices, selected id and onSelect callback",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S13"
+      ],
+      "runtime": "review-reference",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "RegionFilter demo"
+        "fixture": "Ven sông · Ở nhà · Khu phố · Đến trường",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "CollectionTile",
       "category": "JournalCollection",
       "implementation": "apps/web/src/components/ux03/ui.tsx#CollectionTile",
-      "purpose": "Reusable CollectionTile presentation primitive for the UX03 journalcollection interface.",
+      "purpose": "Describes one object and its actual observed or not-yet-observed state.",
+      "props": "object label and observed state",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S13"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "CollectionTile demo"
+        "fixture": "Cây phượng · đã quan sát",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "AlbumEmptyState",
       "category": "JournalCollection",
       "implementation": "apps/web/src/components/ux03/ui.tsx#AlbumEmptyState",
-      "purpose": "Reusable AlbumEmptyState presentation primitive for the UX03 journalcollection interface.",
+      "purpose": "Explains why an empty session album has no object cards yet.",
+      "props": "empty-state copy",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S13"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "AlbumEmptyState demo"
+        "fixture": "Chưa có vật nào trong phiên này.",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "JournalEntry",
       "category": "JournalCollection",
       "implementation": "apps/web/src/components/ux03/ui.tsx#JournalEntry",
-      "purpose": "Reusable JournalEntry presentation primitive for the UX03 journalcollection interface.",
+      "purpose": "Groups one session observation with its place and optional time label.",
+      "props": "place, optional time and observation copy",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S14"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "JournalEntry demo"
+        "fixture": "Sân trường · bóng cây và ghế đá",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "JournalPage",
       "category": "JournalCollection",
       "implementation": "apps/web/src/components/ux03/ui.tsx#JournalPage",
-      "purpose": "Reusable JournalPage presentation primitive for the UX03 journalcollection interface.",
+      "purpose": "Formats one page of the session journal and disclaims certification.",
+      "props": "page number and journal content",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S14"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "JournalPage demo"
+        "fixture": "Nhật ký phiên · không phải chứng nhận",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "InlineStatus",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#InlineStatus",
-      "purpose": "Reusable InlineStatus presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Announces routine state changes to assistive technology without interruption.",
+      "props": "polite status content",
+      "semantics": "polite status/output",
+      "usageScreens": [
+        "S10",
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "InlineStatus demo"
+        "fixture": "Đã cập nhật trạng thái quan sát.",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ErrorNotice",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ErrorNotice",
-      "purpose": "Reusable ErrorNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Presents a recoverable problem through an assertive alert role.",
+      "props": "recoverable error title and description",
+      "semantics": "paragraph role=alert",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ErrorNotice demo"
+        "fixture": "Ảnh chưa tải · danh sách vẫn sử dụng được",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "LoadingNotice",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#LoadingNotice",
-      "purpose": "Reusable LoadingNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Communicates a pending scene or operation through a polite status role.",
+      "props": "pending operation status copy",
+      "semantics": "polite status/output",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "LoadingNotice demo"
+        "fixture": "Đang chuẩn bị cảnh minh họa.",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "SettingsRow",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#SettingsRow",
-      "purpose": "Reusable SettingsRow presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Labels a controlled checkbox setting and reports changes to its owner.",
+      "props": "label, checked state and onChange callback",
+      "semantics": "native labeled checkbox",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "SettingsRow demo"
+        "fixture": "Hiển thị lớp bản đồ",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "ConfirmationDialog",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#ConfirmationDialog",
-      "purpose": "Reusable ConfirmationDialog presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Uses a native modal dialog with Escape cancellation and focus return.",
+      "props": "open state, title, confirm and cancel callbacks, native Escape handling",
+      "semantics": "native dialog; labelled by visible heading",
+      "usageScreens": [
+        "S15"
+      ],
+      "runtime": "integrated",
+      "interactive": true,
+      "minimumTargetCssPx": 44,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "ConfirmationDialog demo"
+        "fixture": "Xóa ghi chép thử trong phiên?",
+        "interaction": "working controlled action; keyboard Enter/Space; state assertion in ux03-component-gallery.spec.ts"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": 44,
       "states": [
         "default",
         "keyboard-focus",
-        "disabled or empty where applicable"
+        "activated",
+        "selected or disabled where supported"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     },
     {
       "name": "AdultPreviewNotice",
       "category": "FeedbackSettings",
       "implementation": "apps/web/src/components/ux03/ui.tsx#AdultPreviewNotice",
-      "purpose": "Reusable AdultPreviewNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "purpose": "Clearly identifies an adult-only review surface that is not approved learning content.",
+      "props": "adult preview boundary copy",
+      "semantics": "purpose-specific semantic HTML element",
+      "usageScreens": [
+        "S01",
+        "S15"
+      ],
+      "runtime": "review-reference",
+      "interactive": false,
+      "minimumTargetCssPx": null,
       "demo": {
         "component": "ComponentGallery",
-        "fixture": "AdultPreviewNotice demo"
+        "fixture": "Chỉ xem giao diện · chưa phải học liệu đã duyệt",
+        "interaction": "rendered semantic specimen; no pretend action"
       },
-      "runtime": "review-reference",
-      "minTargetCssPx": null,
       "states": [
         "default",
-        "keyboard-focus",
-        "disabled or empty where applicable"
+        "empty or populated fixture where applicable",
+        "keyboard reading order"
       ],
-      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+      "rightsStatus": "UI implementation only; artwork/license and learning-content review remain pending"
     }
   ]
 }

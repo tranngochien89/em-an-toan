@@ -1,23 +1,282 @@
 {
   "schemaVersion": 1,
   "task": "EAT-UX03-HF01.04",
-  "viewport": [390, 844],
+  "viewport": [
+    390,
+    844
+  ],
   "sourceAssets": "../HF01.02/assets/",
   "screens": [
-    { "id": "S01", "slug": "welcome", "title": "Một thế giới ngay quanh em", "subtitle": "Mekong Storybook Adventure", "kind": "welcome", "art": "world-map.webp", "characters": ["an", "star", "minh"], "copy": "Mỗi nơi quen thuộc mở ra một điều thú vị để khám phá.", "actions": ["Bắt đầu hành trình"], "state": "neutral preview; no account or onboarding identity" },
-    { "id": "S02", "slug": "companion", "title": "Chọn bạn đồng hành", "subtitle": "Em muốn cùng ai khám phá hôm nay?", "kind": "companions", "characters": ["star", "an", "minh", "linh"], "copy": "Chọn một người bạn. Em có thể đổi lựa chọn sau.", "actions": ["Tiếp tục"], "state": "four options; selected state uses border, check and text" },
-    { "id": "S03", "slug": "grade", "title": "Em đang học lớp mấy?", "subtitle": "Chọn nhóm phù hợp; em có thể đổi sau.", "kind": "grades", "art": "home.webp", "characters": ["an", "minh", "linh"], "copy": "Ba nhóm lớp, không hỏi tên trường hay thông tin cá nhân.", "actions": ["Mở bản đồ"], "state": "three grade bands; long labels wrap" },
-    { "id": "S04", "slug": "map", "title": "Bản đồ khám phá", "subtitle": "Bốn nơi đều mở để em chọn.", "kind": "map", "art": "world-map.webp", "copy": "Chọn một địa điểm từ danh sách có nhãn.", "actions": ["Làng ven sông", "Ngôi nhà của em", "Khu phố thân thiện", "Đường đến trường"], "state": "real visited markers from current session only" },
-    { "id": "S05", "slug": "riverside", "title": "Làng ven sông", "subtitle": "Sân khô ven công viên", "kind": "region", "art": "park.webp", "characters": ["an", "star"], "copy": "Bạn Sao mời em quan sát những điều quen thuộc ở công viên.", "actions": ["Mở câu chuyện", "Xưởng trò chơi"], "state": "no water-edge interaction or unsafe instruction" },
-    { "id": "S06", "slug": "home", "title": "Ngôi nhà của em", "subtitle": "Góc đọc sách", "kind": "region", "art": "home.webp", "characters": ["minh", "star"], "copy": "Cùng gọi tên những đồ vật quen thuộc trong phòng.", "actions": ["Mở câu chuyện", "Xưởng trò chơi"], "state": "furniture objects are labeled illustrative placeholders" },
-    { "id": "S07", "slug": "neighborhood", "title": "Khu phố thân thiện", "subtitle": "Khu vườn cộng đồng", "kind": "region", "art": "neighborhood.webp", "characters": ["linh", "star"], "copy": "Linh mời em khám phá khu vườn cùng người lớn.", "actions": ["Mở câu chuyện", "Xưởng trò chơi"], "state": "scene-specific story, distinct garden scenery" },
-    { "id": "S08", "slug": "school", "title": "Đường đến trường", "subtitle": "Buổi sáng ở sân trường", "kind": "region", "art": "school.webp", "characters": ["an", "minh", "star"], "copy": "Cùng quan sát sân trường; đây chưa phải bài học giao thông.", "actions": ["Mở câu chuyện", "Lối đi tưởng tượng"], "state": "route action only when canonical model allows" },
-    { "id": "S09", "slug": "dialogue", "title": "Một buổi sáng bình yên", "subtitle": "Trang 1/2 · Bạn Sao", "kind": "dialogue", "art": "school.webp", "characters": ["an", "star"], "copy": "An và Bạn Sao cùng ghé qua sân trường. Hôm nay mình sẽ quan sát những điều quen thuộc nhé!", "actions": ["Nghe lời dẫn", "Nghe lại", "Bỏ qua truyện", "Tiếp câu chuyện"], "state": "text remains primary; optional local voice, available/unavailable/playing/stopped" },
-    { "id": "S10", "slug": "discovery", "title": "Khám phá đồ vật", "subtitle": "Đường đến trường · 4 đồ vật", "kind": "discovery", "art": "school.webp", "characters": ["an"], "copy": "Chọn bằng nút có tên; danh sách giữ cùng trạng thái với cảnh.", "actions": ["Cây phượng", "Bảng thông tin", "Cặp sách", "Ghế đá", "Mở nhật ký"], "state": "all four region sets have four canonical objects; 16 IDs total" },
-    { "id": "S11", "slug": "games", "title": "Xưởng trò chơi", "subtitle": "Chọn một cách chơi nhẹ nhàng", "kind": "games", "art": "home.webp", "copy": "Sáu bộ điều khiển hiện có; G03 là mặc định.", "actions": ["G01 · Câu chuyện", "G02 · Tìm vật", "G03 · Ghép cặp", "G04 · Xếp thẻ", "G05 · Lộ trình", "G06 · Ghi nhớ"], "state": "existing adapters only; no new HF04 game art claim" },
-    { "id": "S12", "slug": "route", "title": "Lối đi tưởng tượng", "subtitle": "Một câu đố đồ thị hư cấu", "kind": "route", "art": "park.webp", "copy": "Ghé Vườn B, rồi Cây D, sau đó tới Đích E.", "actions": ["Cổng A", "Vườn B", "Nhà C", "Cây D", "Đích E", "Lùi một điểm", "Kiểm tra lựa chọn"], "state": "canonical route validator; ordered list fallback" },
-    { "id": "S13", "slug": "collection", "title": "Điều em đã quan sát", "subtitle": "Bộ sưu tập của phiên này", "kind": "collection", "art": "world-map.webp", "copy": "Chỉ vật đã quan sát mới được ghi lại. Không có khóa hay phần thưởng.", "actions": ["Ven sông", "Ngôi nhà", "Khu phố", "Đến trường"], "state": "empty, filled, long list and compact filter states" },
-    { "id": "S14", "slug": "journal", "title": "Nhật ký hành trình", "subtitle": "Ghi nhớ những điều đã thấy", "kind": "journal", "art": "school.webp", "characters": ["star"], "copy": "Nhật ký chỉ phản ánh phiên hiện tại; đây không phải chứng nhận.", "actions": ["Về bản đồ", "Bộ sưu tập"], "state": "single-page portrait stack; empty and long text supported" },
-    { "id": "S15", "slug": "adult", "title": "Góc phụ huynh và giáo viên", "subtitle": "Thông tin phiên duyệt", "kind": "adult", "characters": ["star"], "copy": "Học liệu an toàn đã phát hành trong bản duyệt hiện tại: 0.", "actions": ["Hiệu ứng cảnh", "Giọng đọc tiếng Việt", "Học ngoại tuyến", "Xóa tiến độ"], "state": "real settings/status; reset requires confirmation" }
+    {
+      "id": "S01",
+      "slug": "welcome",
+      "title": "Một thế giới ngay quanh em",
+      "subtitle": "Mekong Storybook Adventure",
+      "kind": "welcome",
+      "art": "world-map.webp",
+      "characters": [
+        "an",
+        "star",
+        "minh"
+      ],
+      "copy": "Mỗi nơi quen thuộc mở ra một điều thú vị để khám phá.",
+      "actions": [
+        "Bắt đầu hành trình"
+      ],
+      "state": "neutral preview; no account or onboarding identity"
+    },
+    {
+      "id": "S02",
+      "slug": "companion",
+      "title": "Chọn bạn đồng hành",
+      "subtitle": "Em muốn cùng ai khám phá hôm nay?",
+      "kind": "companions",
+      "characters": [
+        "star",
+        "an",
+        "minh",
+        "linh"
+      ],
+      "copy": "Chọn một người bạn. Em có thể đổi lựa chọn sau.",
+      "actions": [
+        "Tiếp tục"
+      ],
+      "state": "four options; selected state uses border, check and text"
+    },
+    {
+      "id": "S03",
+      "slug": "grade",
+      "title": "Em đang học lớp mấy?",
+      "subtitle": "Chọn nhóm phù hợp; em có thể đổi sau.",
+      "kind": "grades",
+      "art": "world-map.webp",
+      "characters": [
+        "an",
+        "minh",
+        "linh"
+      ],
+      "copy": "Ba nhóm lớp, không hỏi tên trường hay thông tin cá nhân.",
+      "actions": [
+        "Mở bản đồ"
+      ],
+      "state": "three grade-band choices over contained map scene; long labels wrap"
+    },
+    {
+      "id": "S04",
+      "slug": "map",
+      "title": "Bản đồ khám phá",
+      "subtitle": "Bốn nơi đều mở để em chọn.",
+      "kind": "map",
+      "art": "world-map.webp",
+      "copy": "Chọn một địa điểm từ danh sách có nhãn.",
+      "actions": [
+        "Làng ven sông",
+        "Ngôi nhà của em",
+        "Khu phố thân thiện",
+        "Đường đến trường"
+      ],
+      "state": "real visited markers from current session only"
+    },
+    {
+      "id": "S05",
+      "slug": "riverside",
+      "title": "Làng ven sông",
+      "subtitle": "Sân khô ven công viên",
+      "kind": "region",
+      "art": "park.webp",
+      "characters": [
+        "an",
+        "star"
+      ],
+      "copy": "Bạn Sao mời em quan sát những điều quen thuộc ở công viên.",
+      "actions": [
+        "Mở câu chuyện",
+        "Xưởng trò chơi"
+      ],
+      "state": "no water-edge interaction or unsafe instruction"
+    },
+    {
+      "id": "S06",
+      "slug": "home",
+      "title": "Ngôi nhà của em",
+      "subtitle": "Góc đọc sách",
+      "kind": "region",
+      "art": "home.webp",
+      "characters": [
+        "minh",
+        "star"
+      ],
+      "copy": "Cùng gọi tên những đồ vật quen thuộc trong phòng.",
+      "actions": [
+        "Mở câu chuyện",
+        "Xưởng trò chơi"
+      ],
+      "state": "furniture objects are labeled illustrative placeholders"
+    },
+    {
+      "id": "S07",
+      "slug": "neighborhood",
+      "title": "Khu phố thân thiện",
+      "subtitle": "Khu vườn cộng đồng",
+      "kind": "region",
+      "art": "neighborhood.webp",
+      "characters": [
+        "linh",
+        "star"
+      ],
+      "copy": "Linh mời em khám phá khu vườn cùng người lớn.",
+      "actions": [
+        "Mở câu chuyện",
+        "Xưởng trò chơi"
+      ],
+      "state": "scene-specific story, distinct garden scenery"
+    },
+    {
+      "id": "S08",
+      "slug": "school",
+      "title": "Đường đến trường",
+      "subtitle": "Buổi sáng ở sân trường",
+      "kind": "region",
+      "art": "school.webp",
+      "characters": [
+        "an",
+        "minh",
+        "star"
+      ],
+      "copy": "Cùng quan sát sân trường; đây chưa phải bài học giao thông.",
+      "actions": [
+        "Mở câu chuyện",
+        "Lối đi tưởng tượng"
+      ],
+      "state": "route action only when canonical model allows"
+    },
+    {
+      "id": "S09",
+      "slug": "dialogue",
+      "title": "Một buổi sáng bình yên",
+      "subtitle": "Trang 1/2 · Bạn Sao",
+      "kind": "dialogue",
+      "art": "school.webp",
+      "characters": [
+        "an",
+        "star"
+      ],
+      "copy": "An và Bạn Sao cùng ghé qua sân trường. Hôm nay mình sẽ quan sát những điều quen thuộc nhé!",
+      "actions": [
+        "Nghe lời dẫn",
+        "Nghe lại",
+        "Bỏ qua truyện",
+        "Tiếp câu chuyện"
+      ],
+      "state": "text remains primary; optional local voice, available/unavailable/playing/stopped"
+    },
+    {
+      "id": "S10",
+      "slug": "discovery",
+      "title": "Khám phá đồ vật",
+      "subtitle": "Đường đến trường · 4 đồ vật",
+      "kind": "discovery",
+      "art": "school.webp",
+      "characters": [
+        "an"
+      ],
+      "copy": "Chọn bằng nút có tên; danh sách giữ cùng trạng thái với cảnh.",
+      "actions": [
+        "Cây phượng",
+        "Bảng thông tin",
+        "Cặp sách",
+        "Ghế đá",
+        "Mở nhật ký"
+      ],
+      "state": "all four region sets have four canonical objects; 16 IDs total"
+    },
+    {
+      "id": "S11",
+      "slug": "games",
+      "title": "Xưởng trò chơi",
+      "subtitle": "Chọn một cách chơi nhẹ nhàng",
+      "kind": "games",
+      "art": "park.webp",
+      "copy": "Sáu bộ điều khiển hiện có; G03 là mặc định.",
+      "actions": [
+        "G01 · Câu chuyện",
+        "G02 · Tìm vật",
+        "G03 · Ghép cặp",
+        "G04 · Xếp thẻ",
+        "G05 · Lộ trình",
+        "G06 · Ghi nhớ"
+      ],
+      "state": "six existing adapters plus compact neutral G03 matching presentation; no new game logic"
+    },
+    {
+      "id": "S12",
+      "slug": "route",
+      "title": "Lối đi tưởng tượng",
+      "subtitle": "Một câu đố đồ thị hư cấu",
+      "kind": "route",
+      "art": "park.webp",
+      "copy": "Ghé Vườn B, rồi Cây D, sau đó tới Đích E.",
+      "actions": [
+        "Cổng A",
+        "Vườn B",
+        "Nhà C",
+        "Cây D",
+        "Đích E",
+        "Lùi một điểm",
+        "Kiểm tra lựa chọn"
+      ],
+      "state": "canonical route validator; ordered list fallback"
+    },
+    {
+      "id": "S13",
+      "slug": "collection",
+      "title": "Điều em đã quan sát",
+      "subtitle": "Bộ sưu tập của phiên này",
+      "kind": "collection",
+      "art": "world-map.webp",
+      "copy": "Chỉ vật đã quan sát mới được ghi lại. Không có khóa hay phần thưởng.",
+      "actions": [
+        "Ven sông",
+        "Ngôi nhà",
+        "Khu phố",
+        "Đến trường"
+      ],
+      "state": "Ven song selected fixture consistently shows its four canonical objects; session status remains illustrative"
+    },
+    {
+      "id": "S14",
+      "slug": "journal",
+      "title": "Nhật ký hành trình",
+      "subtitle": "Ghi nhớ những điều đã thấy",
+      "kind": "journal",
+      "art": "school.webp",
+      "characters": [
+        "star"
+      ],
+      "copy": "Nhật ký chỉ phản ánh phiên hiện tại; đây không phải chứng nhận.",
+      "actions": [
+        "Về bản đồ",
+        "Bộ sưu tập"
+      ],
+      "state": "single-page portrait stack; empty and long text supported"
+    },
+    {
+      "id": "S15",
+      "slug": "adult",
+      "title": "Góc phụ huynh và giáo viên",
+      "subtitle": "Thông tin phiên duyệt",
+      "kind": "adult",
+      "characters": [
+        "star"
+      ],
+      "copy": "Học liệu an toàn đã phát hành trong bản duyệt hiện tại: 0.",
+      "actions": [
+        "Hiệu ứng cảnh",
+        "Giọng đọc tiếng Việt",
+        "Học ngoại tuyến",
+        "Xóa tiến độ"
+      ],
+      "state": "real settings/status; reset requires confirmation"
+    }
   ]
 }

@@ -6,9 +6,9 @@
 
 ## Candidate evidence
 
-Links below include inherited 15 landscape references and HF01.04's 15 separate portrait references with per-file SHA-256, HUD, dialogue, navigation and component registry. The tested source candidate is `6dbf0bd2d40251de9cdf43f810a681e7017005f6`; exact successful GitHub Actions run is [47118484390](https://github.com/tranngochien89/em-an-toan/actions/runs/47118484390). This is technical evidence only and does not grant the owner decision.
+Current correction packet: [HF01 close acceptance](HF01-CLOSE-ACCEPTANCE.md), [final visual review](FINAL-VISUAL-REVIEW.md), [asset provenance](ASSET-PROVENANCE-REGISTER.md), [release gate](RELEASE-GATE-STATUS.md), and [local test evidence](../../PM/evidence/EAT-UX03-HF01-CLOSE-LOCAL.md). The exact pushed SHA and CI run are pending commit/push. Prior successful run [47118484390](https://github.com/tranngochien89/em-an-toan/actions/runs/47118484390) belongs to an earlier, superseded candidate and is not evidence for this correction.
 
-Local verification: 62 unit/regression tests, lint, typecheck, production build/export checks passed; 75 portrait screen×viewport cases passed; 105 landscape contract cases passed (plus 30 portrait regressions in the 135-case report); narrow 195×422 and HUD/dialogue/gallery browser checks passed. Local app: `http://127.0.0.1:3147/ux03/` and `/ux03/showcase/`.
+Local verification on this correction working tree: 62 unit/regression tests; lint/typecheck; production build and export verifier passed. Fifteen portrait screens passed 75 viewport cases. Fifteen landscape contracts passed 105 landscape cases plus 30 narrow/orientation regressions (135 total). Full desktop development and static-export Playwright suites each passed 26 checks with 3 intentional environment skips. Component gallery regression exercises 44 components, including keyboard action, state changes, Escape and confirmation. Local app: `http://127.0.0.1:3147/ux03/` and `http://127.0.0.1:3147/ux03/showcase/`.
 
 ## Known limitations
 
@@ -16,4 +16,4 @@ Single-pose character art and illustrative SVG placeholders remain; S12 graph cr
 
 ## Coordinator review — corrections required before owner freeze
 
-See [coordinator review](../../PM/evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md). CI success remains valid on original candidate, but HF01.09 meaningful component acceptance is not established. Owner decision remains pending; do not treat the prepared packet as a final freeze candidate until corrections and exact CI. Existing screenshots/manifest remain historical evidence, not superseded by fabricated new outputs.
+See [coordinator review](../../PM/evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md). CR01–CR05 technical corrections and local checks are complete. The exact pushed CI and coordinator acceptance remain pending. Physical-device, screen-reader, asset-rights, educational, safeguarding and owner design approvals are not claimed. This packet does not constitute freeze or release approval.

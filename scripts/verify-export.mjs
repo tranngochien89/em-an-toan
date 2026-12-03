@@ -48,3 +48,9 @@ for(const f of ['index.html','reader.css','reader.js','pack-core.js','content-sd
 assert.ok(shellBytes<=512*1024,'Offline shell budget exceeded');
 for(const p of ['content/authoring','content/drafts','.eat-review','docs/UX02','references'])await assert.rejects(access(new URL(p,out)));
 console.log('Offline pack and draft isolation PASS; initial linked gzip bytes '+initialBytes+'; offline shell bytes '+shellBytes+'; pack bytes '+offlineManifest.bytes+'.');
+
+const artManifest=JSON.parse(await readFile(new URL('../docs/UX02/SCENE-ART-MANIFEST.json',import.meta.url),'utf8'));
+const {createHash}=await import('node:crypto');
+let paintedBytes=0;
+for(const asset of artManifest.assets){assert.match(asset.file,/^[a-z]+\.webp$/);const bytes=await readFile(new URL('ux02-art/'+asset.file,out));assert.equal(bytes.length,asset.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256);paintedBytes+=bytes.length}
+assert.ok(paintedBytes<450*1024,'UX02 scenery budget exceeded');console.log('UX02 painted scenery PASS: '+artManifest.assets.length+' assets, '+paintedBytes+' bytes, exact hashes.');

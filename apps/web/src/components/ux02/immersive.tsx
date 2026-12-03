@@ -17,13 +17,19 @@ const routeNodes=[{id:'a',label:'Cổng A',x:13,y:51},{id:'b',label:'Vườn B',
 const kindName=(id:string)=>routeNodes.find(n=>n.id===id)?.label||id;
 type GameKind=keyof typeof gameNames;
 const base=process.env.NEXT_PUBLIC_EAT_BASE_PATH||'';
-function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0]['kind'];children?:React.ReactNode}){return <div className="ux-stage"><SceneArt kind={kind}/>{children}</div>}
+const painted:Partial<Record<Parameters<typeof SceneArt>[0]['kind'],string>>={school:'school',park:'park',home:'home',neighborhood:'neighborhood',welcome:'school',adult:'home'};
+function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0]['kind'];children?:React.ReactNode}){
+ const name=painted[kind];
+ const [failed,setFailed]=useState<string|null>(null);
+ const active=!!name&&failed!==name;
+ return <div className="ux-stage" data-scene={kind} data-painted={active}><SceneArt kind={kind}/>{active&&<img className="ux-painted-art" src={base+'/ux02-art/'+name+'.webp'} alt="" aria-hidden="true" width={800} height={540} draggable={false} onError={()=>setFailed(name)}/>}<div className="ux-scene-layer">{children}</div></div>
+}
 function Guide({children}:{children:React.ReactNode}){return <div className="ux-guide"><StarFriend className="ux-guide-star"/><div>{children}</div></div>}
 function DiscoveryScene({scene,seen,onInspect,onReplay,onJournal}:{scene:SceneDefinition;seen:readonly string[];onInspect:(id:string)=>void;onReplay:()=>void;onJournal:()=>void}){
  const [active,setActive]=useState<string|null>(null);
  const object=scene.objects.find(o=>o.id===active);
  function inspect(id:string){setActive(id);onInspect(id)}
- return <><Stage kind={scene.kind}><Child kind={scene.kind==='school'?'an':scene.kind==='neighborhood'?'linh':'minh'} className="ux-scene-child"/>{scene.objects.map(o=><button key={o.id} className="ux-hotspot" style={{left:o.x+'%',top:o.y+'%'}} aria-label={'Khám phá '+o.label} aria-pressed={seen.includes(o.id)} onClick={()=>inspect(o.id)}><ObjectSprite kind={o.sprite}/><span className="ux-hotspot-marker" aria-hidden="true">{seen.includes(o.id)?'✓':'+'}</span><span className="ux-object-name">{o.label}</span></button>)}</Stage>
+ return <><Stage kind={scene.kind}><Child kind={scene.kind==='school'?'an':scene.kind==='neighborhood'?'linh':'minh'} className="ux-scene-child"/>{scene.objects.map(o=><button key={o.id} className="ux-hotspot" data-sprite={o.sprite} style={{left:o.x+'%',top:o.y+'%'}} aria-label={'Khám phá '+o.label} aria-pressed={seen.includes(o.id)} onClick={()=>inspect(o.id)}><ObjectSprite kind={o.sprite}/><span className="ux-hotspot-marker" aria-hidden="true">{seen.includes(o.id)?'✓':'+'}</span><span className="ux-object-name">{o.label}</span></button>)}</Stage>
  <Guide><strong role="status">{object?object.note:'Chạm vào một đồ vật để khám phá.'}</strong><p>Đã quan sát {seen.length}/{scene.objects.length} vật trong cảnh. Không cần khám phá đủ mới được tiếp tục.</p></Guide>
  <details className="ux-alt"><summary>Danh sách đồ vật (bàn phím và hỗ trợ đọc)</summary><div className="ux-action-row">{scene.objects.map(o=><button key={o.id} className="ux-secondary" aria-pressed={seen.includes(o.id)} onClick={()=>inspect(o.id)}>{o.label}{seen.includes(o.id)?' · Đã xem':''}</button>)}</div></details>
  <div className="ux-action-row"><button className="ux-secondary" onClick={()=>{setActive(null);onReplay()}}>Khám phá lại</button><button className="ux-primary" onClick={onJournal}>Mở nhật ký</button></div></>

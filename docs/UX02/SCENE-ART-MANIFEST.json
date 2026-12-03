@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "purpose": "Adult preview original AI-assisted environment backgrounds; no safety instructions or embedded UI",
+  "review": "pending",
+  "assets": [
+    {
+      "file": "school.webp",
+      "width": 800,
+      "height": 540,
+      "gitBlob": "b4eeb28788c705f6d7f18ebd9765ca38668372d6",
+      "sha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "bytes": 81564
+    },
+    {
+      "file": "park.webp",
+      "width": 800,
+      "height": 540,
+      "gitBlob": "5a1dbe175a1cf9338adac646a47b8aeb540c6d4b",
+      "sha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "bytes": 85376
+    },
+    {
+      "file": "home.webp",
+      "width": 800,
+      "height": 540,
+      "gitBlob": "9a7170de135bdf084db751087a0ac3710c0b2fac",
+      "sha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "bytes": 44754
+    },
+    {
+      "file": "neighborhood.webp",
+      "width": 800,
+      "height": 540,
+      "gitBlob": "5211f1faf17c5bf8fa0d26f035e61b69e4cb79c3",
+      "sha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "bytes": 90546
+    }
+  ]
+}

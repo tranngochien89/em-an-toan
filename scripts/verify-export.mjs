@@ -54,3 +54,14 @@ const {createHash}=await import('node:crypto');
 let paintedBytes=0;
 for(const asset of artManifest.assets){assert.match(asset.file,/^[a-z]+\.webp$/);const bytes=await readFile(new URL('ux02-art/'+asset.file,out));assert.equal(bytes.length,asset.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256);paintedBytes+=bytes.length}
 assert.ok(paintedBytes<450*1024,'UX02 scenery budget exceeded');console.log('UX02 painted scenery PASS: '+artManifest.assets.length+' assets, '+paintedBytes+' bytes, exact hashes.');
+
+const characterManifest=JSON.parse(await readFile(new URL('../docs/UX02/CHARACTER-ART-MANIFEST.json',import.meta.url),'utf8'));
+assert.deepEqual(characterManifest.assets.map(a=>a.file).sort(),['an.webp','linh.webp','minh.webp','star.webp']);
+let characterBytes=0;
+for(const asset of characterManifest.assets){const bytes=await readFile(new URL('ux02-art/characters/'+asset.file,out));assert.equal(bytes.length,asset.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),asset.sha256);characterBytes+=bytes.length}
+assert.ok(characterBytes<=100*1024,'UX02 character sprite budget exceeded');assert.ok(characterBytes+paintedBytes<=550*1024,'UX02 total image budget exceeded');
+const uxRefs=[...new Set([...uxHtml.matchAll(/\b(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(ref=>ref.includes('/_next/')||ref.endsWith('/manifest.webmanifest')))];
+let uxInitial=gzipSync(uxHtml).length;
+for(const ref of uxRefs){const url=new URL(ref,baseUrl);assert.equal(url.origin,origin);assert.ok(url.pathname.startsWith(base+'/'));const path=resolve(root,decodeURIComponent(url.pathname.slice(base.length+1)));assert.ok(path.startsWith(root.endsWith(sep)?root:root+sep));uxInitial+=gzipSync(await readFile(path)).length}
+assert.ok(uxInitial+paintedBytes+characterBytes<=2*1024*1024,'UX02 linked gzip + total image budget exceeded');
+console.log('UX02 character sprites PASS: '+characterBytes+' bytes; full imagery '+(characterBytes+paintedBytes)+' bytes; UX02 linked gzip + image budget '+(uxInitial+paintedBytes+characterBytes)+' bytes.');

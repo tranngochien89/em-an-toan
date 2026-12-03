@@ -24,3 +24,84 @@
 
 .ux-desk-layer{position:absolute;left:26%;top:64%;width:61%;height:24%;pointer-events:none}.ux-stage[data-scene=home] .ux-scene-child{left:15%;top:58%}.ux-stage[data-scene=home] .ux-hotspot[data-sprite=clock]{width:clamp(48px,12%,90px)}
 @media(max-width:550px){.ux-stage[data-scene=home] .ux-scene-child{left:14%;top:63%}.ux-stage[data-scene=home] .ux-desk-layer{top:64%;height:25%}}
+
+/* HF02: transparent painted sprites, continuous map, paper journal and scene-first games. */
+.ux-character{display:block;object-fit:contain;pointer-events:none}
+.ux-brand .ux-character{width:38px;height:42px;flex-shrink:0}
+.ux-grade .ux-character{width:auto;height:clamp(112px,22vw,185px);max-width:95%}
+.ux-guide-star.ux-character{width:58px;height:60px}
+.ux-stage .ux-welcome-an,.ux-stage .ux-welcome-minh{top:auto!important;bottom:4%;height:49%;width:auto!important;max-width:34%;object-fit:contain;transform:none}
+.ux-stage .ux-welcome-an{left:32%}.ux-stage .ux-welcome-minh{left:51%}
+.ux-stage .ux-welcome-star{top:auto!important;bottom:8%;left:68%;width:15%;max-height:25%}
+.ux-stage .ux-scene-child{top:auto!important;bottom:5%;height:41%;width:auto!important;max-width:23%}
+.ux-stage[data-scene=home] .ux-scene-child{left:16%;bottom:6%;height:36%}
+.ux-stage .ux-stage-star{max-height:25%;width:auto;left:52%}
+.ux-stage[data-scene=map]{aspect-ratio:800/640;background:#c6d29a;border-color:#a8ad7b}
+.ux-world-map-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.ux-stage[data-scene=map] .ux-map-star{top:49%;left:51%;width:10%;max-height:18%}
+.ux-sign{border:1px solid #98764e;border-radius:5px;background:#f7e2b9;color:#443623;box-shadow:0 4px 0 #82674777,inset 0 0 0 2px #fcebc9;font-family:Georgia,'Times New Roman',serif;font-size:clamp(.82rem,1.9vw,1.18rem);position:absolute;min-height:48px;width:clamp(110px,27%,218px);padding:8px 9px}
+.ux-sign::before,.ux-sign::after{content:'';position:absolute;bottom:-11px;width:5px;height:11px;background:#9b784f;border-radius:0 0 3px 3px;pointer-events:none}.ux-sign::before{left:19%}.ux-sign::after{right:19%}
+.ux-sign[data-visited=true]{border-color:#386248;background:#f6e9c8}
+.ux-visit-mark{position:absolute;right:-7px;top:-9px;background:#315f46;color:#fff;border:2px solid #f6e9c8;border-radius:50%;width:25px;height:25px;display:grid;place-items:center;font-family:system-ui;font-size:.95rem}
+.ux-stage[data-painted=true] .ux-hotspot{background:#f5ebc91a;border-radius:12px}
+.ux-stage[data-painted=true] .ux-hotspot[aria-pressed=true]{background:#edf4df6c;border:2px solid #315f46}
+.ux-hotspot-marker{background:#f7edcb;color:#365f42;border-color:#315f46;box-shadow:0 2px 3px #483d3030}
+.ux-hotspot[aria-pressed=true] .ux-hotspot-marker{background:#315f46;color:#fff;border-color:#f8ecd0}
+.ux-notebook{position:relative;isolation:isolate;background:#fff4da;border:1px solid #b49b74;border-radius:9px 12px 12px 9px;padding:clamp(16px,3.5vw,34px) clamp(15px,3vw,30px) clamp(18px,3vw,28px) clamp(28px,5vw,48px);box-shadow:3px 4px 0 #d6bd96,6px 8px 0 #b99d75;overflow:hidden}
+.ux-notebook:before{content:'';position:absolute;left:0;top:0;bottom:0;width:15px;background:#b59b74;border-right:1px solid #9d825c}
+.ux-notebook:after{content:'';position:absolute;top:8px;bottom:8px;left:10px;width:9px;background:repeating-linear-gradient(to bottom,transparent 0 17px,#795e42 17px 21px,#d4c2a0 21px 24px,transparent 24px 41px);pointer-events:none}
+.ux-book-intro{display:flex;align-items:center;gap:12px;padding-bottom:12px;border-bottom:1px dashed #b79d75}.ux-book-star{width:70px;height:78px;flex-shrink:0}.ux-book-intro h2{margin:0 0 4px}.ux-book-intro p{font-size:.9rem;margin:0}
+.ux-book-pages{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;padding:20px 0}
+.ux-book-memory{min-width:0;border-bottom:1px solid #ddcba5;padding-bottom:8px}.ux-photo{position:relative;padding:5px;background:#fffdf2;border:1px solid #cbbb94;box-shadow:1px 3px 0 #d6bd9555;transform:rotate(-1deg)}
+.ux-book-memory:nth-child(even) .ux-photo{transform:rotate(1deg)}.ux-photo img{display:block;width:100%;height:auto;aspect-ratio:800/540;object-fit:cover;background:#dce1c4}
+.ux-photo-stamp{position:absolute;right:5px;bottom:6px;border:2px solid #f2e5bd;background:#3d714e;color:#fff;border-radius:50%;width:35px;height:35px;display:grid;place-items:center;font-weight:800}
+.ux-book-memory h3{font-family:Georgia,serif;color:#3f5e40;font-size:1.08rem;margin:10px 0 3px}.ux-book-memory p{font-size:.9rem;line-height:1.4;margin:0}.ux-book-memory[data-visited=false] p{color:#786c56}
+.ux-book-notes{border-top:1px dashed #b79d75;padding-top:12px;display:grid;gap:10px}.ux-book-notes p{margin:4px 0;font-size:.9rem}.ux-book-footer{font-size:.79rem;color:#6e6049;border-top:1px dashed #b79d75;padding-top:12px;margin:10px 0 0!important}
+.ux02 .game-preview[data-presentation=storybook]{--eat-primary:#315f46;--eat-primary-dark:#234a36;--eat-border:#c8b28d;--eat-surface:#fff4df}
+.ux02 .game-preview[data-presentation=storybook] .mission-header{display:flex;align-items:center;gap:12px;margin:6px 0 14px;flex-wrap:wrap}
+.ux-mission-star{width:66px;height:74px;flex-shrink:0}
+.ux02 .game-preview[data-presentation=storybook] .mission-header>div:nth-child(2){flex:1;min-width:130px}
+.ux02 .game-preview[data-presentation=storybook] .mission-header h1{font-size:clamp(1.8rem,3vw,2.65rem);margin-bottom:6px}
+.ux02 .game-preview[data-presentation=storybook] .mission-progress{border:0;background:transparent;padding:4px;color:#496548}
+.ux02 .game-preview[data-presentation=storybook] .mission-nav{gap:5px;border-bottom:1px solid #cbb68f;padding-bottom:10px;margin-bottom:8px}
+.ux02 .game-preview[data-presentation=storybook] .mission-nav button{border:1px solid #cbb68f;border-radius:6px;min-height:48px;flex-direction:row;align-items:center;justify-content:center;gap:6px;background:#f9eed5;box-shadow:none;padding:8px 5px}
+.ux02 .game-preview[data-presentation=storybook] .mission-nav button[aria-pressed=true]{background:#e0e9cf;border-color:#315f46;box-shadow:inset 0 -3px 0 #315f46}
+.ux02 .game-preview[data-presentation=storybook] .mission-nav-number{color:#7a6649}.ux02 .game-preview[data-presentation=storybook] .mission-nav strong{font-size:.85rem}
+.ux02 .game-preview[data-presentation=storybook] .mission-layout{display:block}
+.ux02 .game-preview[data-presentation=storybook] .preview-task{background:transparent;border:0;border-radius:0;padding:12px 0;box-shadow:none;margin-bottom:0}
+.ux02 .game-preview[data-presentation=storybook] .mission-toolbar{border:0;border-bottom:1px dashed #c8b28d;padding-bottom:6px}
+.ux02 .game-preview[data-presentation=storybook] .activity-body h2{font-size:clamp(1.35rem,2.6vw,1.8rem);margin-bottom:8px}
+.ux02 .game-preview[data-presentation=storybook] .activity-prompt{padding:12px 15px;background:#fff4db;border-left:4px solid #80996a;border-radius:0 8px 8px 0;font-size:clamp(1rem,2vw,1.2rem);line-height:1.45}
+.ux02 .game-preview[data-presentation=storybook] .story-scene{height:clamp(200px,38vw,420px);max-height:none;border-radius:8px;margin:0 0 14px}
+.ux-story-character,.ux-story-star{position:absolute;bottom:6%;height:64%;width:auto;left:42%;pointer-events:none;filter:drop-shadow(1px 3px 2px #68563c33)}.ux-story-star{height:35%;left:61%;bottom:9%}
+.ux02 .game-preview[data-presentation=storybook] .story-chapter{background:#fff1cf;border:1px solid #b69b73;border-radius:5px}
+.ux02 .game-preview[data-presentation=storybook] .story-options button{border-radius:6px;background:#fff4de}.ux02 .game-preview[data-presentation=storybook] .option-index{border-radius:50%;background:#e3eacb;color:#315f46}
+.ux02 .game-preview[data-presentation=storybook] .hunt-scene[data-storybook=true]{display:block;min-height:0;height:clamp(280px,47vw,440px);border-radius:9px;padding:0}
+.ux02 .game-preview[data-presentation=storybook] .hunt-scene[data-storybook=true] .library-backdrop{opacity:1}
+.ux-hunt-desk{position:absolute;bottom:5%;height:45%;left:8%;right:8%;border:1px solid #9b7f5d;border-radius:14px 14px 4px 4px;background:#dbb990;box-shadow:0 9px 0 #b68c64;transform:perspective(380px) rotateX(13deg);pointer-events:none}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object{position:absolute;transform:translate(-50%,-50%);min-height:64px!important;width:clamp(77px,23%,148px);height:35%;padding:4px 5px;background:#fff0cb10;border:2px solid transparent;border-radius:7px;box-shadow:none}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-0{left:28%;top:48%}.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-1{left:72%;top:48%}.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-2{left:28%;top:79%}.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-3{left:72%;top:79%}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object .object-art{width:clamp(48px,12vw,91px);max-height:75%;filter:drop-shadow(0 2px 1px #71583b40)}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object span{font-size:clamp(.75rem,1.6vw,.95rem);line-height:1.25;padding:4px 6px;border-radius:4px;background:#fff3d7;border:1px solid #bba47d;color:#4c4031}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object[aria-pressed=true]{background:#e8efca88;border-color:#315f46}
+.ux02 .game-preview[data-presentation=storybook] .activity-pairs{padding:12px;background:#e2e7ca;border:1px solid #b7ba8e;border-radius:7px}
+.ux02 .game-preview[data-presentation=storybook] .pair-card,.ux02 .game-preview[data-presentation=storybook] .drop-target{background:#fff2d3;border-color:#b59b72;border-radius:6px;color:#4c5839}
+.ux02 .game-preview[data-presentation=storybook] .pair-row select{border-color:#9ba583;background:#fff9e9;color:#453b32}
+.ux02 .game-preview[data-presentation=storybook] .activity-order{background:#e4c99e;padding:12px 10px;border-radius:6px;border:1px solid #b59b72;gap:7px}
+.ux02 .game-preview[data-presentation=storybook] .activity-order li{background:#fff4de;border:1px solid #d0b68a;border-radius:4px}.ux02 .game-preview[data-presentation=storybook] .activity-order li .object-art{border:0;background:#f4e6c5;border-radius:3px}
+.ux02 .game-preview[data-presentation=storybook] .route-stage{background:#c5d49f;border-radius:8px;border-color:#a7b182;min-height:clamp(270px,40vw,390px)}.ux02 .game-preview[data-presentation=storybook] .route-node{border-radius:6px;background:#fff0c8;border-color:#9c885d;color:#38533d}
+.ux02 .game-preview[data-presentation=storybook] .recall-card{background:#e4c99e;border:1px solid #ac926a;border-radius:7px;min-height:185px;box-shadow:inset 0 0 0 7px #f8e5bb,inset 0 0 0 9px #b79b72}
+.ux02 .game-preview[data-presentation=storybook] .choice-card{background:#fff6e0;border-color:#b9a279;border-radius:5px}
+.ux02 .game-preview[data-presentation=storybook] .feedback:not(:empty){background:#e7edd4;border-left:4px solid #64825b;color:#304b35;padding:10px 13px;border-radius:0 5px 5px 0}
+.ux02 .game-preview[data-presentation=storybook] .mission-bottom{border-top:1px dashed #c8b28d}
+@media(max-width:550px){
+ .ux-brand .ux-character{width:33px;height:37px}.ux-guide-star.ux-character{width:43px;height:45px}.ux-grade .ux-character{height:clamp(100px,31vw,145px)}
+ .ux-stage .ux-welcome-an{left:21%;height:47%}.ux-stage .ux-welcome-minh{left:48%;height:47%}.ux-stage .ux-welcome-star{left:70%;bottom:10%;width:20%;max-height:24%}.ux-stage .ux-scene-child{height:37%;bottom:8%;max-width:22%}.ux-stage[data-scene=home] .ux-scene-child{left:14%;height:34%}
+ .ux-stage[data-scene=map] .ux-map-star{width:13%}.ux-sign{width:clamp(108px,35%,160px);font-size:.82rem;padding:6px 4px}
+ .ux-book-pages{gap:16px 12px}.ux-book-intro{gap:9px}.ux-book-star{width:48px;height:54px}.ux-book-memory h3{font-size:.91rem}.ux-book-memory p{font-size:.8rem}.ux-photo-stamp{width:27px;height:27px}
+ .ux02 .game-preview[data-presentation=storybook] .mission-header{gap:8px}.ux-mission-star{width:45px;height:51px}.ux02 .game-preview[data-presentation=storybook] .mission-progress{flex:1 1 100%;max-width:none}
+ .ux02 .game-preview[data-presentation=storybook] .mission-nav{grid-template-columns:repeat(3,minmax(0,1fr))}.ux02 .game-preview[data-presentation=storybook] .mission-nav strong{font-size:.76rem}
+ .ux02 .game-preview[data-presentation=storybook] .story-scene{height:220px}.ux02 .game-preview[data-presentation=storybook] .hunt-object .object-art{width:clamp(49px,16vw,72px)}
+ .ux02 .game-preview[data-presentation=storybook] .activity-order{padding:6px}.ux02 .game-preview[data-presentation=storybook] .activity-order li{gap:4px;padding:5px;grid-template-columns:16px 36px minmax(0,1fr) 44px 44px}.ux02 .game-preview[data-presentation=storybook] .activity-order .object-art{width:36px}
+}
+@media(prefers-reduced-motion:no-preference){.ux02 .ux-photo{transition:transform .16s ease}.ux02 .ux-photo:hover{transform:rotate(0)}}

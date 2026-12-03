@@ -1,10 +1,10 @@
-import {useId} from 'react';
+import {useId,useState} from 'react';
 import type {SceneKind,SpriteKind} from '../../lib/ux02-scenes';
 const ink='#625443';
-export function StarFriend({className=''}:{className?:string}){
+function StarVector({className=''}:{className?:string}){
  return <svg viewBox="0 0 140 144" className={className} aria-hidden="true" focusable="false"><ellipse cx="70" cy="131" rx="44" ry="8" fill="#63543b24"/><path d="M70 9Q76 9 81 20L93 47 123 50Q136 52 125 65L103 86 109 115Q111 129 99 122L70 107 42 122Q29 129 32 115L37 86 15 65Q4 52 17 50L47 46 60 19Q65 9 70 9Z" fill="#f4c65d" stroke="#aa7d39" strokeWidth="3" strokeLinejoin="round"/><path d="M47 55Q70 38 93 55" stroke="#ffe4a2" strokeWidth="7" strokeLinecap="round" fill="none"/><path d="M34 105Q70 121 106 104L107 117Q70 135 33 117Z" fill="#4d8c68" stroke="#396c50" strokeWidth="2"/><path d="m88 116 14 20 10-10-13-12" fill="#4d8c68" stroke="#396c50" strokeWidth="2"/><ellipse cx="55" cy="70" rx="4.5" ry="7" fill="#453b32"/><ellipse cx="85" cy="70" rx="4.5" ry="7" fill="#453b32"/><path d="M62 83q8 8 16 0" stroke="#77503a" strokeWidth="3" strokeLinecap="round" fill="none"/><ellipse cx="44" cy="81" rx="7" ry="4" fill="#eaa07d"/><ellipse cx="96" cy="81" rx="7" ry="4" fill="#eaa07d"/><path d="M32 92 17 101m91-10 15-7M51 125l-7 9m45-9 7 9" stroke="#aa7d39" strokeWidth="5" strokeLinecap="round"/></svg>
 }
-export function Child({kind='an',className=''}:{kind?:'an'|'minh'|'linh';className?:string}){
+function ChildVector({kind='an',className=''}:{kind?:'an'|'minh'|'linh';className?:string}){
  const tall=kind==='linh',shirt=kind==='an'?'#fff0d3':kind==='minh'?'#d7e3c8':'#d9e7ee',bag=kind==='an'?'#e0af48':kind==='minh'?'#63936d':'#668eaa';
  return <svg className={className} viewBox="0 0 132 210" aria-hidden="true" focusable="false"><ellipse cx="66" cy="201" rx="43" ry="8" fill="#62544324"/><path d="M32 100q-12-7-12 22v39h25V102Z" fill={bag} stroke={ink} strokeWidth="2.5"/><path d="M100 100q12-7 12 22v39H88V102Z" fill={bag} stroke={ink} strokeWidth="2.5"/><path d="M43 143v40m44-40v40" stroke="#776652" strokeWidth={tall?19:17} strokeLinecap="round"/><path d="M42 184v10l-11 5h25m31-15v10l15 5H78" stroke="#394c46" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round"/><path d="M39 91q27-20 54 0l12 60q-39 13-78 0Z" fill={shirt} stroke={ink} strokeWidth="2.5"/><path d="M40 99 19 137m74-38 20 37" stroke="#d59a72" strokeWidth="11" strokeLinecap="round"/><path d="M40 95 29 116m64-21 12 21" stroke={shirt} strokeWidth="16" strokeLinecap="round"/><path d="M47 91 66 108 85 91" fill="none" stroke={ink} strokeWidth="2.2"/><path d="M48 97v49m36-49v49" stroke={bag} strokeWidth="6"/><circle cx="66" cy="58" r={tall?32:36} fill="#e2ad82" stroke={ink} strokeWidth="2"/>{kind==='an'?<><path d="M33 58q-12-39 17-51 29-11 50 17l5 29q-22-10-43-29-12 24-29 34Z" fill="#3d3833"/><path d="M34 40q-24 18-17 42 3 11 14 8l9-25m57-22q22 19 14 44l-14 4-8-25" fill="#3d3833"/></>:<path d="M32 55Q19 10 61 9 106 4 103 54L90 41 81 22 69 36 45 40Z" fill="#3d3833"/>}<ellipse cx="54" cy="60" rx="3" ry="4.2" fill="#453b32"/><ellipse cx="78" cy="60" rx="3" ry="4.2" fill="#453b32"/><path d="M60 73q6 5 12 0" stroke="#9c5748" strokeWidth="2.6" strokeLinecap="round" fill="none"/><ellipse cx="44" cy="69" rx="5" ry="3" fill="#d98e79"/><ellipse cx="88" cy="69" rx="5" ry="3" fill="#d98e79"/></svg>
 }
@@ -45,3 +45,13 @@ export function ObjectSprite({kind}:{kind:SpriteKind}){
 
 /** Separate foreground furniture, placed on the same normalized scene plane as objects. */
 export function DeskLayer(){return <svg className="ux-desk-layer" viewBox="0 0 360 126" preserveAspectRatio="none" aria-hidden="true" focusable="false"><ellipse cx="180" cy="111" rx="164" ry="13" fill="#51433022"/><path d="M30 25v87m300-87v87" stroke="#816344" strokeWidth="19" strokeLinecap="round"/><path d="M18 17h324v25H18Z" fill="#ad8256" stroke="#72563f" strokeWidth="3"/><path d="M6 5h348v21H6Z" fill="#d5b384" stroke="#72563f" strokeWidth="3"/><path d="M25 13h310" stroke="#efcea2" strokeWidth="2"/></svg>}
+
+const characterAssets={star:{w:216,h:240},an:{w:153,h:360},minh:{w:151,h:360},linh:{w:120,h:360}} as const;
+const artRoot=(process.env.NEXT_PUBLIC_EAT_BASE_PATH||'')+'/ux02-art/characters/';
+function CharacterSprite({kind,className=''}:{kind:keyof typeof characterAssets;className?:string}){
+ const [failed,setFailed]=useState(false),asset=characterAssets[kind];
+ if(failed)return kind==='star'?<StarVector className={className}/>:<ChildVector kind={kind} className={className}/>;
+ return <img className={'ux-character '+className} data-character={kind} src={artRoot+kind+'.webp'} alt="" aria-hidden="true" draggable={false} width={asset.w} height={asset.h} onError={()=>setFailed(true)}/>;
+}
+export function StarFriend({className=''}:{className?:string}){return <CharacterSprite kind="star" className={className}/>}
+export function Child({kind='an',className=''}:{kind?:'an'|'minh'|'linh';className?:string}){return <CharacterSprite key={kind} kind={kind} className={className}/>}

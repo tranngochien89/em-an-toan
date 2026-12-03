@@ -1,0 +1,15 @@
+# EAT-UX02-HF02 — visual candidate
+Baseline main d3341be993be87a1d2a3b536fe6c932da88446da, main CI #47022481376 and Pages/live smoke PASS. Scope: visual improvements only, no new backend, no new approved lessons. Existing stable root and UX02 navigation retained.
+
+| Task | Change | Gate |
+|---|---|---|
+| HF02.01 | Four transparent gouache sprite cutouts with verified Git blobs and SHA256 manifest | Candidate, rights pending |
+| HF02.02 | Character positioning and scale across scenes/grades/guide, native image fallback | Browser and visual QA |
+| HF02.03 | Continuous authored SVG community landscape, river, bridge, rice fields, houses, school and garden; native four signposts and visit markers | Visual QA; vector not finished painted map |
+| HF02.04 | Real session journal notebook, four photo entries, actual observations only | Browser QA |
+| HF02.05 | Storybook-specific presentation of six existing mini-games: reduced interface chrome, character-led story, object-stage selection, paper matching/order/recall, fictional route | All-adapter browser regression |
+| HF02.06 | Preserve classic adapters/Phaser, optional local voice, reduced motion, actual session completion | Browser QA; no recorded audio |
+| HF02.07 | Export integrity and size budget including all 8 WebP assets; visual desktop/mobile/tablet acceptance | Exact CI and image inspection |
+| HF02.08 | Merge/deploy adult preview after technical/visual checks | HOLD until checks |
+
+Rejected generated mockup contact sheets contained baked UI and unreviewed traffic/lesson examples; never copied into app. Character art is AI-assisted and single pose, rights review pending. Map is authored layered vector (not a generated flattened screenshot); real native controls. No actual safety directions or fake progress; four regions and neutral exercises remain accessible; no new tracking/storage. UX02 scene art not full offline pack; official catalog remains 0. Original ten reference PNG synchronization remains separate Windows task. 

@@ -34,8 +34,8 @@ export function LibraryBackdrop({chapter='start'}:{chapter?:string}){
  </svg>
 }
 
-export function HuntScene({items,selected,disabled,onPick}:{items:Item[];selected:string[];disabled:boolean;onPick:(id:string)=>void}){
- return <div className="hunt-scene" role="group" aria-label="Vật trong thư viện"><LibraryBackdrop/>
+export function HuntScene({items,selected,disabled,onPick,storybook=false}:{items:Item[];selected:string[];disabled:boolean;onPick:(id:string)=>void;storybook?:boolean}){
+ return <div className="hunt-scene" data-storybook={storybook} role="group" aria-label="Vật trong thư viện"><LibraryBackdrop/>{storybook&&<div className="ux-hunt-desk" aria-hidden="true"/>}
  {items.map((item,index)=><button key={item.id} className={'hunt-object hunt-pos-'+index} aria-label={item.label} aria-pressed={selected.includes(item.id)} disabled={disabled} onClick={()=>onPick(item.id)}><ObjectArt id={item.id}/><span>{item.label}</span>{selected.includes(item.id)&&<b aria-hidden="true">✓</b>}</button>)}
  </div>
 }

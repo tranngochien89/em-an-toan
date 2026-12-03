@@ -15,3 +15,6 @@ Initial implementation: pure UX02 adult-preview flow model and tests. Not wired 
 
 ## HF01 integration candidate
 See [HF01 implementation](HF01-IMPLEMENTATION.md). The separate `/ux02/` route implements the ten-screen native vector preview with scene objects, fictional puzzle, real session journal, adult controls and shared six adapters. Original PNG files still need binary synchronization. Design review and final art remain pending.
+
+## HF02 — character, map, journal and game polish
+See [HF02 implementation](HF02-IMPLEMENTATION.md). Separate transparent character sprites, continuous authored landscape map, real notebook, scene-first six-adapter presentation. No changes to lesson gate, no approved content or v1.0.

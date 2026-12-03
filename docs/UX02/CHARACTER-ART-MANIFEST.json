@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "status": "adult-preview-candidate",
+  "rightsReview": "pending",
+  "provenance": "Original AI-assisted gouache character sheet, cropped at alpha bounds and resized; not final multi-pose animation",
+  "assets": [
+    {
+      "file": "star.webp",
+      "width": 216,
+      "height": 240,
+      "bytes": 16126,
+      "sha256": "16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394",
+      "gitBlob": "c34c29f782b5198ae856b5d9a8d7550d3753c0cf"
+    },
+    {
+      "file": "an.webp",
+      "width": 153,
+      "height": 360,
+      "bytes": 20688,
+      "sha256": "26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728",
+      "gitBlob": "b738f4060fb01030ab8090ba54aa436dbc17d595"
+    },
+    {
+      "file": "minh.webp",
+      "width": 151,
+      "height": 360,
+      "bytes": 18220,
+      "sha256": "24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971",
+      "gitBlob": "af70753b4534a4a5bfd5b74e86879ad49f128340"
+    },
+    {
+      "file": "linh.webp",
+      "width": 120,
+      "height": 360,
+      "bytes": 16848,
+      "sha256": "8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5",
+      "gitBlob": "781f885b9c601062dbc6f5ac15061b076d91f001"
+    }
+  ]
+}

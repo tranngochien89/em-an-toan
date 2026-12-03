@@ -12,3 +12,6 @@ Baseline main `77a74d2170e9cb39fbe0d9e6596eb0370da6c9e1`, deployed HF02 unchange
 - [Reference manifest](references/REFERENCE-MANIFEST.json)
 
 Initial implementation: pure UX02 adult-preview flow model and tests. Not wired into Adventure, no main/Pages change. Existing release gates unchanged, zero approved lessons. No asset or license approval. This is a design review PR, not full implementation.
+
+## HF01 integration candidate
+See [HF01 implementation](HF01-IMPLEMENTATION.md). The separate `/ux02/` route implements the ten-screen native vector preview with scene objects, fictional puzzle, real session journal, adult controls and shared six adapters. Original PNG files still need binary synchronization. Design review and final art remain pending.

@@ -2,7 +2,7 @@
 export type UxScreen='S01'|'S02'|'S03'|'S04'|'S05'|'S06'|'S07'|'S08'|'S09'|'S10';
 export type UxGrade='primary-early'|'primary-late'|'lower-secondary';
 export type UxRegion='water-safety'|'fire-safety'|'personal-safety'|'road-safety';
-export type UxMission='school-observe'|'park-discover'|'fictional-route';
+export type UxMission='school-observe'|'park-discover'|'fictional-route'|'home-observe'|'neighborhood-observe';
 export type UxFlow=Readonly<{mode:'adult-preview';screen:UxScreen;grade:UxGrade|null;region:UxRegion|null;mission:UxMission|null;history:readonly UxScreen[]}>;
 export type UxEvent=
  | {type:'START'}|{type:'CHANGE_GRADE'}|{type:'CHOOSE_GRADE';grade:UxGrade}|{type:'CONTINUE'}
@@ -26,12 +26,14 @@ export function ux02Transition(s:UxFlow,e:UxEvent):UxFlow{
  case 'REGION':return s.screen==='S02'&&s.grade&&['water-safety','fire-safety','personal-safety','road-safety'].includes(e.region)?push({...s,region:e.region,mission:null},'S04'):s;
  case 'MISSION':{
   if(s.screen!=='S04'||!s.grade)return s;
+  if(e.mission==='home-observe'&&s.region==='fire-safety')return push({...s,mission:e.mission},'S05');
+  if(e.mission==='neighborhood-observe'&&s.region==='personal-safety')return push({...s,mission:e.mission},'S05');
   if(e.mission==='school-observe'&&s.region==='road-safety')return push({...s,mission:e.mission},'S05');
   if(e.mission==='park-discover'&&s.region==='water-safety')return push({...s,mission:e.mission},'S07');
   if(e.mission==='fictional-route'&&s.region==='road-safety'&&s.grade==='lower-secondary')return push({...s,mission:e.mission},'S08');
   return s;
  }
- case 'BEGIN':return s.screen==='S05'&&s.region==='road-safety'&&s.mission==='school-observe'?push(s,'S06'):s;
+ case 'BEGIN':return s.screen==='S05'&&((s.region==='road-safety'&&s.mission==='school-observe')||(s.region==='fire-safety'&&s.mission==='home-observe')||(s.region==='personal-safety'&&s.mission==='neighborhood-observe'))?push(s,'S06'):s;
  case 'JOURNAL':return ['S02','S06','S07','S08'].includes(s.screen)?push(s,'S09'):s;
  }
 }

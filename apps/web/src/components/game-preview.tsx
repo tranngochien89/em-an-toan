@@ -45,12 +45,12 @@ function ActivityPlayer({activity:a,onComplete,grade}:{activity:Activity;onCompl
  {(a.kind==='G01'||a.kind==='G06')&&<div className="options" role="group" aria-label="Lựa chọn">{a.items.map(i=><button key={i.id} className="secondary choice-card" aria-label={i.label} aria-pressed={choice===i.id} disabled={complete||a.kind==='G06'&&(!seenCard||revealed)} onClick={()=>setChoice(i.id)}><ObjectArt id={i.id}/>{i.label}</button>)}</div>}
  <p className="feedback" role="status">{message}</p>{!complete&&<button className="primary" onClick={check}>Kiểm tra lựa chọn</button>}{complete&&<p className="practice-complete">✓ Hoàn thành nhiệm vụ thử</p>}</div>
 }
-export function GamePreview({grade,onGradeChange,onBack}:{grade:Grade;onGradeChange:(g:Grade)=>void;onBack:()=>void}){
+export function GamePreview({grade,onGradeChange,onBack,onPreviewComplete}:{grade:Grade;onGradeChange:(g:Grade)=>void;onBack:()=>void;onPreviewComplete?:(kind:Kind)=>void}){
  const [kind,setKind]=useState<Kind>('G01'),[round,setRound]=useState(0),[done,setDone]=useState<Kind[]>([]),[skin,setSkin]=useState('sun'),[sound,setSound]=useState(false),[voiceStatus,setVoiceStatus]=useState('');
  const activityRef=useRef<HTMLDivElement>(null);
  useEffect(()=>()=>stopVoice(),[]);
  const activity=activitiesForGrade(grade).find(a=>a.kind===kind);
- function completed(){setDone(v=>v.includes(kind)?v:[...v,kind]);if(sound)chime()}
+ function completed(){setDone(v=>v.includes(kind)?v:[...v,kind]);onPreviewComplete?.(kind);if(sound)chime()}
  function select(k:Kind){stopVoice();setVoiceStatus('');setKind(k);setRound(v=>v+1)}
  function speak(){const text=activityRef.current?.querySelector('[data-narration]')?.textContent?.trim();if(text)speakLocal(text,setVoiceStatus)}
  return <section className="game-preview"><button className="quiet" onClick={onBack}>← Trang đầu</button><div className="mission-header"><div><p className="eyebrow">Phòng trải nghiệm · bản duyệt người lớn</p><h1>Thế giới nhiệm vụ</h1><p>{grades.find(g=>g.id===grade)?.desc} · Không giới hạn thời gian</p></div><div className="mission-progress"><strong>{done.length}/6 nhiệm vụ thử</strong><progress max={6} value={done.length} aria-label="Tiến độ thử trò chơi"/></div></div>

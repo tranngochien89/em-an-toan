@@ -26,3 +26,31 @@ Severity here is a design production priority, not a safety finding or automated
 Keep the original nine WebP files, canonical engine, real session data, adult notice and keyboard fallback. Do not ship flattened mockups. The required next deliverables are 15 independent design references, landscape and portrait contracts, original scalable logo, HUD/dialogue states, transition rules and component library. Separate art production and reviewer/owner freeze remain open. No claim of a human reviewer, actual child trial or independent agent execution.
 
 Audit performed directly in this ChatGPT turn. Task submission is REVIEW; a separate reviewer must accept it before marking VERIFIED. The audit is not a claim that current UX03 is production-ready.
+
+## Reviewer preflight — 2026-12-03 (not independent acceptance)
+
+A source/metadata reconciliation was performed on feature HEAD `545c73da6c8a25b24f0f609c41603834c626ba67`, [CI #37](https://github.com/tranngochien89/em-an-toan/actions/runs/47047195574) SUCCESS. This is a new review-preparation check, not a repeat visual inspection. The [comparison from the original audit baseline](https://github.com/tranngochien89/em-an-toan/compare/de63a6c46b6bb71836d5efa7417735aea2c1d65e...545c73da6c8a25b24f0f609c41603834c626ba67) contains 5 descendant commits and 12 changed files; no paths under `apps/web/`, `tests/e2e/`, the Playwright config, UX03 design system or CI workflow changed. Both Playwright config and UX03 E2E test blobs match the original baseline. Other changes include authoring/export verification and governance, so this does not establish pixel identity or independently certify the entire export.
+
+| Evidence | Original audited baseline | Current candidate |
+|---|---|---|
+| CI run | [47030622260](https://github.com/tranngochien89/em-an-toan/actions/runs/47030622260) | [47047195574](https://github.com/tranngochien89/em-an-toan/actions/runs/47047195574) |
+| Visual ZIP | [15682563720](https://github.com/tranngochien89/em-an-toan/actions/runs/47030622260/artifacts/15682563720) | [15691830296](https://github.com/tranngochien89/em-an-toan/actions/runs/47047195574/artifacts/15691830296) |
+| ZIP size (bytes, GitHub metadata) | 84783750 | 84783660 |
+| SHA-256 (GitHub metadata) | `0b2d64e66d1e811bae27a7f8ab4f15976a6777c15877a8fe0775ddc917c204b7` | `0a6f0194fbf8365a1441a3735cbcd6939cfcf8f81a92547879c8d930c9d04c32` |
+
+The earlier reported baseline SHA-256 matches GitHub metadata. The current ZIP digest differs; no pixel-diff conclusion follows from ZIP digests. This run did not download, rehash or visually inspect either archive. The binary download is not supported by the available GitHub text connector.
+
+### Screenshot coverage and limits (source check)
+
+- Parsed the navigation checks in `tests/e2e/ux03.spec.ts`: all 15 unique IDs S01–S15 are exercised and captured on static-export runs, in both desktop and mobile projects (30 expected screen images, not an independently enumerated ZIP inventory). Each check asserts active screen and no document-level horizontal overflow. Showcase adds one separate screenshot per project.
+- Desktop uses Desktop Chrome; mobile uses iPhone 13 emulation with Chromium. This is not Safari, a real phone or tablet, full viewport matrix, full keyboard audit or user testing.
+- S11 capture is the default G03 state; the test checks six selector buttons, not six distinct gameplay screenshots. S10 capture precedes object interaction; collection/journal captures follow a single bag observation. S12 follows a fictional route. These are defined states, not exhaustive UI acceptance. The S01–S15 audit table remains the original review input, not a new visual result.
+
+### Instructions for a separate authorized reviewer (Windows)
+
+1. Download both visual ZIPs from the links above using an authenticated GitHub session. Keep the ZIPs intact. Run `Get-FileHash -Algorithm SHA256 -LiteralPath <zip-path>` and compare against the table before extracting. A mismatch or missing archive stops the review.
+2. Extract each ZIP into separate folders. Under the UX03 adventure test output for desktop/mobile, confirm exactly one `visual-ux03-S01.png` through `visual-ux03-S15.png` for each project, without counting showcase or unrelated suite screenshots. Report missing, duplicate or unreadable files; do not infer coverage solely from the test source.
+3. Inspect original and current screenshots at native size, comparing all 15 rows of the audit. Record per-screen and viewport agreement/disagreement, screenshot path, severity and rationale, especially S03/S04 controls, S10 object/scene consistency, S11 default state and long mobile S13/S15. Do not claim six-game, physical-device, accessibility or educational approval from this evidence.
+4. Record actual reviewer identity, independent role, reviewed baseline/current SHAs, ZIP hashes, discrepancies and explicit acceptance or rejection on #18. Leave REVIEW if any required evidence is missing. HF01.02 remains WAITING_DEPENDENCY until the authorized acceptance or an explicitly approved dependency-policy change. Design freeze, safety, content, rights and deployment gates stay unchanged.
+
+No independent reviewer was invoked or fabricated. These preflight checks are reproducible source/metadata checks only. No runtime or release changes.

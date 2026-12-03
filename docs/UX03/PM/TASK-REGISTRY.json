@@ -31,6 +31,44 @@
           "sha256": "0b2d64e66d1e811bae27a7f8ab4f15976a6777c15877a8fe0775ddc917c204b7",
           "screenshotsInspected": 30,
           "reviewer": "pending"
+        },
+        {
+          "kind": "review-preflight",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+          "candidate": "545c73da6c8a25b24f0f609c41603834c626ba67",
+          "ciRun": 47047195574,
+          "artifact": 15691830296,
+          "sha256": "0a6f0194fbf8365a1441a3735cbcd6939cfcf8f81a92547879c8d930c9d04c32",
+          "metadataOnly": true,
+          "sourceCheck": {
+            "screenIds": [
+              "S01",
+              "S02",
+              "S03",
+              "S04",
+              "S05",
+              "S06",
+              "S07",
+              "S08",
+              "S09",
+              "S10",
+              "S11",
+              "S12",
+              "S13",
+              "S14",
+              "S15"
+            ],
+            "expectedScreenImages": 30,
+            "projects": [
+              "desktop",
+              "mobile"
+            ],
+            "visualSourcePathsChanged": 0,
+            "baselineCompareFiles": 12,
+            "unchangedSpecBlob": "dd9db41817aab0e07d53871a371bfdd0961180b9",
+            "unchangedConfigBlob": "bfe7e3a8739504182c458aca28a1d9389e9b8fb8"
+          },
+          "reviewer": "pending"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18"

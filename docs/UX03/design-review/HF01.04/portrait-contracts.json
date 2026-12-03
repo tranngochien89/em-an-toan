@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.04",
+  "referenceViewport": [
+    390,
+    844
+  ],
+  "minTargetCssPx": 44,
+  "minimumGapCssPx": 8,
+  "zoom": "200 percent; content reflows and scrolls without horizontal overflow or scroll trap",
+  "safeArea": {
+    "top": "env(safe-area-inset-top, 0px)",
+    "bottom": "env(safe-area-inset-bottom, 0px)"
+  },
+  "landscapeContracts": "../HF01.03/landscape-contracts.json",
+  "mapPlaces": [
+    {
+      "id": "water-safety",
+      "label": "Làng ven sông",
+      "screen": "S05"
+    },
+    {
+      "id": "fire-safety",
+      "label": "Ngôi nhà của em",
+      "screen": "S06"
+    },
+    {
+      "id": "personal-safety",
+      "label": "Khu phố thân thiện",
+      "screen": "S07"
+    },
+    {
+      "id": "road-safety",
+      "label": "Đường đến trường",
+      "screen": "S08"
+    }
+  ],
+  "regionObjects": [
+    {
+      "regionId": "water-safety",
+      "objectIds": [
+        "tree",
+        "bench",
+        "flower",
+        "kite"
+      ]
+    },
+    {
+      "regionId": "fire-safety",
+      "objectIds": [
+        "clock",
+        "lamp",
+        "book",
+        "plant"
+      ]
+    },
+    {
+      "regionId": "personal-safety",
+      "objectIds": [
+        "gazebo",
+        "notice",
+        "ball",
+        "flower"
+      ]
+    },
+    {
+      "regionId": "road-safety",
+      "objectIds": [
+        "tree",
+        "notice",
+        "bag",
+        "bench"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "S01",
+      "title": "Một thế giới ngay quanh em",
+      "runtimeScreenId": "S01",
+      "layoutMode": "cinematic-portrait",
+      "sourceArtboard": "screens/s01-welcome.html",
+      "referencePng": "screens/s01-welcome.png",
+      "referenceSha256": "113bbd544e0393061794e4b8fc1df6f2a83b77785532a6713288b82e1a9d30ad",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "START",
+          "target": "S02"
+        }
+      ],
+      "regions": [
+        "brand",
+        "hero-art-contain",
+        "characters",
+        "primary-cta",
+        "adult-preview"
+      ],
+      "focusOrder": [
+        "brand",
+        "start",
+        "adult"
+      ],
+      "states": [
+        "default",
+        "long-title",
+        "image-fallback",
+        "reduced-motion"
+      ],
+      "fallback": "vertical-flow; preserve adult link",
+      "fixtureStatus": "neutral preview; no account or onboarding identity",
+      "noLearnerData": true,
+      "referenceBytes": 244124
+    },
+    {
+      "id": "S02",
+      "title": "Chọn bạn đồng hành",
+      "runtimeScreenId": "S02",
+      "layoutMode": "choice-grid-2x2",
+      "sourceArtboard": "screens/s02-companion.html",
+      "referencePng": "screens/s02-companion.png",
+      "referenceSha256": "e4da1a07730b12e2cf982ec0457eb1dd0590fe760944f3aae9cd7593f86f22a4",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "not-applicable",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "COMPANION",
+          "target": "canonical-companion"
+        },
+        {
+          "event": "GRADE_PAGE",
+          "target": "S03"
+        }
+      ],
+      "regions": [
+        "heading",
+        "four-companion-choices",
+        "selected-summary",
+        "continue"
+      ],
+      "focusOrder": [
+        "back",
+        "star",
+        "an",
+        "minh",
+        "linh",
+        "continue"
+      ],
+      "states": [
+        "four-options",
+        "selected-icon-and-text",
+        "long-label",
+        "stacked-at-320"
+      ],
+      "fallback": "two-column tiles, one column below 340px",
+      "fixtureStatus": "four options; selected state uses border, check and text",
+      "noLearnerData": true,
+      "referenceBytes": 93457
+    },
+    {
+      "id": "S03",
+      "title": "Em đang học lớp mấy?",
+      "runtimeScreenId": "S03",
+      "layoutMode": "grade-list",
+      "sourceArtboard": "screens/s03-grade.html",
+      "referencePng": "screens/s03-grade.png",
+      "referenceSha256": "03fe9c240207bc9bb2f234a9985849752bd927e605aaebf06402645d48125c12",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "GRADE",
+          "target": "canonical-grade"
+        },
+        {
+          "event": "MAP",
+          "target": "S04"
+        }
+      ],
+      "regions": [
+        "heading",
+        "three-grade-tiles",
+        "continue"
+      ],
+      "focusOrder": [
+        "back",
+        "early",
+        "late",
+        "secondary",
+        "map"
+      ],
+      "states": [
+        "no-selection",
+        "selected",
+        "long-label",
+        "grade-change"
+      ],
+      "fallback": "stack three tiles with wrapped labels",
+      "fixtureStatus": "three grade bands; long labels wrap",
+      "noLearnerData": true,
+      "referenceBytes": 152123
+    },
+    {
+      "id": "S04",
+      "title": "Bản đồ khám phá",
+      "runtimeScreenId": "S04",
+      "layoutMode": "contain-map-with-native-list",
+      "sourceArtboard": "screens/s04-map.html",
+      "referencePng": "screens/s04-map.png",
+      "referenceSha256": "b3de99fa1698ec41b220a23f144134d7fbf95455d6c7986aef539ecb394aff48",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "PLACE",
+          "target": "four-canonical-place-ids"
+        }
+      ],
+      "regions": [
+        "contained-map",
+        "visited-state",
+        "labeled-place-list"
+      ],
+      "focusOrder": [
+        "back",
+        "water-safety",
+        "fire-safety",
+        "personal-safety",
+        "road-safety"
+      ],
+      "states": [
+        "none-visited",
+        "visited-from-session",
+        "map-image-fallback",
+        "all-four-available"
+      ],
+      "fallback": "map stays contained; list is primary control",
+      "fixtureStatus": "real visited markers from current session only",
+      "noLearnerData": true,
+      "referenceBytes": 240002
+    },
+    {
+      "id": "S05",
+      "title": "Làng ven sông",
+      "runtimeScreenId": "S05",
+      "layoutMode": "scene-then-story",
+      "sourceArtboard": "screens/s05-riverside.html",
+      "referencePng": "screens/s05-riverside.png",
+      "referenceSha256": "8ba66557d0c23185578df8ff3d2766e5c802cc9a11cd754731f38f3f53272113",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09"
+        },
+        {
+          "event": "GAMES",
+          "target": "S11"
+        }
+      ],
+      "regions": [
+        "contained-scene",
+        "companion",
+        "story-panel",
+        "actions"
+      ],
+      "focusOrder": [
+        "back",
+        "story",
+        "games"
+      ],
+      "states": [
+        "default",
+        "long-story",
+        "scene-fallback"
+      ],
+      "fallback": "scene above panel; scroll page when short",
+      "fixtureStatus": "no water-edge interaction or unsafe instruction",
+      "noLearnerData": true,
+      "referenceBytes": 220844
+    },
+    {
+      "id": "S06",
+      "title": "Ngôi nhà của em",
+      "runtimeScreenId": "S06",
+      "layoutMode": "scene-then-story",
+      "sourceArtboard": "screens/s06-home.html",
+      "referencePng": "screens/s06-home.png",
+      "referenceSha256": "51c2bed98fe2f700b3ed3940ba866bf46da6b35b97149a52005962a55e67c0b6",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09"
+        },
+        {
+          "event": "GAMES",
+          "target": "S11"
+        }
+      ],
+      "regions": [
+        "contained-home-scene",
+        "illustrative-furniture",
+        "story-panel",
+        "actions"
+      ],
+      "focusOrder": [
+        "back",
+        "story",
+        "games"
+      ],
+      "states": [
+        "default",
+        "illustrative-furniture",
+        "long-story",
+        "scene-fallback"
+      ],
+      "fallback": "objects listed below; placeholder furniture disclosed",
+      "fixtureStatus": "furniture objects are labeled illustrative placeholders",
+      "noLearnerData": true,
+      "referenceBytes": 191231
+    },
+    {
+      "id": "S07",
+      "title": "Khu phố thân thiện",
+      "runtimeScreenId": "S07",
+      "layoutMode": "scene-then-story",
+      "sourceArtboard": "screens/s07-neighborhood.html",
+      "referencePng": "screens/s07-neighborhood.png",
+      "referenceSha256": "5106a8df1a68eb71f5c51f70e38b7429abec8f4475e7db7e7e7d9855da76bdc5",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09"
+        },
+        {
+          "event": "GAMES",
+          "target": "S11"
+        }
+      ],
+      "regions": [
+        "contained-garden-scene",
+        "companion",
+        "story-panel",
+        "actions"
+      ],
+      "focusOrder": [
+        "back",
+        "story",
+        "games"
+      ],
+      "states": [
+        "default",
+        "long-story",
+        "scene-fallback"
+      ],
+      "fallback": "scene above panel; preserve garden identity",
+      "fixtureStatus": "scene-specific story, distinct garden scenery",
+      "noLearnerData": true,
+      "referenceBytes": 222656
+    },
+    {
+      "id": "S08",
+      "title": "Đường đến trường",
+      "runtimeScreenId": "S08",
+      "layoutMode": "scene-then-story",
+      "sourceArtboard": "screens/s08-school.html",
+      "referencePng": "screens/s08-school.png",
+      "referenceSha256": "6c7753ccba7ac69b027730d82269448b10027327b79a6068090d0f173896c73d",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "STORY",
+          "target": "S09"
+        },
+        {
+          "event": "ROUTE",
+          "target": "S12-if-model-allows"
+        }
+      ],
+      "regions": [
+        "contained-school-scene",
+        "story-panel",
+        "conditional-route",
+        "actions"
+      ],
+      "focusOrder": [
+        "back",
+        "story",
+        "route-if-available"
+      ],
+      "states": [
+        "default",
+        "route-hidden-by-model",
+        "long-story",
+        "scene-fallback"
+      ],
+      "fallback": "route appears only for canonical grade and place state",
+      "fixtureStatus": "route action only when canonical model allows",
+      "noLearnerData": true,
+      "referenceBytes": 221795
+    },
+    {
+      "id": "S09",
+      "title": "Một buổi sáng bình yên",
+      "runtimeScreenId": "S09",
+      "layoutMode": "dialogue-below-scene",
+      "sourceArtboard": "screens/s09-dialogue.html",
+      "referencePng": "screens/s09-dialogue.png",
+      "referenceSha256": "5d6ea6288301c3296218d7359474e22c49fce3dec84528aa3c64142edf3cda7f",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "LOCAL_VOICE",
+          "target": "user-initiated-only"
+        },
+        {
+          "event": "DIALOGUE_REPLAY",
+          "target": "chapter-zero"
+        },
+        {
+          "event": "DIALOGUE_SKIP",
+          "target": "S10"
+        },
+        {
+          "event": "CHAPTER",
+          "target": "chapter-one"
+        },
+        {
+          "event": "BACK",
+          "target": "region"
+        }
+      ],
+      "regions": [
+        "scene",
+        "speaker-avatar",
+        "full-text",
+        "page-indicator",
+        "voice-state",
+        "controls"
+      ],
+      "focusOrder": [
+        "back",
+        "voice",
+        "stop",
+        "replay",
+        "skip",
+        "continue"
+      ],
+      "states": [
+        "page-one",
+        "page-two",
+        "voice-available",
+        "voice-unavailable",
+        "voice-playing",
+        "voice-stopped",
+        "long-text",
+        "empty-text"
+      ],
+      "fallback": "text remains visible; no audio is required",
+      "fixtureStatus": "text remains primary; optional local voice, available/unavailable/playing/stopped",
+      "noLearnerData": true,
+      "referenceBytes": 214725
+    },
+    {
+      "id": "S10",
+      "title": "Khám phá đồ vật",
+      "runtimeScreenId": "S10",
+      "layoutMode": "scene-and-synchronized-object-list",
+      "sourceArtboard": "screens/s10-discovery.html",
+      "referencePng": "screens/s10-discovery.png",
+      "referenceSha256": "6c568e57824a549f2db1240f8db906619bb91bce3b2e7ed19424afe89d6f2a1b",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "INSPECT",
+          "target": "canonical-object-id"
+        },
+        {
+          "event": "JOURNAL",
+          "target": "S14"
+        }
+      ],
+      "regions": [
+        "contained-scene",
+        "16-hotspot-contracts",
+        "accessible-object-list",
+        "selection-feedback"
+      ],
+      "focusOrder": [
+        "back",
+        "region-selector",
+        "objects-in-scene-order",
+        "journal"
+      ],
+      "states": [
+        "four-region-configurations",
+        "empty",
+        "selected",
+        "long-note",
+        "image-fallback"
+      ],
+      "fallback": "DOM list is primary in portrait; selection and session state remain canonical",
+      "fixtureStatus": "all four region sets have four canonical objects; 16 IDs total",
+      "noLearnerData": true,
+      "referenceBytes": 189279
+    },
+    {
+      "id": "S11",
+      "title": "Xưởng trò chơi",
+      "runtimeScreenId": "S11",
+      "layoutMode": "compact-selector-and-playfield",
+      "sourceArtboard": "screens/s11-games.html",
+      "referencePng": "screens/s11-games.png",
+      "referenceSha256": "a29a3e2b9b75243935a6b30697ee6ffa1042f9723e9450300ef8b76a602b461f",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "GAME_DONE",
+          "target": "existing-adapter-only"
+        },
+        {
+          "event": "MAP",
+          "target": "S04"
+        }
+      ],
+      "regions": [
+        "six-adapter-selector",
+        "G03-default",
+        "compact-playfield",
+        "back"
+      ],
+      "focusOrder": [
+        "back",
+        "G01",
+        "G02",
+        "G03",
+        "G04",
+        "G05",
+        "G06",
+        "playfield-controls"
+      ],
+      "states": [
+        "all-six-selectors",
+        "G03-default",
+        "selected",
+        "disabled",
+        "adapter-fallback"
+      ],
+      "fallback": "selector list precedes playfield; HF04-specific art deferred",
+      "fixtureStatus": "existing adapters only; no new HF04 game art claim",
+      "noLearnerData": true,
+      "referenceBytes": 156810
+    },
+    {
+      "id": "S12",
+      "title": "Lối đi tưởng tượng",
+      "runtimeScreenId": "S12",
+      "layoutMode": "graph-plus-ordered-list",
+      "sourceArtboard": "screens/s12-route.html",
+      "referencePng": "screens/s12-route.png",
+      "referenceSha256": "a0600f3a3519421c02e5faf8b29a02193e0a1ebb7106e11729e5f71c345f1019",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "ROUTE_NODE",
+          "target": "canonical-node"
+        },
+        {
+          "event": "BACKTRACK",
+          "target": "previous-node"
+        },
+        {
+          "event": "ROUTE_DONE",
+          "target": "canonical-validator"
+        },
+        {
+          "event": "BACK",
+          "target": "S08"
+        }
+      ],
+      "regions": [
+        "contained-fictional-graph",
+        "ordered-route-list",
+        "feedback",
+        "backtrack-and-check"
+      ],
+      "focusOrder": [
+        "back",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "backtrack",
+        "check"
+      ],
+      "states": [
+        "empty-path",
+        "valid-progress",
+        "missing-checkpoint",
+        "backtrack",
+        "complete",
+        "long-label"
+      ],
+      "fallback": "ordered list is canonical interaction in portrait; fictional only",
+      "fixtureStatus": "canonical route validator; ordered list fallback",
+      "noLearnerData": true,
+      "referenceBytes": 229170
+    },
+    {
+      "id": "S13",
+      "title": "Điều em đã quan sát",
+      "runtimeScreenId": "S13",
+      "layoutMode": "compact-filter-and-collection",
+      "sourceArtboard": "screens/s13-collection.html",
+      "referencePng": "screens/s13-collection.png",
+      "referenceSha256": "735c25bc8b05d3976d48ca9f73dd4ddb8b1feaeed7dbe7db12de7b52366cd934",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "COLLECTION",
+          "target": "canonical-observations"
+        },
+        {
+          "event": "MAP",
+          "target": "S04"
+        }
+      ],
+      "regions": [
+        "region-filters",
+        "empty-state",
+        "collection-tiles",
+        "map-return"
+      ],
+      "focusOrder": [
+        "back",
+        "four-filters",
+        "observed-items",
+        "map"
+      ],
+      "states": [
+        "empty",
+        "filled",
+        "long-list",
+        "filter-selected"
+      ],
+      "fallback": "two-column tiles with vertical scrolling; no rewards or locks",
+      "fixtureStatus": "empty, filled, long list and compact filter states",
+      "noLearnerData": true,
+      "referenceBytes": 169663
+    },
+    {
+      "id": "S14",
+      "title": "Nhật ký hành trình",
+      "runtimeScreenId": "S14",
+      "layoutMode": "single-page-stacked-journal",
+      "sourceArtboard": "screens/s14-journal.html",
+      "referencePng": "screens/s14-journal.png",
+      "referenceSha256": "511f55f10232d980bf62a5a2583bf61f5b91a3aed1114e676c424a4ccd6f5fc7",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "contain; semantic controls remain in DOM",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "JOURNAL",
+          "target": "current-session-only"
+        },
+        {
+          "event": "MAP",
+          "target": "S04"
+        },
+        {
+          "event": "COLLECTION",
+          "target": "S13"
+        }
+      ],
+      "regions": [
+        "page-indicator",
+        "session-summary",
+        "region-entries",
+        "disclaimer",
+        "actions"
+      ],
+      "focusOrder": [
+        "back",
+        "entries",
+        "map",
+        "collection"
+      ],
+      "states": [
+        "empty",
+        "one-observation",
+        "long-content",
+        "many-regions"
+      ],
+      "fallback": "single page with readable stacked entries; never a certificate",
+      "fixtureStatus": "single-page portrait stack; empty and long text supported",
+      "noLearnerData": true,
+      "referenceBytes": 201178
+    },
+    {
+      "id": "S15",
+      "title": "Góc phụ huynh và giáo viên",
+      "runtimeScreenId": "S15",
+      "layoutMode": "adult-status-and-settings-list",
+      "sourceArtboard": "screens/s15-adult.html",
+      "referencePng": "screens/s15-adult.png",
+      "referenceSha256": "9cf58bdeeab0c2ca5c65f53cb91716e656f14d9a14bf3df619d7ea3ea430b63b",
+      "logicalViewport": [
+        390,
+        844
+      ],
+      "sceneFit": "not-applicable",
+      "safeInsets": [
+        "top",
+        "bottom"
+      ],
+      "actions": [
+        {
+          "event": "CANVAS_TOGGLE",
+          "target": "real-render-setting"
+        },
+        {
+          "event": "LOCAL_VOICE",
+          "target": "user-initiated-local"
+        },
+        {
+          "event": "OFFLINE_CHECK",
+          "target": "honest-status"
+        },
+        {
+          "event": "RESET_CONFIRM",
+          "target": "confirmation-required"
+        }
+      ],
+      "regions": [
+        "approved-count-zero",
+        "settings",
+        "voice-status",
+        "offline-status",
+        "reset-confirmation"
+      ],
+      "focusOrder": [
+        "back",
+        "canvas",
+        "voice",
+        "offline",
+        "reset",
+        "confirm-or-cancel"
+      ],
+      "states": [
+        "zero-approved",
+        "voice-unavailable",
+        "offline-not-supported",
+        "reset-open",
+        "reset-cancel",
+        "reset-confirm"
+      ],
+      "fallback": "stack settings rows; disclose unsupported behavior",
+      "fixtureStatus": "real settings/status; reset requires confirmation",
+      "noLearnerData": true,
+      "referenceBytes": 103045
+    }
+  ]
+}

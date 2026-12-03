@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.04",
+  "status": "REVIEW_CANDIDATE",
+  "renderer": "Chromium via Playwright, deviceScaleFactor 1",
+  "viewport": [
+    390,
+    844
+  ],
+  "screenCount": 15,
+  "allIndependentArtboards": true,
+  "pageErrors": 0,
+  "externalRequests": 0,
+  "minClickableTargetCssPx": 44,
+  "screens": [
+    {
+      "id": "S01",
+      "title": "Một thế giới ngay quanh em",
+      "html": "screens/s01-welcome.html",
+      "png": "screens/s01-welcome.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 244124,
+      "sha256": "113bbd544e0393061794e4b8fc1df6f2a83b77785532a6713288b82e1a9d30ad",
+      "sourceAssets": [
+        "world-map.webp",
+        "an.webp",
+        "star.webp",
+        "minh.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S02",
+      "title": "Chọn bạn đồng hành",
+      "html": "screens/s02-companion.html",
+      "png": "screens/s02-companion.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 93457,
+      "sha256": "e4da1a07730b12e2cf982ec0457eb1dd0590fe760944f3aae9cd7593f86f22a4",
+      "sourceAssets": [
+        "star.webp",
+        "an.webp",
+        "minh.webp",
+        "linh.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S03",
+      "title": "Em đang học lớp mấy?",
+      "html": "screens/s03-grade.html",
+      "png": "screens/s03-grade.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 152123,
+      "sha256": "03fe9c240207bc9bb2f234a9985849752bd927e605aaebf06402645d48125c12",
+      "sourceAssets": [
+        "home.webp",
+        "an.webp",
+        "minh.webp",
+        "linh.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S04",
+      "title": "Bản đồ khám phá",
+      "html": "screens/s04-map.html",
+      "png": "screens/s04-map.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 240002,
+      "sha256": "b3de99fa1698ec41b220a23f144134d7fbf95455d6c7986aef539ecb394aff48",
+      "sourceAssets": [
+        "world-map.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S05",
+      "title": "Làng ven sông",
+      "html": "screens/s05-riverside.html",
+      "png": "screens/s05-riverside.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 220844,
+      "sha256": "8ba66557d0c23185578df8ff3d2766e5c802cc9a11cd754731f38f3f53272113",
+      "sourceAssets": [
+        "park.webp",
+        "an.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S06",
+      "title": "Ngôi nhà của em",
+      "html": "screens/s06-home.html",
+      "png": "screens/s06-home.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 191231,
+      "sha256": "51c2bed98fe2f700b3ed3940ba866bf46da6b35b97149a52005962a55e67c0b6",
+      "sourceAssets": [
+        "home.webp",
+        "minh.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S07",
+      "title": "Khu phố thân thiện",
+      "html": "screens/s07-neighborhood.html",
+      "png": "screens/s07-neighborhood.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 222656,
+      "sha256": "5106a8df1a68eb71f5c51f70e38b7429abec8f4475e7db7e7e7d9855da76bdc5",
+      "sourceAssets": [
+        "neighborhood.webp",
+        "linh.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S08",
+      "title": "Đường đến trường",
+      "html": "screens/s08-school.html",
+      "png": "screens/s08-school.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 221795,
+      "sha256": "6c7753ccba7ac69b027730d82269448b10027327b79a6068090d0f173896c73d",
+      "sourceAssets": [
+        "school.webp",
+        "an.webp",
+        "minh.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S09",
+      "title": "Một buổi sáng bình yên",
+      "html": "screens/s09-dialogue.html",
+      "png": "screens/s09-dialogue.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 214725,
+      "sha256": "5d6ea6288301c3296218d7359474e22c49fce3dec84528aa3c64142edf3cda7f",
+      "sourceAssets": [
+        "school.webp",
+        "an.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S10",
+      "title": "Khám phá đồ vật",
+      "html": "screens/s10-discovery.html",
+      "png": "screens/s10-discovery.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 189279,
+      "sha256": "6c568e57824a549f2db1240f8db906619bb91bce3b2e7ed19424afe89d6f2a1b",
+      "sourceAssets": [
+        "school.webp",
+        "an.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S11",
+      "title": "Xưởng trò chơi",
+      "html": "screens/s11-games.html",
+      "png": "screens/s11-games.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 156810,
+      "sha256": "a29a3e2b9b75243935a6b30697ee6ffa1042f9723e9450300ef8b76a602b461f",
+      "sourceAssets": [
+        "home.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S12",
+      "title": "Lối đi tưởng tượng",
+      "html": "screens/s12-route.html",
+      "png": "screens/s12-route.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 229170,
+      "sha256": "a0600f3a3519421c02e5faf8b29a02193e0a1ebb7106e11729e5f71c345f1019",
+      "sourceAssets": [
+        "park.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S13",
+      "title": "Điều em đã quan sát",
+      "html": "screens/s13-collection.html",
+      "png": "screens/s13-collection.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 169663,
+      "sha256": "735c25bc8b05d3976d48ca9f73dd4ddb8b1feaeed7dbe7db12de7b52366cd934",
+      "sourceAssets": [
+        "world-map.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S14",
+      "title": "Nhật ký hành trình",
+      "html": "screens/s14-journal.html",
+      "png": "screens/s14-journal.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 201178,
+      "sha256": "511f55f10232d980bf62a5a2583bf61f5b91a3aed1114e676c424a4ccd6f5fc7",
+      "sourceAssets": [
+        "school.webp",
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    },
+    {
+      "id": "S15",
+      "title": "Góc phụ huynh và giáo viên",
+      "html": "screens/s15-adult.html",
+      "png": "screens/s15-adult.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 103045,
+      "sha256": "9cf58bdeeab0c2ca5c65f53cb91716e656f14d9a14bf3df619d7ea3ea430b63b",
+      "sourceAssets": [
+        "star.webp"
+      ],
+      "fixtureStatus": "neutral illustrative reference; no learner progress or lesson data",
+      "rightsStatus": "inherited UX03 art; rights review pending"
+    }
+  ],
+  "limits": [
+    "Portrait references are review-only; they do not grant visual freeze, rights, educational approval, or child release.",
+    "Static buttons communicate design references; runtime behavior is provided by the UX03 experience.",
+    "Chromium screenshots are not physical-device or screen-reader testing."
+  ]
+}

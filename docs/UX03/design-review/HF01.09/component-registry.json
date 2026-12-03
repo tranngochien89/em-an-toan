@@ -1,0 +1,802 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.09",
+  "componentCount": 44,
+  "source": "apps/web/src/components/ux03/ui.tsx",
+  "gallery": "apps/web/src/components/ux03/gallery-switch.tsx (development only)",
+  "publicRouteAdded": false,
+  "components": [
+    {
+      "name": "ActionButton",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ActionButton",
+      "purpose": "Reusable ActionButton presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ActionButton demo"
+      },
+      "runtime": "integrated",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "IconButton",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#IconButton",
+      "purpose": "Reusable IconButton presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "IconButton demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "BackControl",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#BackControl",
+      "purpose": "Reusable BackControl presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "BackControl demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "TextLink",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#TextLink",
+      "purpose": "Reusable TextLink presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "TextLink demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ToggleControl",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ToggleControl",
+      "purpose": "Reusable ToggleControl presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ToggleControl demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ChoiceTile",
+      "category": "Foundations",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ChoiceTile",
+      "purpose": "Reusable ChoiceTile presentation primitive for the UX03 foundations interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ChoiceTile demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "GameFrame",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#GameFrame",
+      "purpose": "Reusable GameFrame presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "GameFrame demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "GameHUD",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#GameHUD",
+      "purpose": "Reusable GameHUD presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "GameHUD demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ContextTitle",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ContextTitle",
+      "purpose": "Reusable ContextTitle presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ContextTitle demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "CompanionBadge",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#CompanionBadge",
+      "purpose": "Reusable CompanionBadge presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "CompanionBadge demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "GradeSelector",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#GradeSelector",
+      "purpose": "Reusable GradeSelector presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "GradeSelector demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "CompactMenu",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#CompactMenu",
+      "purpose": "Reusable CompactMenu presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "CompactMenu demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SceneNavigation",
+      "category": "Shell",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SceneNavigation",
+      "purpose": "Reusable SceneNavigation presentation primitive for the UX03 shell interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SceneNavigation demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "AspectFitScene",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#AspectFitScene",
+      "purpose": "Reusable AspectFitScene presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "AspectFitScene demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "LandmarkSign",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#LandmarkSign",
+      "purpose": "Reusable LandmarkSign presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "LandmarkSign demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ObjectHotspot",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ObjectHotspot",
+      "purpose": "Reusable ObjectHotspot presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ObjectHotspot demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "AccessibleObjectList",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#AccessibleObjectList",
+      "purpose": "Reusable AccessibleObjectList presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "AccessibleObjectList demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SceneCaption",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SceneCaption",
+      "purpose": "Reusable SceneCaption presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SceneCaption demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ObservationMarker",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ObservationMarker",
+      "purpose": "Reusable ObservationMarker presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ObservationMarker demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SceneFallback",
+      "category": "Scene",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SceneFallback",
+      "purpose": "Reusable SceneFallback presentation primitive for the UX03 scene interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SceneFallback demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "DialoguePanel",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#DialoguePanel",
+      "purpose": "Reusable DialoguePanel presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "DialoguePanel demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SpeakerPortrait",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SpeakerPortrait",
+      "purpose": "Reusable SpeakerPortrait presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SpeakerPortrait demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SpeakerName",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SpeakerName",
+      "purpose": "Reusable SpeakerName presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SpeakerName demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "DialogueText",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#DialogueText",
+      "purpose": "Reusable DialogueText presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "DialogueText demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "PageIndicator",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#PageIndicator",
+      "purpose": "Reusable PageIndicator presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "PageIndicator demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "VoiceControl",
+      "category": "Dialogue",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#VoiceControl",
+      "purpose": "Reusable VoiceControl presentation primitive for the UX03 dialogue interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "VoiceControl demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "GameSelector",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#GameSelector",
+      "purpose": "Reusable GameSelector presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "GameSelector demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "Playfield",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#Playfield",
+      "purpose": "Reusable Playfield presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "Playfield demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "MatchTile",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#MatchTile",
+      "purpose": "Reusable MatchTile presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "MatchTile demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "MatchConnector",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#MatchConnector",
+      "purpose": "Reusable MatchConnector presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "MatchConnector demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SequenceCard",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SequenceCard",
+      "purpose": "Reusable SequenceCard presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SequenceCard demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "RouteNode",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#RouteNode",
+      "purpose": "Reusable RouteNode presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "RouteNode demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "RecallCard",
+      "category": "Gameplay",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#RecallCard",
+      "purpose": "Reusable RecallCard presentation primitive for the UX03 gameplay interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "RecallCard demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "RegionFilter",
+      "category": "JournalCollection",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#RegionFilter",
+      "purpose": "Reusable RegionFilter presentation primitive for the UX03 journalcollection interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "RegionFilter demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "CollectionTile",
+      "category": "JournalCollection",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#CollectionTile",
+      "purpose": "Reusable CollectionTile presentation primitive for the UX03 journalcollection interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "CollectionTile demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "AlbumEmptyState",
+      "category": "JournalCollection",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#AlbumEmptyState",
+      "purpose": "Reusable AlbumEmptyState presentation primitive for the UX03 journalcollection interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "AlbumEmptyState demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "JournalEntry",
+      "category": "JournalCollection",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#JournalEntry",
+      "purpose": "Reusable JournalEntry presentation primitive for the UX03 journalcollection interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "JournalEntry demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "JournalPage",
+      "category": "JournalCollection",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#JournalPage",
+      "purpose": "Reusable JournalPage presentation primitive for the UX03 journalcollection interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "JournalPage demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "InlineStatus",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#InlineStatus",
+      "purpose": "Reusable InlineStatus presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "InlineStatus demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ErrorNotice",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ErrorNotice",
+      "purpose": "Reusable ErrorNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ErrorNotice demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "LoadingNotice",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#LoadingNotice",
+      "purpose": "Reusable LoadingNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "LoadingNotice demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "SettingsRow",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#SettingsRow",
+      "purpose": "Reusable SettingsRow presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "SettingsRow demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "ConfirmationDialog",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#ConfirmationDialog",
+      "purpose": "Reusable ConfirmationDialog presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "ConfirmationDialog demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": 44,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    },
+    {
+      "name": "AdultPreviewNotice",
+      "category": "FeedbackSettings",
+      "implementation": "apps/web/src/components/ux03/ui.tsx#AdultPreviewNotice",
+      "purpose": "Reusable AdultPreviewNotice presentation primitive for the UX03 feedbacksettings interface.",
+      "demo": {
+        "component": "ComponentGallery",
+        "fixture": "AdultPreviewNotice demo"
+      },
+      "runtime": "review-reference",
+      "minTargetCssPx": null,
+      "states": [
+        "default",
+        "keyboard-focus",
+        "disabled or empty where applicable"
+      ],
+      "rightsStatus": "UI code; associated art/content rights gates remain separate"
+    }
+  ]
+}

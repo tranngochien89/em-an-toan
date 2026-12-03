@@ -105,3 +105,16 @@
  .ux02 .game-preview[data-presentation=storybook] .activity-order{padding:6px}.ux02 .game-preview[data-presentation=storybook] .activity-order li{gap:4px;padding:5px;grid-template-columns:16px 36px minmax(0,1fr) 44px 44px}.ux02 .game-preview[data-presentation=storybook] .activity-order .object-art{width:36px}
 }
 @media(prefers-reduced-motion:no-preference){.ux02 .ux-photo{transition:transform .16s ease}.ux02 .ux-photo:hover{transform:rotate(0)}}
+
+/* Touch-first matching and landscape landmarks; select remains the keyboard fallback. */
+.ux02 .game-preview[data-presentation=storybook] .hunt-object{height:30%}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-0,.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-1{top:47%}
+.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-2,.ux02 .game-preview[data-presentation=storybook] .hunt-object.hunt-pos-3{top:79%}
+.ux02 .game-preview[data-presentation=storybook] .ux-match-source{color:#40543d;min-height:72px;cursor:pointer;width:100%}
+.ux02 .game-preview[data-presentation=storybook] .ux-match-source[aria-pressed=true]{background:#e0e9c7;border-color:#315f46;outline:2px solid #315f46;outline-offset:2px}
+.ux02 .game-preview[data-presentation=storybook] .ux-match-targets button{min-height:48px;cursor:pointer;box-shadow:0 2px 0 #a48e66}
+.ux02 .game-preview[data-presentation=storybook] .ux-match-targets button:disabled{opacity:.7;cursor:default;box-shadow:none}
+.ux02 .game-preview[data-presentation=storybook] .route-node .object-art{width:clamp(27px,5vw,45px);max-height:43px}
+.ux02 .game-preview[data-presentation=storybook] .route-node{min-height:70px}
+.ux-recall-star{width:70px;height:78px}
+@media(max-width:480px){.ux02 .game-preview[data-presentation=storybook] .route-node{min-height:64px}.ux02 .game-preview[data-presentation=storybook] .ux-match-targets{grid-template-columns:repeat(3,minmax(0,1fr))}.ux02 .game-preview[data-presentation=storybook] .ux-match-targets button{padding:5px;font-size:.77rem}}

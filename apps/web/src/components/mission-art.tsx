@@ -42,15 +42,24 @@ export function HuntScene({items,selected,disabled,onPick,storybook=false}:{item
 
 export const routeLabels:Record<string,string>={gate:'Cổng',flowers:'Vườn hoa',fountain:'Đài phun nước',apple:'Cây táo',star:'Ngôi sao'};
 const positions:Record<string,readonly [number,number]>={gate:[15,51],flowers:[48,19],fountain:[48,51],apple:[48,83],star:[85,51]};
-export function RouteStage({path,next,crossLinks=false,disabled,onPick}:{path:readonly string[];next:readonly string[];crossLinks?:boolean;disabled:boolean;onPick:(id:string)=>void}){
+export function RouteStage({path,next,crossLinks=false,disabled,onPick,storybook=false}:{path:readonly string[];next:readonly string[];crossLinks?:boolean;disabled:boolean;onPick:(id:string)=>void;storybook?:boolean}){
  const branch=path[1];
- return <div className="route-stage" role="group" aria-label="Bản đồ tưởng tượng">
+ return <div className="route-stage" data-storybook={storybook} role="group" aria-label="Bản đồ tưởng tượng">
  <svg viewBox="0 0 600 330" preserveAspectRatio="none" aria-hidden="true" focusable="false">
  <rect width="600" height="330" rx="20" fill="#dcebd5"/><path d="M0 0h600v65Q420 90 310 25 150 85 0 42Z" fill="#bad8b7"/><path d="M0 283q180-53 330 4 130-28 270 0v43H0Z" fill="#b4d6b8"/>
  {[63,137,468,541].map((x,i)=><g key={x}><circle cx={x} cy={i%2?46:286} r="22" fill="#87bb9a"/><circle cx={x-12} cy={i%2?55:294} r="13" fill="#a4cda1"/></g>)}
  {['flowers','fountain','apple'].map(n=>{const [x,y]=positions[n]!;return <g key={n}><path d={'M90 168 Q180 '+(y*3.3)+' '+(x*6)+' '+(y*3.3)+' Q410 '+(y*3.3)+' 510 168'} fill="none" stroke="#f9f1d5" strokeWidth="19" strokeLinecap="round"/><path d={'M90 168 Q180 '+(y*3.3)+' '+(x*6)+' '+(y*3.3)+' Q410 '+(y*3.3)+' 510 168'} fill="none" stroke={branch===n?'#236f8d':'#b5a17d'} strokeWidth={branch===n?6:2} strokeDasharray={branch===n?'none':'7 7'} strokeLinecap="round"/></g>})}
  {crossLinks&&<><path d="M288 63 Q398 169 288 274 M288 168 Q360 220 288 274" fill="none" stroke="#fff6da" strokeWidth="15" strokeLinecap="round"/><path d="M288 63 Q398 169 288 274" fill="none" stroke={path.includes('flowers')&&path.includes('apple')?'#236f8d':'#b5a17d'} strokeWidth="4" strokeDasharray="7 5"/><path d="M288 168 Q360 220 288 274" fill="none" stroke={path.includes('fountain')&&path.includes('apple')?'#236f8d':'#b5a17d'} strokeWidth="4" strokeDasharray="7 5"/></>}
  </svg>
- {Object.entries(positions).map(([id,[x,y]])=><button key={id} className="route-node" style={{left:x+'%',top:y+'%'}} aria-label={routeLabels[id]} aria-pressed={path.includes(id)} disabled={disabled||!next.includes(id)} onClick={()=>onPick(id)}><span aria-hidden="true">{id==='gate'?'⌂':id==='flowers'?'✿':id==='fountain'?'≈':id==='apple'?'●':'✦'}</span><strong>{routeLabels[id]}</strong>{path.includes(id)&&<b aria-hidden="true">✓</b>}</button>)}
+ {Object.entries(positions).map(([id,[x,y]])=><button key={id} className="route-node" style={{left:x+'%',top:y+'%'}} aria-label={routeLabels[id]} aria-pressed={path.includes(id)} disabled={disabled||!next.includes(id)} onClick={()=>onPick(id)}>{storybook?<RouteLandmark id={id}/>:<span aria-hidden="true">{id==='gate'?'⌂':id==='flowers'?'✿':id==='fountain'?'≈':id==='apple'?'●':'✦'}</span>}<strong>{routeLabels[id]}</strong>{path.includes(id)&&<b aria-hidden="true">✓</b>}</button>)}
  </div>
+}
+
+function RouteLandmark({id}:{id:string}){
+ if(id==='flowers'||id==='apple')return <ObjectArt id={id==='flowers'?'flower':'apple'}/>;
+ return <svg className="object-art" viewBox="0 0 88 88" aria-hidden="true" focusable="false">
+ {id==='gate'&&<><path d="M15 70V32L44 14 73 32V70" fill="#d9bc8c" stroke="#796344" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round"/><path d="M26 70V42h36v28" fill="#f9edcd" stroke="#796344" strokeWidth="3"/><path d="m9 33 35-24 35 24" fill="none" stroke="#b17a57" strokeWidth="9" strokeLinecap="round"/></>}
+ {id==='fountain'&&<><ellipse cx="44" cy="65" rx="33" ry="13" fill="#81b9c0" stroke="#6c886f" strokeWidth="4"/><path d="M44 62V22m0 0Q20 24 23 42m21-20Q68 24 65 42" stroke="#79b8c7" strokeWidth="5" fill="none" strokeLinecap="round"/><path d="M44 22v-9" stroke="#b6d9d5" strokeWidth="4" strokeLinecap="round"/></>}
+ {id==='star'&&<path d="m44 8 11 23 26 4-19 18 4 26-22-12-23 12 5-26-19-18 26-4Z" fill="#edc65f" stroke="#aa8450" strokeWidth="3" strokeLinejoin="round"/>}
+ </svg>
 }

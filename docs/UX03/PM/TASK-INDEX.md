@@ -4,7 +4,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 
 | Phase | Scope | Tasks | Issue range | READY |
 |---|---|---:|---|---:|
-| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 1 |
+| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 0 |
 | HF02 | Professional Game Asset Production | 12 | #28–#39 | 0 |
 | HF03 | Phaser Game Engine | 14 | #40–#53 | 0 |
 | HF04 | Redesign Gameplay | 12 | #54–#65 | 0 |
@@ -14,7 +14,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). All 76 uni
 
 | Task | Issue | Role | Priority | State | Dependency issues | Human gate |
 |---|---|---|---|---|---|---|
-| EAT-UX03-HF01.01 — Visual Audit 15 màn hình hiện tại | [#18](https://github.com/tranngochien89/em-an-toan/issues/18) | QA | P0 | READY | — | — |
+| EAT-UX03-HF01.01 — Visual Audit 15 màn hình hiện tại | [#18](https://github.com/tranngochien89/em-an-toan/issues/18) | QA | P0 | REVIEW | — | — |
 | EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | WAITING_DEPENDENCY | #18 | — |
 | EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | WAITING_DEPENDENCY | #18 | — |
 | EAT-UX03-HF01.04 — Thiết kế portrait dành riêng cho mobile | [#21](https://github.com/tranngochien89/em-an-toan/issues/21) | UX | P0 | WAITING_DEPENDENCY | #20 | — |

@@ -19,9 +19,20 @@
       "dependsOn": [],
       "acceptance": "Inspect exact CI visual artifact across screens and viewports; annotate severity, screenshot references and baseline gaps.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 18,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "visual-audit",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+          "baseline": "de63a6c46b6bb71836d5efa7417735aea2c1d65e",
+          "ciRun": 47030622260,
+          "artifact": 15682563720,
+          "sha256": "0b2d64e66d1e811bae27a7f8ab4f15976a6777c15877a8fe0775ddc917c204b7",
+          "screenshotsInspected": 30,
+          "reviewer": "pending"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18"
     },
     {

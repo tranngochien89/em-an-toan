@@ -1,0 +1,11 @@
+# HF01.02 — Fifteen separate landscape design artboards
+
+Status REVIEW. Baseline `d669c6786901ef5963bee69d6a081f1f5ce3bae3`, PM-HOTFIX CI [47075588403](https://github.com/tranngochien89/em-an-toan/actions/runs/47075588403) SUCCESS. Delivered 15 original HTML/CSS artboards, each rendered separately to PNG at 1440×810, using inherited gouache assets and editable SVG placeholders. Generated image boards were rejected because they were composites and some included wrong gameplay/labels. No crop of a composite is passed off as an independent mockup.
+
+[Source artboards](../../design-review/HF01.02/REPOSITORY-HANDOFF.md), [exact package manifest](../../design-review/HF01.02/MANIFEST.json), [render QA](../../design-review/HF01.02/render-check.json).
+
+- Full archive EAT-UX03-HF01.02-15-Mockups.zip: 48 files, 21,838,369 bytes, SHA-256 `54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876`. ZIP integrity check PASS; exact PNGs and full-resolution assets delivered separately in the chat, not in Git. 20 source text files transferred and hash-verified; existing lower-resolution art convenience copies are distinctly documented.
+- Chromium rendered all 15 independently, exact size, images loaded, no page error, no button bounds/minimum 44px exception. Visually inspected 3 contact sheets; adjusted S01 mascot overlap and S09 skip button, rendered again. No claim of gameplay, screen reader, physical device, portrait or full accessibility tests.
+- S01–S15 match existing screen IDs. S11 demonstrates G03 with six game selectors, not six individual playfields. S06/S10–13 objects are vector placeholders; inherited single-pose character images. New art kit and phase review still required.
+- All adult review labels, Vietnamese copy, neutral examples, no monetary/competitive mechanics, no invented real learner progress. Zero approved lessons. No draft promotion or changes to runtime/public build.
+- Exact CI for this source/evidence commit pending; maintain REVIEW until technical acceptance evidence recorded under PM-HOTFIX. Other READY work #20 and #22 can proceed independently; protected #27 remains untouched. No final visual freeze, content, rights, human or release approval.

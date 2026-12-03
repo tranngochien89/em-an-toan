@@ -94,9 +94,29 @@
       ],
       "acceptance": "15 separately rendered image files with correct Vietnamese, no baked unsafe instructions; reviewer records discrepancies.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 19,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "independent-landscape-artboards",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.02.md",
+          "manifest": "docs/UX03/design-review/HF01.02/MANIFEST.json",
+          "renderCheck": "docs/UX03/design-review/HF01.02/render-check.json",
+          "baseline": "d669c6786901ef5963bee69d6a081f1f5ce3bae3",
+          "screenCount": 15,
+          "viewport": [
+            1440,
+            810
+          ],
+          "archive": "EAT-UX03-HF01.02-15-Mockups.zip",
+          "archiveSha256": "54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876",
+          "archiveBytes": 21838369,
+          "sourceTextFilesVerified": 20,
+          "localRenderChecks": "PASS",
+          "reviewer": "pending",
+          "limits": "Static HTML/CSS concepts using inherited art; ZIP delivered in chat, PNGs and five higher-resolution WebPs not committed; exact integration CI pending."
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19"
     },
     {

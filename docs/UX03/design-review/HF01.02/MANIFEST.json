@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.02",
+  "status": "REVIEW_CANDIDATE",
+  "artboard": [
+    1440,
+    810
+  ],
+  "screenCount": 15,
+  "method": "Independent HTML/CSS artboards rendered in Chromium using inherited illustrated scenery and character sprites; SVG object placeholders. Not image-generation collage crops.",
+  "screens": [
+    {
+      "id": "UX03-S01",
+      "title": "Chào mừng cinematic",
+      "html": "01-welcome.html",
+      "png": "screens/01-welcome.png",
+      "sha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c",
+      "bytes": 2121168
+    },
+    {
+      "id": "UX03-S02",
+      "title": "Chọn bạn đồng hành",
+      "html": "02-companion.html",
+      "png": "screens/02-companion.png",
+      "sha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312",
+      "bytes": 1497254
+    },
+    {
+      "id": "UX03-S03",
+      "title": "Chọn nhóm lớp",
+      "html": "03-grade.html",
+      "png": "screens/03-grade.png",
+      "sha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2",
+      "bytes": 1598537
+    },
+    {
+      "id": "UX03-S04",
+      "title": "Bản đồ thế giới",
+      "html": "04-world-map.html",
+      "png": "screens/04-world-map.png",
+      "sha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224",
+      "bytes": 2279202
+    },
+    {
+      "id": "UX03-S05",
+      "title": "Làng ven sông",
+      "html": "05-riverside.html",
+      "png": "screens/05-riverside.png",
+      "sha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4",
+      "bytes": 1519881
+    },
+    {
+      "id": "UX03-S06",
+      "title": "Ngôi nhà của em",
+      "html": "06-home.html",
+      "png": "screens/06-home.png",
+      "sha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29",
+      "bytes": 1116761
+    },
+    {
+      "id": "UX03-S07",
+      "title": "Khu phố thân thiện",
+      "html": "07-neighborhood.html",
+      "png": "screens/07-neighborhood.png",
+      "sha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9",
+      "bytes": 1530225
+    },
+    {
+      "id": "UX03-S08",
+      "title": "Đường đến trường",
+      "html": "08-school.html",
+      "png": "screens/08-school.png",
+      "sha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88",
+      "bytes": 1488826
+    },
+    {
+      "id": "UX03-S09",
+      "title": "Hội thoại nhân vật",
+      "html": "09-dialogue.html",
+      "png": "screens/09-dialogue.png",
+      "sha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19",
+      "bytes": 1465046
+    },
+    {
+      "id": "UX03-S10",
+      "title": "Khám phá vật thể",
+      "html": "10-discovery.html",
+      "png": "screens/10-discovery.png",
+      "sha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4",
+      "bytes": 1428893
+    },
+    {
+      "id": "UX03-S11",
+      "title": "Xưởng sáu mini-game",
+      "html": "11-mini-games.html",
+      "png": "screens/11-mini-games.png",
+      "sha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984",
+      "bytes": 546953
+    },
+    {
+      "id": "UX03-S12",
+      "title": "Giải đố lộ trình",
+      "html": "12-route.html",
+      "png": "screens/12-route.png",
+      "sha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29",
+      "bytes": 1198520
+    },
+    {
+      "id": "UX03-S13",
+      "title": "Bộ sưu tập",
+      "html": "13-collection.html",
+      "png": "screens/13-collection.png",
+      "sha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b",
+      "bytes": 751223
+    },
+    {
+      "id": "UX03-S14",
+      "title": "Nhật ký hành trình",
+      "html": "14-journal.html",
+      "png": "screens/14-journal.png",
+      "sha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b",
+      "bytes": 597476
+    },
+    {
+      "id": "UX03-S15",
+      "title": "Góc người lớn",
+      "html": "15-adult.html",
+      "png": "screens/15-adult.png",
+      "sha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed",
+      "bytes": 388489
+    }
+  ],
+  "assets": [
+    {
+      "file": "assets/an.webp",
+      "dimensions": [
+        297,
+        700
+      ],
+      "sha256": "2d81edac1ec4e1bc99c18cd9910514cafa40c6632e7e72912664eccfdced0193",
+      "bytes": 89050,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/home.webp",
+      "dimensions": [
+        800,
+        540
+      ],
+      "sha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "bytes": 44754,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/linh.webp",
+      "dimensions": [
+        234,
+        700
+      ],
+      "sha256": "cd5fb51e5dabc244809f4e5e7537b3cfc326cf0c0aa1e5c779c21c9e09086d0f",
+      "bytes": 76810,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/minh.webp",
+      "dimensions": [
+        294,
+        700
+      ],
+      "sha256": "35086b2e82639ab862a24256be8f29d86e8d328d5b90882b55c839fbee625d98",
+      "bytes": 81060,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/neighborhood.webp",
+      "dimensions": [
+        800,
+        540
+      ],
+      "sha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "bytes": 90546,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/park.webp",
+      "dimensions": [
+        800,
+        540
+      ],
+      "sha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "bytes": 85376,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/school.webp",
+      "dimensions": [
+        800,
+        540
+      ],
+      "sha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "bytes": 81564,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/star.webp",
+      "dimensions": [
+        430,
+        479
+      ],
+      "sha256": "69ef4e00847a17ae22ca20ca6963ffecf727fb9903fe9ae5671c5e87fa4c5f74",
+      "bytes": 76112,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    },
+    {
+      "file": "assets/world-map.webp",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "sha256": "84a0ba962ac48d0283769c6f54e44593ecc743e35196b37c19ef4d6af8ed69e9",
+      "bytes": 585996,
+      "status": "review-only",
+      "source": "Inherited original HF02/UX03 AI-assisted artwork, re-encoded from original for review if applicable; rights review pending."
+    }
+  ],
+  "limits": [
+    "Static design only; buttons are not functional game controls.",
+    "No final visual freeze, full asset production, portrait adaptation, child release, rights approval or independent review.",
+    "S06 furniture and S10-S13 objects are vector placeholders; poses are inherited single-pose illustrations.",
+    "S11 shows G03 active with six selectors; five additional game-specific playfields remain in HF04.",
+    "All example collection/journal/puzzle states explicitly illustrative."
+  ]
+}

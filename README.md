@@ -8,7 +8,7 @@ Dự án hướng đến miễn phí, không quảng cáo, không bắt buộc t
 
 ## Trạng thái
 
-R00 v0.1 — bộ đề án ứng viên, ngày 02/12/2026. Chưa có ứng dụng chạy được, chưa có học liệu được chuyên gia duyệt. Không sử dụng bản dự thảo làm tài liệu huấn luyện chính thức cho trẻ.
+**Bản duyệt kỹ thuật, chưa phát hành v1.0.** Next.js/TypeScript, 6 cơ chế game trung tính, NestJS/MariaDB tùy chọn, 60 storyboard, 12 câu hỏi nháp, 60 minh họa SVG concept và trình đọc offline G01. Catalog chính thức rỗng vì chưa có bài được chuyên gia duyệt. Không sử dụng bản này làm tài liệu huấn luyện trẻ. [Demo HTML hiện tại](https://tranngochien89.github.io/em-an-toan/) là prototype cũ, chưa thay bằng source mới.
 
 ## MVP dự kiến
 
@@ -33,3 +33,7 @@ Giấy phép đề xuất: MIT cho mã nguồn, CC BY 4.0 cho học liệu nguy�
 - [Kiến trúc và hướng dẫn chạy local](docs/R03/README.md)
 - [Cổng nghiệm thu](docs/R03/ACCEPTANCE.md)
 - Demo HTML trên gh-pages được giữ nguyên; chưa triển khai R03.
+
+## Chạy và đóng góp (Node 24)
+
+`npm ci`, `npm run dev` (web, không cần DB). `npm run check` để kiểm tra code và export. `npm run authoring:validate`, `npm run authoring:preview -- WATER-001` cho người lớn review cục bộ; không publish bản nháp. [Master roadmap](docs/PM/MASTER-ROADMAP.md) · [QA](docs/QA/R05-ACCEPTANCE-PLAN.md) · [Pilot](docs/pilot/R06-PILOT-PROTOCOL.md) · [Release gates](docs/release/R07-RELEASE-CHECKLIST.md). `npm run release:check` hiện phải HOLD vì chưa đủ nội dung và phê duyệt. Không tự merge/deploy.

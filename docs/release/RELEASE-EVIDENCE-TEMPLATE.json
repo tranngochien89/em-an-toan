@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "status": "pending",
+  "technicalCommit": null,
+  "ownerAuthorizationRef": null,
+  "licenseRef": null,
+  "expertReviewSummaryRef": null,
+  "pedagogyReviewSummaryRef": null,
+  "rightsReviewSummaryRef": null,
+  "adapterAcceptanceRef": null,
+  "manualAccessibilityRef": null,
+  "realDeviceQARef": null,
+  "privacyHostingReviewRef": null,
+  "securityAuditRef": null,
+  "pilotReportRef": null,
+  "pilotCorrectionsRef": null,
+  "rollbackPlanRef": null,
+  "maintainerReleaseApprovalRef": null
+}

@@ -41,13 +41,14 @@ export function HuntScene({items,selected,disabled,onPick}:{items:Item[];selecte
 
 export const routeLabels:Record<string,string>={gate:'Cổng',flowers:'Vườn hoa',fountain:'Đài phun nước',apple:'Cây táo',star:'Ngôi sao'};
 const positions:Record<string,readonly [number,number]>={gate:[15,51],flowers:[48,19],fountain:[48,51],apple:[48,83],star:[85,51]};
-export function RouteStage({path,next,disabled,onPick}:{path:readonly string[];next:readonly string[];disabled:boolean;onPick:(id:string)=>void}){
+export function RouteStage({path,next,crossLinks=false,disabled,onPick}:{path:readonly string[];next:readonly string[];crossLinks?:boolean;disabled:boolean;onPick:(id:string)=>void}){
  const branch=path[1];
  return <div className="route-stage" role="group" aria-label="Bản đồ tưởng tượng">
  <svg viewBox="0 0 600 330" preserveAspectRatio="none" aria-hidden="true" focusable="false">
  <rect width="600" height="330" rx="20" fill="#dcebd5"/><path d="M0 0h600v65Q420 90 310 25 150 85 0 42Z" fill="#bad8b7"/><path d="M0 283q180-53 330 4 130-28 270 0v43H0Z" fill="#b4d6b8"/>
  {[63,137,468,541].map((x,i)=><g key={x}><circle cx={x} cy={i%2?46:286} r="22" fill="#87bb9a"/><circle cx={x-12} cy={i%2?55:294} r="13" fill="#a4cda1"/></g>)}
  {['flowers','fountain','apple'].map(n=>{const [x,y]=positions[n]!;return <g key={n}><path d={'M90 168 Q180 '+(y*3.3)+' '+(x*6)+' '+(y*3.3)+' Q410 '+(y*3.3)+' 510 168'} fill="none" stroke="#f9f1d5" strokeWidth="19" strokeLinecap="round"/><path d={'M90 168 Q180 '+(y*3.3)+' '+(x*6)+' '+(y*3.3)+' Q410 '+(y*3.3)+' 510 168'} fill="none" stroke={branch===n?'#236f8d':'#b5a17d'} strokeWidth={branch===n?6:2} strokeDasharray={branch===n?'none':'7 7'} strokeLinecap="round"/></g>})}
+ {crossLinks&&<><path d="M288 63 Q398 169 288 274 M288 168 Q360 220 288 274" fill="none" stroke="#fff6da" strokeWidth="15" strokeLinecap="round"/><path d="M288 63 Q398 169 288 274" fill="none" stroke={path.includes('flowers')&&path.includes('apple')?'#236f8d':'#b5a17d'} strokeWidth="4" strokeDasharray="7 5"/><path d="M288 168 Q360 220 288 274" fill="none" stroke={path.includes('fountain')&&path.includes('apple')?'#236f8d':'#b5a17d'} strokeWidth="4" strokeDasharray="7 5"/></>}
  </svg>
  {Object.entries(positions).map(([id,[x,y]])=><button key={id} className="route-node" style={{left:x+'%',top:y+'%'}} aria-label={routeLabels[id]} aria-pressed={path.includes(id)} disabled={disabled||!next.includes(id)} onClick={()=>onPick(id)}><span aria-hidden="true">{id==='gate'?'⌂':id==='flowers'?'✿':id==='fountain'?'≈':id==='apple'?'●':'✦'}</span><strong>{routeLabels[id]}</strong>{path.includes(id)&&<b aria-hidden="true">✓</b>}</button>)}
  </div>

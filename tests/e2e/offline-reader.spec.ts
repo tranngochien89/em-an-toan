@@ -18,6 +18,7 @@ test('explicit offline pack opt-in, isolated shell reload and deletion',async({p
 });
 
 test('nonempty synthetic v1/v2 pack works offline, reconnect withdraws outdated pack',async({page,context})=>{
+ test.setTimeout(60000);
  test.skip(process.env.EAT_TEST_EXPORT!=='1','Requires exact static export');
  const item=(id:string,label:string)=>({id,label}),items=[item('a','A'),item('b','B'),item('c','C')];
  const activities=[

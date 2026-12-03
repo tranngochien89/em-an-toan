@@ -1094,8 +1094,21 @@
           "kind": "local-review-reader-candidate",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF06.01.md",
           "baseline": "5be1151f32f298ef890b5c9d68d9de7d7c143e39",
-          "ci": "pending exact candidate",
-          "reviewer": "pending"
+          "ci": 47038618906,
+          "reviewer": "pending",
+          "candidate": "1a3501e4109bb6b558ee39236591d9511a2da55f",
+          "ciConclusion": "success",
+          "reviewPacketFiles": 182,
+          "reviewedDraftIdsByAutomatedVerifier": 60,
+          "publicExportBoundary": "automated PASS",
+          "browserDevPassed": 35,
+          "browserExportPassed": 41,
+          "publicCandidateArtifact": {
+            "id": 15687601685,
+            "digest": "sha256:2a89785498b79384b5cb5ba9156c6052aa42c5fb272e370573f523068891de9a",
+            "bytes": 1266274,
+            "source": "GitHub artifact metadata; not independently downloaded"
+          }
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76"

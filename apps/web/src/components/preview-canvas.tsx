@@ -33,10 +33,10 @@ export function PreviewCanvas({items,selected,onPick}:{items:Item[];selected:str
        const mark=this.add.text(x+69,y-35,'✓',{fontSize:'18px',color:'#165948'}).setVisible(false);
        this.controls.push({id:item.id,box,mark});box.on('pointerdown',()=>callback.current(item.id));
       });
+      if(!disposed)setStatus('Đã mở cảnh tương tác 2D.');
      }
      update(){for(const c of this.controls){const on=selection.current.includes(c.id);c.box.setStrokeStyle(on?4:2,on?0x165948:0x31516a);c.mark.setVisible(on)}}
     },scale:{mode:Phaser.Scale.FIT,autoCenter:Phaser.Scale.CENTER_BOTH},audio:{noAudio:true}});
-   setStatus('Đã mở cảnh tương tác 2D.');
   }).catch(()=>{if(!disposed)setStatus('Canvas không khả dụng; dùng cảnh minh họa và nút phía trên.')});
   return()=>{disposed=true;game?.destroy(true)};
  },[active,items]);

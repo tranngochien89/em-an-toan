@@ -47,3 +47,7 @@ See [candidate notes](R03.03BCD-CANDIDATE.md). New neutral adventure preview is 
 ## R03.05 offline
 
 Static export includes isolated approved-only G01 offline reader: `.../offline/index.html`. See [offline/security candidate](R03.05-OFFLINE-SECURITY.md). Current official catalog empty. No automatic download, no child cloud data.
+
+## R03.03 HF01 — Illustrated mission studio
+
+See [experience and art direction](R03.03-EXPERIENCE-HF01.md). Neutral technical preview, grade-specific layouts, illustrated game surfaces, actual fictional route graph. Not a child release.

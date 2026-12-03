@@ -7,14 +7,14 @@ test('six neutral activities, branching, keyboard fallback and session rewards',
  const check=()=>page.getByRole('button',{name:'Kiểm tra lựa chọn'}).click();
  await page.getByRole('button',{name:'Góc nhạc cụ',exact:true}).click();
  await expect(page.getByRole('status')).toContainText('Hãy tìm');
- await page.getByRole('button',{name:'Hỏi cô thủ thư',exact:true}).click();await page.getByRole('button',{name:'Cây xanh quanh em',exact:true}).click();
+ await page.getByRole('button',{name:'Hỏi cô thủ thư',exact:true}).click();await expect(page.getByRole('status')).toContainText('Cô thủ thư gợi ý');await page.getByRole('button',{name:'Tiếp tục câu chuyện →'}).click();await page.getByRole('button',{name:'Cây xanh quanh em',exact:true}).click();await page.getByRole('button',{name:'Hoàn thành nhiệm vụ'}).click();
  await expect(page.getByText('1/6 nhiệm vụ thử')).toBeVisible();
  await choose('G02');
  await page.getByRole('button',{name:'Cuốn sách',exact:true}).click();await page.getByRole('button',{name:'Đèn đọc sách',exact:true}).click();await check();
  await choose('G03');
  await page.getByLabel('Tên cho Lá cây',{exact:true}).selectOption('foliage');await page.getByLabel('Tên cho Bông hoa',{exact:true}).selectOption('bloom');await page.getByLabel('Tên cho Quả cam',{exact:true}).selectOption('orange');await check();
  await choose('G04');await page.getByRole('button',{name:'Đưa Mở cuốn sách lên',exact:true}).click();await page.getByRole('button',{name:'Đưa Mở cuốn sách lên',exact:true}).click();await page.getByRole('button',{name:'Đưa Đọc các trang lên',exact:true}).click();await check();
- await choose('G05');await page.getByRole('button',{name:/Cổng → Vườn hoa → Ngôi sao/}).click();await check();
+ await choose('G05');const map=page.getByRole('group',{name:'Bản đồ tưởng tượng'});await map.getByRole('button',{name:'Đài phun nước',exact:true}).click();await map.getByRole('button',{name:'Ngôi sao',exact:true}).click();await check();await expect(page.getByRole('status')).toContainText('chưa đi qua vườn hoa');await page.getByRole('button',{name:'Về cổng',exact:true}).click();await map.getByRole('button',{name:'Vườn hoa',exact:true}).click();await map.getByRole('button',{name:'Ngôi sao',exact:true}).click();await check();
  await choose('G06');await page.getByRole('button',{name:'Lật thẻ'}).click();await expect(page.locator('.recall-card')).toBeVisible();await page.getByRole('button',{name:'Úp thẻ'}).click();await page.getByRole('button',{name:'Hoa hướng dương',exact:true}).click();await check();
  await expect(page.getByText('6/6 nhiệm vụ thử')).toBeVisible();await expect(page.getByText('✦ Huy hiệu khám phá')).toBeVisible();
  await page.getByRole('button',{name:'Rừng',exact:true}).click();await expect(page.locator('.companion')).toHaveAttribute('data-skin','forest');

@@ -22,3 +22,5 @@ export function matchPairs(expected: Readonly<Record<string,string>>, actual: Re
 export const gameNames = {G01:'Câu chuyện',G02:'Tìm trong tranh',G03:'Ghép cặp',G04:'Sắp xếp',G05:'Chọn đường',G06:'Thẻ ôn tập'} as const;
 
 export {parseActivity,evaluateActivity,type Activity,type Item,type ActivityResponse} from './activities.ts';
+
+export {validateRouteGraph,routeNext,evaluateRoute,type RouteGraph} from './route.ts';

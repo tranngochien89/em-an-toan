@@ -20,8 +20,9 @@
       "acceptance": "Inspect exact CI visual artifact across screens and viewports; annotate severity, screenshot references and baseline gaps.",
       "externalGate": false,
       "status": "READY",
-      "issue": null,
-      "evidence": []
+      "issue": 18,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18"
     },
     {
       "id": "EAT-UX03-HF01.02",
@@ -36,8 +37,9 @@
       "acceptance": "15 separately rendered image files with correct Vietnamese, no baked unsafe instructions; reviewer records discrepancies.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 19,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19"
     },
     {
       "id": "EAT-UX03-HF01.03",
@@ -52,8 +54,9 @@
       "acceptance": "15 landscape layout contracts; full scene, safe viewport and controls, no overlapping hotspots.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 20,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/20"
     },
     {
       "id": "EAT-UX03-HF01.04",
@@ -68,8 +71,9 @@
       "acceptance": "15 portrait adaptation contracts, 320/390px and touch controls; no forced landscape.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 21,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21"
     },
     {
       "id": "EAT-UX03-HF01.05",
@@ -84,8 +88,9 @@
       "acceptance": "Original scalable logo, usage rules, palette and contrast; no third-party branding.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 22,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22"
     },
     {
       "id": "EAT-UX03-HF01.06",
@@ -101,8 +106,9 @@
       "acceptance": "HUD spec and interactive component states; no score pressure, account or monetization.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 23,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23"
     },
     {
       "id": "EAT-UX03-HF01.07",
@@ -118,8 +124,9 @@
       "acceptance": "Dialogue, speaker/voice, skip/replay and keyboard alternatives with Vietnamese examples.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 24,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24"
     },
     {
       "id": "EAT-UX03-HF01.08",
@@ -135,8 +142,9 @@
       "acceptance": "Flow/back/pause/exit and reduced-motion transition contract; preserve user control.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 25,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/25"
     },
     {
       "id": "EAT-UX03-HF01.09",
@@ -153,8 +161,9 @@
       "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 26,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26"
     },
     {
       "id": "EAT-UX03-HF01.10",
@@ -171,8 +180,9 @@
       "acceptance": "Owner approves exact references, character/style and UI contracts; actual decision recorded, not self-approved.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 27,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27"
     },
     {
       "id": "EAT-UX03-HF02.01",
@@ -187,8 +197,9 @@
       "acceptance": "Original character sheets, consistent proportions, age-appropriate representation, palette, poses and provenance.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 28,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/28"
     },
     {
       "id": "EAT-UX03-HF02.02",
@@ -204,8 +215,9 @@
       "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 29,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/29"
     },
     {
       "id": "EAT-UX03-HF02.03",
@@ -220,8 +232,9 @@
       "acceptance": "Per-character expression and pose coverage, consistent silhouettes and safe tone; individual inspection.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 30,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/30"
     },
     {
       "id": "EAT-UX03-HF02.04",
@@ -236,8 +249,9 @@
       "acceptance": "Packed frames with pivot/frame metadata, alpha edges, preview and source mapping; no fake animation claims.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 31,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/31"
     },
     {
       "id": "EAT-UX03-HF02.05",
@@ -252,8 +266,9 @@
       "acceptance": "12–16 separate usable background files, no embedded UI/text; local setting and scene geometry reviewed.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 32,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/32"
     },
     {
       "id": "EAT-UX03-HF02.06",
@@ -268,8 +283,9 @@
       "acceptance": "60+ distinct original transparent object sprites with collision/touch anchors, names and provenance.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 33,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/33"
     },
     {
       "id": "EAT-UX03-HF02.07",
@@ -284,8 +300,9 @@
       "acceptance": "30+ distinct nonrandom collectible illustrations, tied to actual exploration, not achievement pressure.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 34,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/34"
     },
     {
       "id": "EAT-UX03-HF02.08",
@@ -301,8 +318,9 @@
       "acceptance": "40+ UI assets with state variants, 9-slice or vector contracts; controls remain semantic DOM.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 35,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/35"
     },
     {
       "id": "EAT-UX03-HF02.09",
@@ -317,8 +335,9 @@
       "acceptance": "15+ original effects, frame metadata, non-flashing reduced-motion alternative, preview.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 36,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/36"
     },
     {
       "id": "EAT-UX03-HF02.10",
@@ -338,8 +357,9 @@
       "acceptance": "Deterministic atlas pack with source mapping, bounds, padding, checksums and memory budget.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 37,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/37"
     },
     {
       "id": "EAT-UX03-HF02.11",
@@ -354,8 +374,9 @@
       "acceptance": "Schema, unique IDs, exact hashes, dimensions, categories, provenance, rights status and fail-closed export rules.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 38,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/38"
     },
     {
       "id": "EAT-UX03-HF02.12",
@@ -370,8 +391,9 @@
       "acceptance": "Browse actual assets/atlas frames, search/filter, status and visual review; counts from registry.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 39,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/39"
     },
     {
       "id": "EAT-UX03-HF03.01",
@@ -386,8 +408,9 @@
       "acceptance": "Scene registry/lifecycle with deterministic enter/exit/cleanup, actual transitions and test coverage.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 40,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40"
     },
     {
       "id": "EAT-UX03-HF03.02",
@@ -402,8 +425,9 @@
       "acceptance": "Typed events, scoped subscriptions, unsubscribe and duplicate listener tests; no learner telemetry.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 41,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/41"
     },
     {
       "id": "EAT-UX03-HF03.03",
@@ -418,8 +442,9 @@
       "acceptance": "Single authoritative shared state contract, immutable transitions, safe reset; no duplicate correctness engine.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 42,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"
     },
     {
       "id": "EAT-UX03-HF03.04",
@@ -435,8 +460,9 @@
       "acceptance": "Base-path-safe local assets, bounded loading, missing-art fallback, manifest validation and retry.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 43,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/43"
     },
     {
       "id": "EAT-UX03-HF03.05",
@@ -452,8 +478,9 @@
       "acceptance": "Interactive four-region scene, native keyboard alternatives, actual visited state and no locks.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 44,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/44"
     },
     {
       "id": "EAT-UX03-HF03.06",
@@ -469,8 +496,9 @@
       "acceptance": "Idle/gesture transitions from real frames, cancellation and reduced-motion tests.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 45,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/45"
     },
     {
       "id": "EAT-UX03-HF03.07",
@@ -485,8 +513,9 @@
       "acceptance": "Bounded camera, safe back/exit, skip, no forced zoom or disorientation.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 46,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/46"
     },
     {
       "id": "EAT-UX03-HF03.08",
@@ -502,8 +531,9 @@
       "acceptance": "Object IDs and hit zones synchronized with DOM and canonical engine; actual pointer/keyboard tests.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 47,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/47"
     },
     {
       "id": "EAT-UX03-HF03.09",
@@ -519,8 +549,9 @@
       "acceptance": "Background, foreground, character and object depth/occlusion, consistent coordinates.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 48,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/48"
     },
     {
       "id": "EAT-UX03-HF03.10",
@@ -535,8 +566,9 @@
       "acceptance": "Optional subtle parallax, disable with reduced-motion, no hotspot drift.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 49,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/49"
     },
     {
       "id": "EAT-UX03-HF03.11",
@@ -552,8 +584,9 @@
       "acceptance": "Bounded reusable effects, no rapid flashes, cleanup and reduced-motion tests.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 50,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/50"
     },
     {
       "id": "EAT-UX03-HF03.12",
@@ -568,8 +601,9 @@
       "acceptance": "Opt-in audio and local Vietnamese voice; stop on exit; no network TTS, accessible captions.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 51,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/51"
     },
     {
       "id": "EAT-UX03-HF03.13",
@@ -586,8 +620,9 @@
       "acceptance": "16:9 and portrait layout, >=44px input, no crop/overflow at 320/390/768/1440; accessible alternative.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 52,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/52"
     },
     {
       "id": "EAT-UX03-HF03.14",
@@ -607,8 +642,9 @@
       "acceptance": "Measure repeated mount/unmount, frame time and asset sizes; prove no leaked scene/audio/listeners.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 53,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/53"
     },
     {
       "id": "EAT-UX03-HF04.01",
@@ -625,8 +661,9 @@
       "acceptance": "Engine-backed branching neutral story, actual choices and feedback, advance/back/exit with replay.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 54,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/54"
     },
     {
       "id": "EAT-UX03-HF04.02",
@@ -643,8 +680,9 @@
       "acceptance": "Actual sprite selection synced with canonical validation, keyboard alternative, retry.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 55,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/55"
     },
     {
       "id": "EAT-UX03-HF04.03",
@@ -660,8 +698,9 @@
       "acceptance": "Actual drag and tap pairing, accessible selects, engine validation and feedback.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 56,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/56"
     },
     {
       "id": "EAT-UX03-HF04.04",
@@ -677,8 +716,9 @@
       "acceptance": "Actual ordering, keyboard moves and neutral narrative order; no unreviewed emergency sequence.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 57,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/57"
     },
     {
       "id": "EAT-UX03-HF04.05",
@@ -695,8 +735,9 @@
       "acceptance": "Fictional graph with ordered checkpoints, invalid path rejection, backtrack; not real directions.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 58,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/58"
     },
     {
       "id": "EAT-UX03-HF04.06",
@@ -712,8 +753,9 @@
       "acceptance": "Actual reveal/recall, no timing pressure, correctness via shared engine.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 59,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/59"
     },
     {
       "id": "EAT-UX03-HF04.07",
@@ -733,8 +775,9 @@
       "acceptance": "Age-specific short prompts, direct manipulation, larger controls and voice/text; six games tested.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 60,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/60"
     },
     {
       "id": "EAT-UX03-HF04.08",
@@ -754,8 +797,9 @@
       "acceptance": "Distinct exploration/matching/sequence complexity and explanation; six games tested.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 61,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/61"
     },
     {
       "id": "EAT-UX03-HF04.09",
@@ -775,8 +819,9 @@
       "acceptance": "Distinct reasoning tasks and calmer presentation; no punitive assessment.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 62,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/62"
     },
     {
       "id": "EAT-UX03-HF04.10",
@@ -797,8 +842,9 @@
       "acceptance": "Nonjudgmental feedback, replay, reduced motion and no fake competence badges.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 63,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/63"
     },
     {
       "id": "EAT-UX03-HF04.11",
@@ -815,8 +861,9 @@
       "acceptance": "Optional skip/replay tutorial with neutral scenarios, accessible instructions and no blockers.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 64,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/64"
     },
     {
       "id": "EAT-UX03-HF04.12",
@@ -835,8 +882,9 @@
       "acceptance": "Every adapter keyboard/touch, screen reader semantics, focus and reduced-motion proof.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 65,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/65"
     },
     {
       "id": "EAT-UX03-HF05.01",
@@ -852,8 +900,9 @@
       "acceptance": "Actual choice, accessible identity list and reset; no required personal info.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 66,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/66"
     },
     {
       "id": "EAT-UX03-HF05.02",
@@ -869,8 +918,9 @@
       "acceptance": "Optional visual customization from approved assets, no purchase/random loot; predictable state.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 67,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/67"
     },
     {
       "id": "EAT-UX03-HF05.03",
@@ -887,8 +937,9 @@
       "acceptance": "Typed speaker/line IDs, branching dialogue, skip/replay and local voice lifecycle.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 68,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/68"
     },
     {
       "id": "EAT-UX03-HF05.04",
@@ -904,8 +955,9 @@
       "acceptance": "Neutral narrative with stateful choices and actual shared-engine validation.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 69,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/69"
     },
     {
       "id": "EAT-UX03-HF05.05",
@@ -921,8 +973,9 @@
       "acceptance": "Mission registry with explicit neutral/reviewed status; no mandatory sequence or safety locks.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 70,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/70"
     },
     {
       "id": "EAT-UX03-HF05.06",
@@ -938,8 +991,9 @@
       "acceptance": "Record real exploration IDs idempotently; never imply safety competence.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 71,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/71"
     },
     {
       "id": "EAT-UX03-HF05.07",
@@ -954,8 +1008,9 @@
       "acceptance": "Actual collected stickers only, accessible album with no random rewards or pressure.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 72,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/72"
     },
     {
       "id": "EAT-UX03-HF05.08",
@@ -971,8 +1026,9 @@
       "acceptance": "Real session events and scene notes, no invented results, view/reset controls.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 73,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/73"
     },
     {
       "id": "EAT-UX03-HF05.09",
@@ -987,8 +1043,9 @@
       "acceptance": "Optional noncompetitive participation acknowledgments; no streaks, ranking or false certification.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 74,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/74"
     },
     {
       "id": "EAT-UX03-HF05.10",
@@ -1005,8 +1062,9 @@
       "acceptance": "Minimal device-local schema, exact published revision IDs, separate preview data, explicit reset and migration tests.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 75,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/75"
     },
     {
       "id": "EAT-UX03-HF06.01",
@@ -1019,8 +1077,9 @@
       "acceptance": "Read all 60 draft IDs only in isolated adult review output; hash-bound evidence; prove not in public build.",
       "externalGate": false,
       "status": "READY",
-      "issue": null,
-      "evidence": []
+      "issue": 76,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76"
     },
     {
       "id": "EAT-UX03-HF06.02",
@@ -1036,8 +1095,9 @@
       "acceptance": "Schema-driven draft authoring, validation, revision and reviewer workflow; no automatic publication.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 77,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/77"
     },
     {
       "id": "EAT-UX03-HF06.03",
@@ -1053,8 +1113,9 @@
       "acceptance": "Stable dialogue IDs, Vietnamese text/transcript and bounded branching validation.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 78,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/78"
     },
     {
       "id": "EAT-UX03-HF06.04",
@@ -1069,8 +1130,9 @@
       "acceptance": "Versioned transcripts and optional local voice; recordings require consent/rights review.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 79,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/79"
     },
     {
       "id": "EAT-UX03-HF06.05",
@@ -1086,8 +1148,9 @@
       "acceptance": "Explicit asset IDs with rights/status, missing IDs rejected, draft references isolated.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 80,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/80"
     },
     {
       "id": "EAT-UX03-HF06.06",
@@ -1104,8 +1167,9 @@
       "acceptance": "Private/local adult review per draft, evidence/source mapping, no public access or draft promotion.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 81,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/81"
     },
     {
       "id": "EAT-UX03-HF06.07",
@@ -1120,8 +1184,9 @@
       "acceptance": "Independent qualified reviewers approve exact revisions and verified sources; actual human evidence required.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 82,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/82"
     },
     {
       "id": "EAT-UX03-HF06.08",
@@ -1136,8 +1201,9 @@
       "acceptance": "Independent pedagogical/safeguarding assessment and consent-based supervised pilot, no fabricated results.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 83,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/83"
     },
     {
       "id": "EAT-UX03-HF07.01",
@@ -1154,8 +1220,9 @@
       "acceptance": "Exact SHA lint/typecheck/unit/build, six adapters, 15 routes/screens, existing HF02 regression and CI evidence.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 84,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/84"
     },
     {
       "id": "EAT-UX03-HF07.02",
@@ -1172,8 +1239,9 @@
       "acceptance": "Actual screenshots of all 15 + six gameplay states at target viewports; comparison and defect closure.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 85,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/85"
     },
     {
       "id": "EAT-UX03-HF07.03",
@@ -1188,8 +1256,9 @@
       "acceptance": "320/390/768/1440 and landscape browser matrix; touch geometry, no overflow, keyboard.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 86,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/86"
     },
     {
       "id": "EAT-UX03-HF07.04",
@@ -1204,8 +1273,9 @@
       "acceptance": "Real device evidence including Safari/iOS and Android; no emulator represented as physical test.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 87,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/87"
     },
     {
       "id": "EAT-UX03-HF07.05",
@@ -1221,8 +1291,9 @@
       "acceptance": "Manual keyboard/screen reader, contrast, focus, motion and age usability; document limitations.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 88,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/88"
     },
     {
       "id": "EAT-UX03-HF07.06",
@@ -1238,8 +1309,9 @@
       "acceptance": "Exact artifact budgets, loading/scene transitions, bounded memory and frame timing on named devices.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 89,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/89"
     },
     {
       "id": "EAT-UX03-HF07.07",
@@ -1255,8 +1327,9 @@
       "acceptance": "Approved-only pack hash/expiry/revocation, opt-in caching, offline behavior and no draft leakage.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 90,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/90"
     },
     {
       "id": "EAT-UX03-HF07.08",
@@ -1271,8 +1344,9 @@
       "acceptance": "Independent rights reviewer verifies each runtime asset and source provenance; no invented license.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 91,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/91"
     },
     {
       "id": "EAT-UX03-HF07.09",
@@ -1290,8 +1364,9 @@
       "acceptance": "Actual native 15-screen, six-game and asset showcase; precise real counts and preview warning.",
       "externalGate": false,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 92,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/92"
     },
     {
       "id": "EAT-UX03-HF07.10",
@@ -1314,8 +1389,16 @@
       "acceptance": "Owner-authorized exact artifact, backup, fast-forward and live hash/HTTP smoke. Adult technical preview only. Child release needs separate educational/pilot/license approval.",
       "externalGate": true,
       "status": "WAITING_DEPENDENCY",
-      "issue": null,
-      "evidence": []
+      "issue": 93,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/93"
     }
-  ]
+  ],
+  "issueReconciliation": {
+    "verifiedOpen": 76,
+    "uniqueTaskIds": 76,
+    "dependencyGraph": "acyclic",
+    "actualAgentSessions": 0,
+    "verifiedCompleted": 0
+  }
 }

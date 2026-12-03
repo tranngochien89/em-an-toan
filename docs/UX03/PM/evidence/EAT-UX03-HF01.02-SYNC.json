@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.02-SYNC",
+  "status": "EXTRACTED_CONTENT_VERIFIED_ZIP_CONTAINER_UNVERIFIED",
+  "executionDate": "2026-12-03",
+  "expectedZip": {
+    "path": "C:\\project\\ai\\input\\em-an-toan\\EAT-UX03-HF01.02-15-Mockups.zip",
+    "bytes": 21838369,
+    "sha256": "54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876",
+    "available": false,
+    "verification": "Not possible: user provided the extracted folder, not the ZIP container."
+  },
+  "extractedFolder": "C:/project/ai/input/EAT-UX03-HF01.02-15-Mockups",
+  "inventory": {
+    "fileCount": 48,
+    "symlinkCount": 0,
+    "unexpectedPaths": [],
+    "manifestCount": 15,
+    "screenPngCount": 15,
+    "webpCount": 9,
+    "allExpectedPathsPresent": true
+  },
+  "manifest": {
+    "semanticEqualToCommittedManifest": true,
+    "screenEntries": 15,
+    "assetEntries": 9
+  },
+  "screens": [
+    {
+      "path": "screens/01-welcome.png",
+      "bytes": 2121168,
+      "sha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/02-companion.png",
+      "bytes": 1497254,
+      "sha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/03-grade.png",
+      "bytes": 1598537,
+      "sha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/04-world-map.png",
+      "bytes": 2279202,
+      "sha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/05-riverside.png",
+      "bytes": 1519881,
+      "sha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/06-home.png",
+      "bytes": 1116761,
+      "sha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/07-neighborhood.png",
+      "bytes": 1530225,
+      "sha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/08-school.png",
+      "bytes": 1488826,
+      "sha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/09-dialogue.png",
+      "bytes": 1465046,
+      "sha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/10-discovery.png",
+      "bytes": 1428893,
+      "sha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/11-mini-games.png",
+      "bytes": 546953,
+      "sha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/12-route.png",
+      "bytes": 1198520,
+      "sha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/13-collection.png",
+      "bytes": 751223,
+      "sha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/14-journal.png",
+      "bytes": 597476,
+      "sha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    },
+    {
+      "path": "screens/15-adult.png",
+      "bytes": 388489,
+      "sha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/an.webp",
+      "bytes": 89050,
+      "sha256": "2d81edac1ec4e1bc99c18cd9910514cafa40c6632e7e72912664eccfdced0193",
+      "dimensions": [
+        297,
+        700
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728",
+      "previousRepoMatched": false
+    },
+    {
+      "path": "assets/home.webp",
+      "bytes": 44754,
+      "sha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "dimensions": [
+        800,
+        540
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "previousRepoMatched": true
+    },
+    {
+      "path": "assets/linh.webp",
+      "bytes": 76810,
+      "sha256": "cd5fb51e5dabc244809f4e5e7537b3cfc326cf0c0aa1e5c779c21c9e09086d0f",
+      "dimensions": [
+        234,
+        700
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5",
+      "previousRepoMatched": false
+    },
+    {
+      "path": "assets/minh.webp",
+      "bytes": 81060,
+      "sha256": "35086b2e82639ab862a24256be8f29d86e8d328d5b90882b55c839fbee625d98",
+      "dimensions": [
+        294,
+        700
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971",
+      "previousRepoMatched": false
+    },
+    {
+      "path": "assets/neighborhood.webp",
+      "bytes": 90546,
+      "sha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "dimensions": [
+        800,
+        540
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "previousRepoMatched": true
+    },
+    {
+      "path": "assets/park.webp",
+      "bytes": 85376,
+      "sha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "dimensions": [
+        800,
+        540
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "previousRepoMatched": true
+    },
+    {
+      "path": "assets/school.webp",
+      "bytes": 81564,
+      "sha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "dimensions": [
+        800,
+        540
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "previousRepoMatched": true
+    },
+    {
+      "path": "assets/star.webp",
+      "bytes": 76112,
+      "sha256": "69ef4e00847a17ae22ca20ca6963ffecf727fb9903fe9ae5671c5e87fa4c5f74",
+      "dimensions": [
+        430,
+        479
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394",
+      "previousRepoMatched": false
+    },
+    {
+      "path": "assets/world-map.webp",
+      "bytes": 585996,
+      "sha256": "84a0ba962ac48d0283769c6f54e44593ecc743e35196b37c19ef4d6af8ed69e9",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "manifestMatch": true,
+      "previousRepoSha256": "b7aaaf84c690184924ead582664a4520c4b1e2e7cfc46b39a3b7c2df73ab0c32",
+      "previousRepoMatched": false
+    }
+  ],
+  "contactAndMetadata": [
+    {
+      "path": "screens.json",
+      "bytes": 2072,
+      "sha256": "b7c56177546d678d11f6cfbfa0155a514e5e85996e99732397dc1040b3e97cb7",
+      "dimensions": null
+    },
+    {
+      "path": "contact-1.jpg",
+      "bytes": 441165,
+      "sha256": "2b0caf4e9909906a4547f32600e00b7d661012c034db82dd5cf21f67b0b32981",
+      "dimensions": [
+        1200,
+        1164
+      ]
+    },
+    {
+      "path": "contact-2.jpg",
+      "bytes": 394965,
+      "sha256": "142fe4d0450a6a498b06a1b5eccb7809d7edec7f135b296f370da940c6d40027",
+      "dimensions": [
+        1200,
+        1164
+      ]
+    },
+    {
+      "path": "contact-3.jpg",
+      "bytes": 281807,
+      "sha256": "e8ab3e4122e1a660c8e569fe4f0a8c578469566841eedd3a70ae12612e3c1604",
+      "dimensions": [
+        1200,
+        1164
+      ]
+    }
+  ],
+  "repoSourceComparison": {
+    "comparedExistingFiles": 20,
+    "byte-identicalCount": 16,
+    "line-ending-onlyCount": 4,
+    "content-differentCount": 0,
+    "missingAdded": [
+      "screens.json"
+    ],
+    "files": [
+      {
+        "path": "01-welcome.html",
+        "status": "byte-identical",
+        "extractedSha256": "ec8924383b7f25563b4a83cf8b5f8fdb08f0e666976ca5785f6c70011254ccbb",
+        "repoSha256": "ec8924383b7f25563b4a83cf8b5f8fdb08f0e666976ca5785f6c70011254ccbb",
+        "extractedBytes": 1886,
+        "repoBytes": 1886
+      },
+      {
+        "path": "02-companion.html",
+        "status": "byte-identical",
+        "extractedSha256": "74f59f04c10e48a5942b3f8eb6812d1fb2cb77efe096aa166d50399c6432711c",
+        "repoSha256": "74f59f04c10e48a5942b3f8eb6812d1fb2cb77efe096aa166d50399c6432711c",
+        "extractedBytes": 2556,
+        "repoBytes": 2556
+      },
+      {
+        "path": "03-grade.html",
+        "status": "byte-identical",
+        "extractedSha256": "9d46428f00d06fcda9339225a01df8ffc9fc34e04fc87a4bf772826c4e0b8bc2",
+        "repoSha256": "9d46428f00d06fcda9339225a01df8ffc9fc34e04fc87a4bf772826c4e0b8bc2",
+        "extractedBytes": 2689,
+        "repoBytes": 2689
+      },
+      {
+        "path": "04-world-map.html",
+        "status": "byte-identical",
+        "extractedSha256": "7b89c85b49955188b68894ce51905a4b2b18a6687e12fe5618d8899dac16e5bb",
+        "repoSha256": "7b89c85b49955188b68894ce51905a4b2b18a6687e12fe5618d8899dac16e5bb",
+        "extractedBytes": 3427,
+        "repoBytes": 3427
+      },
+      {
+        "path": "05-riverside.html",
+        "status": "byte-identical",
+        "extractedSha256": "0cbe312bf5bbc73a0a92fc2b9bca9f566a623e70b00775eb5a6a3ae4b34a715e",
+        "repoSha256": "0cbe312bf5bbc73a0a92fc2b9bca9f566a623e70b00775eb5a6a3ae4b34a715e",
+        "extractedBytes": 2826,
+        "repoBytes": 2826
+      },
+      {
+        "path": "06-home.html",
+        "status": "byte-identical",
+        "extractedSha256": "c2230ca6a26d2ea90cd1328bb18f7d93289fd325741b42a611728d13ffc15610",
+        "repoSha256": "c2230ca6a26d2ea90cd1328bb18f7d93289fd325741b42a611728d13ffc15610",
+        "extractedBytes": 3825,
+        "repoBytes": 3825
+      },
+      {
+        "path": "07-neighborhood.html",
+        "status": "byte-identical",
+        "extractedSha256": "7a6c6fa2906e12923074fc2e00107c4ac7cf59ed48c3a5bfa1d2df9d455feb71",
+        "repoSha256": "7a6c6fa2906e12923074fc2e00107c4ac7cf59ed48c3a5bfa1d2df9d455feb71",
+        "extractedBytes": 2850,
+        "repoBytes": 2850
+      },
+      {
+        "path": "08-school.html",
+        "status": "byte-identical",
+        "extractedSha256": "697b657b9207f4625367b5fe7f16add42dcc419d102c5a7c2438a69a3c1d4f3d",
+        "repoSha256": "697b657b9207f4625367b5fe7f16add42dcc419d102c5a7c2438a69a3c1d4f3d",
+        "extractedBytes": 2860,
+        "repoBytes": 2860
+      },
+      {
+        "path": "09-dialogue.html",
+        "status": "byte-identical",
+        "extractedSha256": "ac97d707a8438f7661846f293a3299395116d405bf8c1809ba9469a88afe8705",
+        "repoSha256": "ac97d707a8438f7661846f293a3299395116d405bf8c1809ba9469a88afe8705",
+        "extractedBytes": 2724,
+        "repoBytes": 2724
+      },
+      {
+        "path": "10-discovery.html",
+        "status": "byte-identical",
+        "extractedSha256": "9a9c331f2a44a2598015e18c80b295e09a4ad7ff190bd51c8ab835d0648fa6fc",
+        "repoSha256": "9a9c331f2a44a2598015e18c80b295e09a4ad7ff190bd51c8ab835d0648fa6fc",
+        "extractedBytes": 4684,
+        "repoBytes": 4684
+      },
+      {
+        "path": "11-mini-games.html",
+        "status": "byte-identical",
+        "extractedSha256": "69bec4b229697267187cf0626b12290ea9c06bdda724798f37427e1ac44a81e0",
+        "repoSha256": "69bec4b229697267187cf0626b12290ea9c06bdda724798f37427e1ac44a81e0",
+        "extractedBytes": 6047,
+        "repoBytes": 6047
+      },
+      {
+        "path": "12-route.html",
+        "status": "byte-identical",
+        "extractedSha256": "461745467ab2da9280af08294b71b9ff762a406725f1a37dc90fc6cae0ae1c30",
+        "repoSha256": "461745467ab2da9280af08294b71b9ff762a406725f1a37dc90fc6cae0ae1c30",
+        "extractedBytes": 4618,
+        "repoBytes": 4618
+      },
+      {
+        "path": "13-collection.html",
+        "status": "byte-identical",
+        "extractedSha256": "33bd0bcbb26cf1411cc28be9e74e5d0871c7232e6741b419e59f9cd72ecd44fe",
+        "repoSha256": "33bd0bcbb26cf1411cc28be9e74e5d0871c7232e6741b419e59f9cd72ecd44fe",
+        "extractedBytes": 4522,
+        "repoBytes": 4522
+      },
+      {
+        "path": "14-journal.html",
+        "status": "byte-identical",
+        "extractedSha256": "e864e977c9142b32ae5a610c59c83cb74278253c9d7527fcc918de7a672e2911",
+        "repoSha256": "e864e977c9142b32ae5a610c59c83cb74278253c9d7527fcc918de7a672e2911",
+        "extractedBytes": 4156,
+        "repoBytes": 4156
+      },
+      {
+        "path": "15-adult.html",
+        "status": "byte-identical",
+        "extractedSha256": "d26fd03b7d7cd8dfb5395c5b3149fb41511ada4c9f8b3d1f46046e29dd9b0960",
+        "repoSha256": "d26fd03b7d7cd8dfb5395c5b3149fb41511ada4c9f8b3d1f46046e29dd9b0960",
+        "extractedBytes": 3068,
+        "repoBytes": 3068
+      },
+      {
+        "path": "design.css",
+        "status": "line-ending-only",
+        "extractedSha256": "63afcca10df2de3eafa40c22b39c407ec8733982413976c7e4b420f227324a70",
+        "repoSha256": "1d2eefef0455628e97d8a5f4504db55186499f9ca18fe6219e8878d13eb10b68",
+        "extractedBytes": 18549,
+        "repoBytes": 18553
+      },
+      {
+        "path": "index.html",
+        "status": "byte-identical",
+        "extractedSha256": "8781a542b5ac4fe993bd0ce1abf64416c3a59ab92bc8ace2e7eb64fb194be5c2",
+        "repoSha256": "8781a542b5ac4fe993bd0ce1abf64416c3a59ab92bc8ace2e7eb64fb194be5c2",
+        "extractedBytes": 4852,
+        "repoBytes": 4852
+      },
+      {
+        "path": "README.md",
+        "status": "line-ending-only",
+        "extractedSha256": "874abddd5c3fb5afe5c9bb2033e762af4c337360c87134ef300c88ec3b21a2f1",
+        "repoSha256": "718681274c26e09e77c3db80961a67107406aed8126be1f998d8a306246c172c",
+        "extractedBytes": 2320,
+        "repoBytes": 2340
+      },
+      {
+        "path": "render-check.json",
+        "status": "line-ending-only",
+        "extractedSha256": "3db680d869962ec232cf907bdf0f3eef934dc1973a9636108087194011bc6645",
+        "repoSha256": "54d2cd99ebc346d7b5bc7d5ebd65cbd2549b5a0d7e4c7d5b9e78866dc7c6d2e2",
+        "extractedBytes": 2483,
+        "repoBytes": 2629
+      },
+      {
+        "path": "MANIFEST.json",
+        "status": "line-ending-only",
+        "extractedSha256": "5904902e1da01b95f96c5f395563d6427af86535e046498676feea3b6af31f40",
+        "repoSha256": "b3c39d4301dda9a8424f3e68372387fbf64964e25ed3657f2b9518922ba150b8",
+        "extractedBytes": 8200,
+        "repoBytes": 8441
+      }
+    ]
+  },
+  "sync": {
+    "target": "docs/UX03/design-review/HF01.02",
+    "pngAdded": 15,
+    "webpFinalExact": 9,
+    "webpReplaced": [
+      {
+        "path": "assets/an.webp",
+        "previousSha256": "26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728",
+        "newSha256": "2d81edac1ec4e1bc99c18cd9910514cafa40c6632e7e72912664eccfdced0193"
+      },
+      {
+        "path": "assets/linh.webp",
+        "previousSha256": "8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5",
+        "newSha256": "cd5fb51e5dabc244809f4e5e7537b3cfc326cf0c0aa1e5c779c21c9e09086d0f"
+      },
+      {
+        "path": "assets/minh.webp",
+        "previousSha256": "24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971",
+        "newSha256": "35086b2e82639ab862a24256be8f29d86e8d328d5b90882b55c839fbee625d98"
+      },
+      {
+        "path": "assets/star.webp",
+        "previousSha256": "16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394",
+        "newSha256": "69ef4e00847a17ae22ca20ca6963ffecf727fb9903fe9ae5671c5e87fa4c5f74"
+      },
+      {
+        "path": "assets/world-map.webp",
+        "previousSha256": "b7aaaf84c690184924ead582664a4520c4b1e2e7cfc46b39a3b7c2df73ab0c32",
+        "newSha256": "84a0ba962ac48d0283769c6f54e44593ecc743e35196b37c19ef4d6af8ed69e9"
+      }
+    ],
+    "webpAlreadyExact": [
+      "assets/home.webp",
+      "assets/neighborhood.webp",
+      "assets/park.webp",
+      "assets/school.webp"
+    ],
+    "contactSheetsAdded": 3,
+    "metadataAdded": [
+      "screens.json"
+    ],
+    "runtimeOrPublicAssetsChanged": false
+  },
+  "visualReview": {
+    "nativeResolution": "1440x810",
+    "screensOpened": 15,
+    "allWebpLoadedInArtboardHtml": true,
+    "artboardPages": "15/15 local file:// HTML pages opened in Chromium",
+    "imgLoadFailures": 0,
+    "externalRequests": 0,
+    "consoleOrPageErrors": 0,
+    "smallClickTargetsBelow44": 0,
+    "minimumObservedClickableTargetCssPx": 48,
+    "observations": [
+      "Vietnamese text and all intended screen headings read clearly at native resolution.",
+      "S04 presents four labeled map places; S10 presents four labeled scene hotspots.",
+      "S06 furniture and S10-S13 object art are clearly illustrative placeholders as disclosed.",
+      "S12 route edges cross in the illustration but route nodes remain distinct; retain as a visual-review note.",
+      "S14 journal uses ruled-paper styling; content remains within its two-page bounds."
+    ],
+    "rightsAndPhase": "Review-only; rights, educational, phase-freeze and independent acceptance remain pending."
+  }
+}

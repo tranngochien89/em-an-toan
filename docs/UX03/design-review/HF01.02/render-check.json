@@ -1,0 +1,146 @@
+{
+  "browser": "Chromium",
+  "viewport": [
+    1440,
+    810
+  ],
+  "deviceScaleFactor": 1,
+  "errors": [],
+  "screens": [
+    {
+      "id": "UX03-S01",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S02",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S03",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S04",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S05",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S06",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S07",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S08",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S09",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S10",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S11",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S12",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S13",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S14",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    },
+    {
+      "id": "UX03-S15",
+      "dimensions": [
+        1440,
+        810
+      ],
+      "allImgLoaded": true,
+      "buttonBoundsExceptions": []
+    }
+  ]
+}

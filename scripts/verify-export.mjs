@@ -1,4 +1,4 @@
-import {readFile,stat,access} from 'node:fs/promises';
+import {readFile,stat,access,readdir} from 'node:fs/promises';
 import assert from 'node:assert/strict';
 import {resolve,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
@@ -47,6 +47,8 @@ let shellBytes=0;
 for(const f of ['index.html','reader.css','reader.js','pack-core.js','content-sdk.js','sw.js'])shellBytes+=(await stat(new URL('offline/'+f,out))).size;
 assert.ok(shellBytes<=512*1024,'Offline shell budget exceeded');
 for(const p of ['content/authoring','content/drafts','.eat-review','docs/UX02','references'])await assert.rejects(access(new URL(p,out)));
+const reviewName=/(?:^|\/)(?:review-index\.html|REVIEW-REQUESTS\.json|(?:WATER|FIRE|PERSONAL|ROAD)-\d{3}@\d+\.(?:html|runtime-draft\.json|narration-draft\.json))$/i;
+for(const entry of await readdir(out,{recursive:true}))assert.ok(!reviewName.test(entry.replaceAll('\\','/')),'Draft review packet exported: '+entry);
 console.log('Offline pack and draft isolation PASS; initial linked gzip bytes '+initialBytes+'; offline shell bytes '+shellBytes+'; pack bytes '+offlineManifest.bytes+'.');
 
 const artManifest=JSON.parse(await readFile(new URL('../docs/UX02/SCENE-ART-MANIFEST.json',import.meta.url),'utf8'));
@@ -65,3 +67,15 @@ let uxInitial=gzipSync(uxHtml).length;
 for(const ref of uxRefs){const url=new URL(ref,baseUrl);assert.equal(url.origin,origin);assert.ok(url.pathname.startsWith(base+'/'));const path=resolve(root,decodeURIComponent(url.pathname.slice(base.length+1)));assert.ok(path.startsWith(root.endsWith(sep)?root:root+sep));uxInitial+=gzipSync(await readFile(path)).length}
 assert.ok(uxInitial+paintedBytes+characterBytes<=2*1024*1024,'UX02 linked gzip + total image budget exceeded');
 console.log('UX02 character sprites PASS: '+characterBytes+' bytes; full imagery '+(characterBytes+paintedBytes)+' bytes; UX02 linked gzip + image budget '+(uxInitial+paintedBytes+characterBytes)+' bytes.');
+
+const ux3Html=await readFile(new URL('ux03/index.html',out),'utf8');
+const ux3Show=await readFile(new URL('ux03/showcase/index.html',out),'utf8');
+assert.match(ux3Html,/Bản duyệt UX03 dành cho người lớn/);assert.match(ux3Html,/noindex/);assert.match(ux3Show,/Game Asset Library/);assert.match(ux3Show,/noindex/);assert.ok(html.includes(base+'/ux03/'));
+const ux3Registry=JSON.parse(await readFile(new URL('../apps/web/src/lib/ux03-assets.json',import.meta.url),'utf8'));
+assert.equal(ux3Registry.assets.length,9);assert.equal(new Set(ux3Registry.assets.map(a=>a.id)).size,9);assert.equal(ux3Registry.vectorObjects.length,12);
+let ux3ArtBytes=0;
+for(const a of ux3Registry.assets){assert.match(a.path,/^ux0[23]-art\/(?:characters\/)?[a-z-]+\.webp$/);const bytes=await readFile(new URL(a.path,out));assert.equal(bytes.length,a.bytes);assert.equal(createHash('sha256').update(bytes).digest('hex'),a.sha256);assert.equal(a.rightsReview,'pending');ux3ArtBytes+=bytes.length}
+const ux3Refs=[...new Set([...ux3Html.matchAll(/\b(?:src|href)="([^"]+)"/g)].map(m=>m[1]).filter(ref=>ref.includes('/_next/')||ref.endsWith('/manifest.webmanifest')))];let ux3Initial=gzipSync(ux3Html).length;
+for(const ref of ux3Refs){const url=new URL(ref,baseUrl);assert.equal(url.origin,origin);assert.ok(url.pathname.startsWith(base+'/'));const path=resolve(root,decodeURIComponent(url.pathname.slice(base.length+1)));assert.ok(path.startsWith(root.endsWith(sep)?root:root+sep));ux3Initial+=gzipSync(await readFile(path)).length}
+assert.ok(ux3ArtBytes<=700*1024,'UX03 artwork budget exceeded');assert.ok(ux3Initial+ux3ArtBytes<=2*1024*1024,'UX03 initial linked gzip plus all art budget exceeded');await assert.rejects(access(new URL('docs/UX03',out)));
+console.log('UX03 asset registry and boundary PASS: '+ux3Registry.assets.length+' WebP, '+ux3Registry.vectorObjects.length+' SVG object kinds; '+ux3ArtBytes+' bytes artwork; '+(ux3Initial+ux3ArtBytes)+' bytes linked gzip + art.');

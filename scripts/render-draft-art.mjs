@@ -76,11 +76,11 @@ const manifest={version:1,status:"draft",scope:"concept art only; no instruction
 if(write)await mkdir(dir,{recursive:true});
 for(const s of bundle.scenarios){
  const path=new URL(s.id+'.svg',dir),expected=renderDraftArt(s);
- if(write)await writeFile(path,expected);else assert.equal(await readFile(path,'utf8'),expected,'Art drift '+s.id);
+ if(write)await writeFile(path,expected);else assert.equal((await readFile(path,'utf8')).replace(/\r\n/g,'\n'),expected,'Art drift '+s.id);
 }
 const manifestText=JSON.stringify(manifest,null,2)+'\n';
 if(write)await writeFile(new URL('asset-manifest.json',root),manifestText);else{
- assert.equal(await readFile(new URL('asset-manifest.json',root),'utf8'),manifestText);
+ assert.equal((await readFile(new URL('asset-manifest.json',root),'utf8')).replace(/\r\n/g,'\n'),manifestText);
  assert.deepEqual((await readdir(dir)).sort(),bundle.scenarios.map(s=>s.id+'.svg').sort());
 }
 console.log('Draft-only concept art '+(write?'generated':'verified')+': '+bundle.scenarios.length+' scenes. Not approved.');

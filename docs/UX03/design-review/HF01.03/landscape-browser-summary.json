@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.03",
+  "browser": "Chromium via Playwright",
+  "localPreview": {
+    "app": "http://127.0.0.1:3000/ux03/",
+    "showcase": "http://127.0.0.1:3000/ux03/showcase/",
+    "verifiedHttpStatus": 200,
+    "process": "running"
+  },
+  "status": "PASS-runtime-contracts-and-extracted-source-items; zip-container-digest-and-independent-review-pending",
+  "viewports": [
+    [
+      1280,
+      720
+    ],
+    [
+      1366,
+      768
+    ],
+    [
+      1440,
+      810
+    ],
+    [
+      1440,
+      900
+    ],
+    [
+      1920,
+      1080
+    ],
+    [
+      1024,
+      768
+    ],
+    [
+      844,
+      390
+    ],
+    [
+      320,
+      640
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "landscapeContractCases": 105,
+  "portraitRegressionCases": 30,
+  "totalScreenViewportCases": 135,
+  "completed": 135,
+  "horizontalOverflowCases": 0,
+  "controlsBelow44CssPxCases": 0,
+  "blockedCenterOrEdgeHitTestCases": 0,
+  "brokenImageCases": 0,
+  "pageErrors": 0,
+  "minimumObservedTargetCssPx": [
+    48,
+    44
+  ],
+  "screenshots": {
+    "count": 15,
+    "referenceViewport": [
+      1440,
+      810
+    ],
+    "localDirectory": ".eat-review/ux03-layout/screenshots/",
+    "gitIgnored": true
+  },
+  "interactiveCoverage": [
+    "S10: all four runtime regions; four hotspot IDs and coordinates each; DOM hotspot collisions absent at landscape sizes; labeled native list fallback in compact portrait.",
+    "S11: all six existing G01–G06 selectors.",
+    "S12: route missing required checkpoint rejected; backtrack; valid canonical route accepted.",
+    "S13/S14: empty review fixtures and actual one-object current-session journal.",
+    "S15: reset confirmation opened, canceled, and confirmed in isolated runtime flow."
+  ],
+  "limitations": [
+    "Browser emulation is not physical Android/iOS testing.",
+    "The original ZIP container was not provided; its expected byte count and SHA-256 remain unverified although all 24 extracted image items match the committed manifest.",
+    "Independent art, rights, educational and phase review remains pending.",
+    "Screenshot output is local and ignored by Git; bulky artifacts remain private or in CI."
+  ],
+  "sourcePackageReview": {
+    "extractedFolder": "C:\\project\\ai\\input\\EAT-UX03-HF01.02-15-Mockups",
+    "inventoryFiles": 48,
+    "manifestSemanticMatch": true,
+    "verifiedPngs": 15,
+    "verifiedWebps": 9,
+    "nativeSizeImagesOpened": 15,
+    "artboardHtmlPagesLoaded": 15,
+    "imageLoadFailures": 0,
+    "externalRequests": 0,
+    "consoleOrPageErrors": 0,
+    "clickableTargetsBelow44CssPx": 0,
+    "zipContainerHashVerified": false,
+    "evidence": "docs/UX03/PM/evidence/EAT-UX03-HF01.02-SYNC.json"
+  }
+}

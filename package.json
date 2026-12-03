@@ -15,7 +15,7 @@
     "dev": "npm run content:build && npm run dev -w @eat/web",
     "dev:api": "npm run content:build && npm run build -w @eat/api && npm run start -w @eat/api",
     "content:build": "node scripts/build-content.mjs",
-    "test": "node --test tests/core.test.ts tests/release.test.ts tests/runtime-quality.test.ts tests/content-build.test.mjs tests/sw.test.mjs tests/activities.test.ts tests/authoring.test.mjs tests/offline-pack.test.mjs tests/release-preflight.test.mjs tests/route.test.ts tests/rich-content.test.ts tests/runtime-draft.test.mjs tests/ux02-flow.test.ts tests/ux02-scenes.test.ts && npm run authoring:art:check",
+    "test": "node --test tests/core.test.ts tests/release.test.ts tests/runtime-quality.test.ts tests/content-build.test.mjs tests/sw.test.mjs tests/activities.test.ts tests/authoring.test.mjs tests/offline-pack.test.mjs tests/release-preflight.test.mjs tests/route.test.ts tests/rich-content.test.ts tests/runtime-draft.test.mjs tests/ux02-flow.test.ts tests/ux02-scenes.test.ts tests/ux03-model.test.ts tests/ux03-layout.test.ts tests/review-index.test.mjs tests/ux03-queue.test.mjs && npm run authoring:art:check",
     "typecheck": "npm run typecheck -w @eat/content-sdk && npm run typecheck -w @eat/scenario-engine && npm run typecheck -w @eat/game-engine && npm run content:build && npm run typecheck -w @eat/web && npm run typecheck -w @eat/api",
     "build": "npm run content:build && npm run build -w @eat/web && node scripts/prepare-pages.mjs && npm run build -w @eat/api",
     "check": "npm run lint && npm test && npm run typecheck && npm run build && npm run verify:export",
@@ -32,7 +32,8 @@
     "authoring:art:generate": "node scripts/render-draft-art.mjs --write",
     "release:check": "npm run content:build && node scripts/release-preflight.mjs",
     "authoring:review:batch": "node scripts/review-batch.mjs",
-    "authoring:review:check": "node scripts/verify-review-batch.mjs"
+    "authoring:review:check": "node scripts/verify-review-batch.mjs",
+    "ux03:queue": "node scripts/ux03-queue.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",

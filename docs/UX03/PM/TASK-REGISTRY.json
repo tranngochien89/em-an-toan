@@ -1,0 +1,1634 @@
+{
+  "schemaVersion": 2,
+  "project": "EAT-UX03",
+  "masterIssue": 17,
+  "baseline": "de63a6c46b6bb71836d5efa7417735aea2c1d65e",
+  "baselineCI": 47030622260,
+  "previewBaseline": "945a44f6a235e8764a66c02028f7bd75e1688da9",
+  "branch": "feature/ux03-premium",
+  "pr": 16,
+  "dispatchMode": "role-routing-only; independent execution not invoked",
+  "tasks": [
+    {
+      "id": "EAT-UX03-HF01.01",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Visual Audit 15 màn hình hiện tại",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [],
+      "acceptance": "Inspect exact CI visual artifact across screens and viewports; annotate severity, screenshot references and baseline gaps.",
+      "externalGate": false,
+      "status": "PROVISIONAL_PASS",
+      "issue": 18,
+      "evidence": [
+        {
+          "kind": "visual-audit",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+          "baseline": "de63a6c46b6bb71836d5efa7417735aea2c1d65e",
+          "ciRun": 47030622260,
+          "artifact": 15682563720,
+          "sha256": "0b2d64e66d1e811bae27a7f8ab4f15976a6777c15877a8fe0775ddc917c204b7",
+          "screenshotsInspected": 30,
+          "reviewer": "pending"
+        },
+        {
+          "kind": "review-preflight",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+          "candidate": "545c73da6c8a25b24f0f609c41603834c626ba67",
+          "ciRun": 47047195574,
+          "artifact": 15691830296,
+          "sha256": "0a6f0194fbf8365a1441a3735cbcd6939cfcf8f81a92547879c8d930c9d04c32",
+          "metadataOnly": true,
+          "sourceCheck": {
+            "screenIds": [
+              "S01",
+              "S02",
+              "S03",
+              "S04",
+              "S05",
+              "S06",
+              "S07",
+              "S08",
+              "S09",
+              "S10",
+              "S11",
+              "S12",
+              "S13",
+              "S14",
+              "S15"
+            ],
+            "expectedScreenImages": 30,
+            "projects": [
+              "desktop",
+              "mobile"
+            ],
+            "visualSourcePathsChanged": 0,
+            "baselineCompareFiles": 12,
+            "unchangedSpecBlob": "dd9db41817aab0e07d53871a371bfdd0961180b9",
+            "unchangedConfigBlob": "bfe7e3a8739504182c458aca28a1d9389e9b8fb8"
+          },
+          "reviewer": "pending"
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/18",
+      "provisionalAcceptance": {
+        "candidate": "01f716d02e9268c1b2c2401fbb5ebbc0037b6546",
+        "ciRun": 47064172543,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.01.md",
+        "scope": "Original exact baseline artifact: 30 screenshots inspected and documented; later source/metadata reconciliation and documentation HEAD CI PASS. Not a pixel-diff, physical-device test or visual freeze.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
+    },
+    {
+      "id": "EAT-UX03-HF01.02",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Hoàn thiện 15 mockup High-Fidelity độc lập",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.01"
+      ],
+      "acceptance": "15 separately rendered image files with correct Vietnamese, no baked unsafe instructions; reviewer records discrepancies.",
+      "externalGate": false,
+      "status": "PROVISIONAL_PASS",
+      "issue": 19,
+      "evidence": [
+        {
+          "kind": "independent-landscape-artboards",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.02.md",
+          "manifest": "docs/UX03/design-review/HF01.02/MANIFEST.json",
+          "renderCheck": "docs/UX03/design-review/HF01.02/render-check.json",
+          "baseline": "d669c6786901ef5963bee69d6a081f1f5ce3bae3",
+          "screenCount": 15,
+          "viewport": [
+            1440,
+            810
+          ],
+          "archive": "EAT-UX03-HF01.02-15-Mockups.zip",
+          "archiveSha256": "54178f53f2cd068f43f71297ab33d85d33cf06aa5221c23d59fb1c4218e34876",
+          "archiveBytes": 21838369,
+          "sourceTextFilesVerified": 20,
+          "localRenderChecks": "PASS",
+          "reviewer": "pending",
+          "limits": "Static HTML/CSS concepts using inherited art; ZIP delivered in chat, PNGs and five higher-resolution WebPs not committed; exact integration CI pending."
+        },
+        {
+          "kind": "local-sync-and-original-archive-reconciliation",
+          "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+          "ciRun": 47098338248,
+          "ciConclusion": "success",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.02-ORIGINAL-ZIP-VERIFICATION.json",
+          "matchedArchiveFiles": 48,
+          "verifiedPngs": 15,
+          "verifiedWebps": 9,
+          "reviewer": "phase review pending"
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/19",
+      "provisionalAcceptance": {
+        "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+        "ciRun": 47098338248,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.02-ORIGINAL-ZIP-VERIFICATION.json",
+        "scope": "Exact original ZIP 48/48 Git blobs, 15 PNG + 9 WebP, Windows visual inspection; S12 decorative edge crossing noted. Final phase/art/rights pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
+    },
+    {
+      "id": "EAT-UX03-HF01.03",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Thiết kế landscape 16:9",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.01"
+      ],
+      "acceptance": "15 landscape layout contracts; full scene, safe viewport and controls, no overlapping hotspots.",
+      "externalGate": false,
+      "status": "PROVISIONAL_PASS",
+      "issue": 20,
+      "evidence": [
+        {
+          "kind": "landscape-contracts-and-browser-regression",
+          "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+          "ciRun": 47098338248,
+          "ciConclusion": "success",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.03.md",
+          "contracts": "docs/UX03/design-review/HF01.03/landscape-contracts.json",
+          "browserSummary": "docs/UX03/design-review/HF01.03/landscape-browser-summary.json",
+          "cases": 135,
+          "reviewer": "phase review pending"
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/20",
+      "provisionalAcceptance": {
+        "candidate": "5e5966554a632a4567d20b33b68018f68e8758cb",
+        "ciRun": 47098338248,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.03.md",
+        "scope": "15 runtime contracts, 105 landscape + 30 portrait regression cases, exact CI PASS; portrait-specific design, physical devices and phase review pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
+    },
+    {
+      "id": "EAT-UX03-HF01.04",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Thiết kế portrait dành riêng cho mobile",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.03"
+      ],
+      "acceptance": "15 portrait adaptation contracts, 320/390px and touch controls; no forced landscape.",
+      "externalGate": false,
+      "status": "READY",
+      "issue": 21,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21"
+    },
+    {
+      "id": "EAT-UX03-HF01.05",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Chuẩn hóa logo và nhận diện game",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.01"
+      ],
+      "acceptance": "Original scalable logo, usage rules, palette and contrast; no third-party branding.",
+      "externalGate": false,
+      "status": "PROVISIONAL_PASS",
+      "issue": 22,
+      "evidence": [
+        {
+          "kind": "original-vector-brand-candidate",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.05.md",
+          "baseline": "5794252b9e68df0bde74fa82aef2f6fb52733549",
+          "baseCI": 47079396626,
+          "files": [
+            "docs/UX03/design-review/HF01.05/mark.svg",
+            "docs/UX03/design-review/HF01.05/lockup.svg",
+            "docs/UX03/design-review/HF01.05/BRAND-GUIDE.md"
+          ],
+          "localRender": "CairoSVG 2.8.2; both SVGs and four mark sizes inspected",
+          "contrastRatios": [
+            10.61,
+            6.95,
+            5.04,
+            6.62,
+            6.3
+          ],
+          "reviewer": "phase-pending",
+          "candidateCI": "success",
+          "candidate": "5e28d347ec92bbb724a98e7508afb020a8bb6962",
+          "ciRun": 47080748669
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22",
+      "provisionalAcceptance": {
+        "candidate": "5e28d347ec92bbb724a98e7508afb020a8bb6962",
+        "ciRun": 47080748669,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.05.md",
+        "scope": "Original scalable SVG mark and Vietnamese lockup, brand guide, local render/visual inspection and five specified sRGB contrast pairs; exact CI success. No runtime integration, font platform certification, rights approval or phase acceptance.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
+    },
+    {
+      "id": "EAT-UX03-HF01.06",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Game HUD Design",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.03",
+        "EAT-UX03-HF01.05"
+      ],
+      "acceptance": "HUD spec and interactive component states; no score pressure, account or monetization.",
+      "externalGate": false,
+      "status": "READY",
+      "issue": 23,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23"
+    },
+    {
+      "id": "EAT-UX03-HF01.07",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Dialogue & Storytelling UI",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.03",
+        "EAT-UX03-HF01.05"
+      ],
+      "acceptance": "Dialogue, speaker/voice, skip/replay and keyboard alternatives with Vietnamese examples.",
+      "externalGate": false,
+      "status": "READY",
+      "issue": 24,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24"
+    },
+    {
+      "id": "EAT-UX03-HF01.08",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Navigation & Transition Design",
+      "role": "UX",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF01.04",
+        "EAT-UX03-HF01.06"
+      ],
+      "acceptance": "Flow/back/pause/exit and reduced-motion transition contract; preserve user control.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 25,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/25"
+    },
+    {
+      "id": "EAT-UX03-HF01.09",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Design System 40+ components",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.06",
+        "EAT-UX03-HF01.07",
+        "EAT-UX03-HF01.08"
+      ],
+      "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 26,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26"
+    },
+    {
+      "id": "EAT-UX03-HF01.10",
+      "phase": "HF01",
+      "group": "Premium Art & Visual Design",
+      "title": "Visual Design Freeze",
+      "role": "PM",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.02",
+        "EAT-UX03-HF01.04",
+        "EAT-UX03-HF01.09"
+      ],
+      "acceptance": "Owner approves exact references, character/style and UI contracts; actual decision recorded, not self-approved.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 27,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27"
+    },
+    {
+      "id": "EAT-UX03-HF02.01",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Character Bible hoàn chỉnh",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.05"
+      ],
+      "acceptance": "Original character sheets, consistent proportions, age-appropriate representation, palette, poses and provenance.",
+      "externalGate": false,
+      "status": "READY",
+      "issue": 28,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/28"
+    },
+    {
+      "id": "EAT-UX03-HF02.02",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Bộ 8–12 nhân vật",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.01",
+        "EAT-UX03-HF01.10"
+      ],
+      "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 29,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/29"
+    },
+    {
+      "id": "EAT-UX03-HF02.03",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Biểu cảm và tư thế nhân vật",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.02"
+      ],
+      "acceptance": "Per-character expression and pose coverage, consistent silhouettes and safe tone; individual inspection.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 30,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/30"
+    },
+    {
+      "id": "EAT-UX03-HF02.04",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Character Sprite Sheets",
+      "role": "ASSET",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.03"
+      ],
+      "acceptance": "Packed frames with pivot/frame metadata, alpha edges, preview and source mapping; no fake animation claims.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 31,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/31"
+    },
+    {
+      "id": "EAT-UX03-HF02.05",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "12–16 tranh môi trường",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.10"
+      ],
+      "acceptance": "12–16 separate usable background files, no embedded UI/text; local setting and scene geometry reviewed.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 32,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/32"
+    },
+    {
+      "id": "EAT-UX03-HF02.06",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "60+ vật thể tương tác",
+      "role": "ART",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.10"
+      ],
+      "acceptance": "60+ distinct original transparent object sprites with collision/touch anchors, names and provenance.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 33,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/33"
+    },
+    {
+      "id": "EAT-UX03-HF02.07",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "30+ sticker và vật phẩm lưu niệm",
+      "role": "ART",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF02.06"
+      ],
+      "acceptance": "30+ distinct nonrandom collectible illustrations, tied to actual exploration, not achievement pressure.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 34,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/34"
+    },
+    {
+      "id": "EAT-UX03-HF02.08",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "40+ Game UI Assets",
+      "role": "ASSET",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.09",
+        "EAT-UX03-HF01.10"
+      ],
+      "acceptance": "40+ UI assets with state variants, 9-slice or vector contracts; controls remain semantic DOM.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 35,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/35"
+    },
+    {
+      "id": "EAT-UX03-HF02.09",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "15+ Visual Effects",
+      "role": "ART",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF02.04"
+      ],
+      "acceptance": "15+ original effects, frame metadata, non-flashing reduced-motion alternative, preview.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 36,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/36"
+    },
+    {
+      "id": "EAT-UX03-HF02.10",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Texture Atlas & Sprite Packing",
+      "role": "ASSET",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.04",
+        "EAT-UX03-HF02.05",
+        "EAT-UX03-HF02.06",
+        "EAT-UX03-HF02.07",
+        "EAT-UX03-HF02.08",
+        "EAT-UX03-HF02.09"
+      ],
+      "acceptance": "Deterministic atlas pack with source mapping, bounds, padding, checksums and memory budget.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 37,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/37"
+    },
+    {
+      "id": "EAT-UX03-HF02.11",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Asset Registry V2",
+      "role": "ASSET",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.10"
+      ],
+      "acceptance": "Schema, unique IDs, exact hashes, dimensions, categories, provenance, rights status and fail-closed export rules.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 38,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/38"
+    },
+    {
+      "id": "EAT-UX03-HF02.12",
+      "phase": "HF02",
+      "group": "Professional Game Asset Production",
+      "title": "Asset Showcase V2",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.11"
+      ],
+      "acceptance": "Browse actual assets/atlas frames, search/filter, status and visual review; counts from registry.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 39,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/39"
+    },
+    {
+      "id": "EAT-UX03-HF03.01",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Game Scene Manager",
+      "role": "ARCH",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.10"
+      ],
+      "acceptance": "Scene registry/lifecycle with deterministic enter/exit/cleanup, actual transitions and test coverage.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 40,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40"
+    },
+    {
+      "id": "EAT-UX03-HF03.02",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Game EventBus",
+      "role": "ARCH",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.01"
+      ],
+      "acceptance": "Typed events, scoped subscriptions, unsubscribe and duplicate listener tests; no learner telemetry.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 41,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/41"
+    },
+    {
+      "id": "EAT-UX03-HF03.03",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Game State Store",
+      "role": "ARCH",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.02"
+      ],
+      "acceptance": "Single authoritative shared state contract, immutable transitions, safe reset; no duplicate correctness engine.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 42,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"
+    },
+    {
+      "id": "EAT-UX03-HF03.04",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Asset Preloader",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.11",
+        "EAT-UX03-HF03.01"
+      ],
+      "acceptance": "Base-path-safe local assets, bounded loading, missing-art fallback, manifest validation and retry.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 43,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/43"
+    },
+    {
+      "id": "EAT-UX03-HF03.05",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "World Map Engine",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.03",
+        "EAT-UX03-HF03.04"
+      ],
+      "acceptance": "Interactive four-region scene, native keyboard alternatives, actual visited state and no locks.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 44,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/44"
+    },
+    {
+      "id": "EAT-UX03-HF03.06",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Character Animation Controller",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.04",
+        "EAT-UX03-HF03.04"
+      ],
+      "acceptance": "Idle/gesture transitions from real frames, cancellation and reduced-motion tests.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 45,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/45"
+    },
+    {
+      "id": "EAT-UX03-HF03.07",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Camera & Scene Transition",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.05"
+      ],
+      "acceptance": "Bounded camera, safe back/exit, skip, no forced zoom or disorientation.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 46,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/46"
+    },
+    {
+      "id": "EAT-UX03-HF03.08",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Interactive Object Manager",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.03",
+        "EAT-UX03-HF03.04"
+      ],
+      "acceptance": "Object IDs and hit zones synchronized with DOM and canonical engine; actual pointer/keyboard tests.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 47,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/47"
+    },
+    {
+      "id": "EAT-UX03-HF03.09",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Multi-layer Environment",
+      "role": "PHASER",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.05",
+        "EAT-UX03-HF03.04"
+      ],
+      "acceptance": "Background, foreground, character and object depth/occlusion, consistent coordinates.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 48,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/48"
+    },
+    {
+      "id": "EAT-UX03-HF03.10",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Parallax Background",
+      "role": "PHASER",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF03.09"
+      ],
+      "acceptance": "Optional subtle parallax, disable with reduced-motion, no hotspot drift.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 49,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/49"
+    },
+    {
+      "id": "EAT-UX03-HF03.11",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Particle & VFX Engine",
+      "role": "PHASER",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF02.09",
+        "EAT-UX03-HF03.09"
+      ],
+      "acceptance": "Bounded reusable effects, no rapid flashes, cleanup and reduced-motion tests.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 50,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/50"
+    },
+    {
+      "id": "EAT-UX03-HF03.12",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Audio Manager",
+      "role": "PHASER",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF03.02"
+      ],
+      "acceptance": "Opt-in audio and local Vietnamese voice; stop on exit; no network TTS, accessible captions.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 51,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/51"
+    },
+    {
+      "id": "EAT-UX03-HF03.13",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Responsive Game Viewport",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.05",
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.09"
+      ],
+      "acceptance": "16:9 and portrait layout, >=44px input, no crop/overflow at 320/390/768/1440; accessible alternative.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 52,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/52"
+    },
+    {
+      "id": "EAT-UX03-HF03.14",
+      "phase": "HF03",
+      "group": "Phaser Game Engine",
+      "title": "Memory & Performance Optimization",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.06",
+        "EAT-UX03-HF03.07",
+        "EAT-UX03-HF03.10",
+        "EAT-UX03-HF03.11",
+        "EAT-UX03-HF03.12",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Measure repeated mount/unmount, frame time and asset sizes; prove no leaked scene/audio/listeners.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 53,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/53"
+    },
+    {
+      "id": "EAT-UX03-HF04.01",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G01 — Interactive Story Adventure",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.09",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Engine-backed branching neutral story, actual choices and feedback, advance/back/exit with replay.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 54,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/54"
+    },
+    {
+      "id": "EAT-UX03-HF04.02",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G02 — Hidden Object Discovery",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.09",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Actual sprite selection synced with canonical validation, keyboard alternative, retry.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 55,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/55"
+    },
+    {
+      "id": "EAT-UX03-HF04.03",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G03 — Matching Puzzle",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Actual drag and tap pairing, accessible selects, engine validation and feedback.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 56,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/56"
+    },
+    {
+      "id": "EAT-UX03-HF04.04",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G04 — Sequence Puzzle",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Actual ordering, keyboard moves and neutral narrative order; no unreviewed emergency sequence.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 57,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/57"
+    },
+    {
+      "id": "EAT-UX03-HF04.05",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G05 — Route Exploration",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.05",
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Fictional graph with ordered checkpoints, invalid path rejection, backtrack; not real directions.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 58,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/58"
+    },
+    {
+      "id": "EAT-UX03-HF04.06",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "G06 — Memory & Recall",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.08",
+        "EAT-UX03-HF03.13"
+      ],
+      "acceptance": "Actual reveal/recall, no timing pressure, correctness via shared engine.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 59,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/59"
+    },
+    {
+      "id": "EAT-UX03-HF04.07",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Gameplay cho lớp 1–2",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.01",
+        "EAT-UX03-HF04.02",
+        "EAT-UX03-HF04.03",
+        "EAT-UX03-HF04.04",
+        "EAT-UX03-HF04.05",
+        "EAT-UX03-HF04.06"
+      ],
+      "acceptance": "Age-specific short prompts, direct manipulation, larger controls and voice/text; six games tested.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 60,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/60"
+    },
+    {
+      "id": "EAT-UX03-HF04.08",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Gameplay cho lớp 3–5",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.01",
+        "EAT-UX03-HF04.02",
+        "EAT-UX03-HF04.03",
+        "EAT-UX03-HF04.04",
+        "EAT-UX03-HF04.05",
+        "EAT-UX03-HF04.06"
+      ],
+      "acceptance": "Distinct exploration/matching/sequence complexity and explanation; six games tested.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 61,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/61"
+    },
+    {
+      "id": "EAT-UX03-HF04.09",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Gameplay cho lớp 6–9",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.01",
+        "EAT-UX03-HF04.02",
+        "EAT-UX03-HF04.03",
+        "EAT-UX03-HF04.04",
+        "EAT-UX03-HF04.05",
+        "EAT-UX03-HF04.06"
+      ],
+      "acceptance": "Distinct reasoning tasks and calmer presentation; no punitive assessment.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 62,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/62"
+    },
+    {
+      "id": "EAT-UX03-HF04.10",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Feedback Animation",
+      "role": "PHASER",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF04.01",
+        "EAT-UX03-HF04.02",
+        "EAT-UX03-HF04.03",
+        "EAT-UX03-HF04.04",
+        "EAT-UX03-HF04.05",
+        "EAT-UX03-HF04.06",
+        "EAT-UX03-HF03.11"
+      ],
+      "acceptance": "Nonjudgmental feedback, replay, reduced motion and no fake competence badges.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 63,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/63"
+    },
+    {
+      "id": "EAT-UX03-HF04.11",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Tutorial Engine",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.07",
+        "EAT-UX03-HF04.08",
+        "EAT-UX03-HF04.09"
+      ],
+      "acceptance": "Optional skip/replay tutorial with neutral scenarios, accessible instructions and no blockers.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 64,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/64"
+    },
+    {
+      "id": "EAT-UX03-HF04.12",
+      "phase": "HF04",
+      "group": "Redesign Gameplay",
+      "title": "Gameplay Accessibility",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.07",
+        "EAT-UX03-HF04.08",
+        "EAT-UX03-HF04.09",
+        "EAT-UX03-HF04.10",
+        "EAT-UX03-HF04.11"
+      ],
+      "acceptance": "Every adapter keyboard/touch, screen reader semantics, focus and reduced-motion proof.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 65,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/65"
+    },
+    {
+      "id": "EAT-UX03-HF05.01",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Character Selection",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.02",
+        "EAT-UX03-HF03.03"
+      ],
+      "acceptance": "Actual choice, accessible identity list and reset; no required personal info.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 66,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/66"
+    },
+    {
+      "id": "EAT-UX03-HF05.02",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Character Customization",
+      "role": "GAME",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF05.01",
+        "EAT-UX03-HF02.04"
+      ],
+      "acceptance": "Optional visual customization from approved assets, no purchase/random loot; predictable state.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 67,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/67"
+    },
+    {
+      "id": "EAT-UX03-HF05.03",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "NPC Dialogue System",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.02",
+        "EAT-UX03-HF03.06",
+        "EAT-UX03-HF01.07"
+      ],
+      "acceptance": "Typed speaker/line IDs, branching dialogue, skip/replay and local voice lifecycle.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 68,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/68"
+    },
+    {
+      "id": "EAT-UX03-HF05.04",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Interactive Storytelling",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.03",
+        "EAT-UX03-HF04.01"
+      ],
+      "acceptance": "Neutral narrative with stateful choices and actual shared-engine validation.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 69,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/69"
+    },
+    {
+      "id": "EAT-UX03-HF05.05",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Adventure Mission System",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.04",
+        "EAT-UX03-HF04.12"
+      ],
+      "acceptance": "Mission registry with explicit neutral/reviewed status; no mandatory sequence or safety locks.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 70,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/70"
+    },
+    {
+      "id": "EAT-UX03-HF05.06",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Exploration Collection",
+      "role": "GAME",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.05",
+        "EAT-UX03-HF02.07"
+      ],
+      "acceptance": "Record real exploration IDs idempotently; never imply safety competence.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 71,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/71"
+    },
+    {
+      "id": "EAT-UX03-HF05.07",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Sticker Album",
+      "role": "UX",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF05.06"
+      ],
+      "acceptance": "Actual collected stickers only, accessible album with no random rewards or pressure.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 72,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/72"
+    },
+    {
+      "id": "EAT-UX03-HF05.08",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Adventure Journal V2",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.05",
+        "EAT-UX03-HF05.06"
+      ],
+      "acceptance": "Real session events and scene notes, no invented results, view/reset controls.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 73,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/73"
+    },
+    {
+      "id": "EAT-UX03-HF05.09",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Discovery Milestones",
+      "role": "GAME",
+      "priority": "P1",
+      "dependsOn": [
+        "EAT-UX03-HF05.06"
+      ],
+      "acceptance": "Optional noncompetitive participation acknowledgments; no streaks, ranking or false certification.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 74,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/74"
+    },
+    {
+      "id": "EAT-UX03-HF05.10",
+      "phase": "HF05",
+      "group": "Adventure & Role-playing",
+      "title": "Local Progress Management",
+      "role": "PRIVACY",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.07",
+        "EAT-UX03-HF05.08",
+        "EAT-UX03-HF05.09"
+      ],
+      "acceptance": "Minimal device-local schema, exact published revision IDs, separate preview data, explicit reset and migration tests.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 75,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/75"
+    },
+    {
+      "id": "EAT-UX03-HF06.01",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Tích hợp bộ đọc 60 tình huống dự thảo trong môi trường duyệt riêng",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [],
+      "acceptance": "Read all 60 draft IDs only in isolated adult review output; hash-bound evidence; prove not in public build.",
+      "externalGate": false,
+      "status": "PROVISIONAL_PASS",
+      "issue": 76,
+      "evidence": [
+        {
+          "kind": "local-review-reader-candidate",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF06.01.md",
+          "baseline": "5be1151f32f298ef890b5c9d68d9de7d7c143e39",
+          "ci": 47038618906,
+          "reviewer": "pending",
+          "candidate": "1a3501e4109bb6b558ee39236591d9511a2da55f",
+          "ciConclusion": "success",
+          "reviewPacketFiles": 182,
+          "reviewedDraftIdsByAutomatedVerifier": 60,
+          "publicExportBoundary": "automated PASS",
+          "browserDevPassed": 35,
+          "browserExportPassed": 41,
+          "publicCandidateArtifact": {
+            "id": 15687601685,
+            "digest": "sha256:2a89785498b79384b5cb5ba9156c6052aa42c5fb272e370573f523068891de9a",
+            "bytes": 1266274,
+            "source": "GitHub artifact metadata; not independently downloaded"
+          }
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/76",
+      "provisionalAcceptance": {
+        "candidate": "1a3501e4109bb6b558ee39236591d9511a2da55f",
+        "ciRun": 47038618906,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF06.01.md",
+        "scope": "Exact candidate CI: 60 linked draft IDs, 182 local files, regeneration/hashes and public-export boundary checks PASS. Independent manual reader review pending; no educational approval.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
+    },
+    {
+      "id": "EAT-UX03-HF06.02",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Interactive Scenario Builder",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.01",
+        "EAT-UX03-HF05.05"
+      ],
+      "acceptance": "Schema-driven draft authoring, validation, revision and reviewer workflow; no automatic publication.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 77,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/77"
+    },
+    {
+      "id": "EAT-UX03-HF06.03",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Quản lý hội thoại",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.02",
+        "EAT-UX03-HF05.03"
+      ],
+      "acceptance": "Stable dialogue IDs, Vietnamese text/transcript and bounded branching validation.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 78,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/78"
+    },
+    {
+      "id": "EAT-UX03-HF06.04",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Quản lý lời dẫn tiếng Việt",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.02"
+      ],
+      "acceptance": "Versioned transcripts and optional local voice; recordings require consent/rights review.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 79,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/79"
+    },
+    {
+      "id": "EAT-UX03-HF06.05",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Gắn asset với tình huống",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.11",
+        "EAT-UX03-HF06.02"
+      ],
+      "acceptance": "Explicit asset IDs with rights/status, missing IDs rejected, draft references isolated.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 80,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/80"
+    },
+    {
+      "id": "EAT-UX03-HF06.06",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Content Review Showcase",
+      "role": "CONTENT",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.03",
+        "EAT-UX03-HF06.04",
+        "EAT-UX03-HF06.05"
+      ],
+      "acceptance": "Private/local adult review per draft, evidence/source mapping, no public access or draft promotion.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 81,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/81"
+    },
+    {
+      "id": "EAT-UX03-HF06.07",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Quy trình nghiệm thu chuyên môn",
+      "role": "EDU",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.06"
+      ],
+      "acceptance": "Independent qualified reviewers approve exact revisions and verified sources; actual human evidence required.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 82,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/82"
+    },
+    {
+      "id": "EAT-UX03-HF06.08",
+      "phase": "HF06",
+      "group": "Educational Content Integration",
+      "title": "Kiểm tra độ phù hợp theo độ tuổi",
+      "role": "EDU",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF06.06"
+      ],
+      "acceptance": "Independent pedagogical/safeguarding assessment and consent-based supervised pilot, no fabricated results.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 83,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/83"
+    },
+    {
+      "id": "EAT-UX03-HF07.01",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Full Functional Regression",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.12",
+        "EAT-UX03-HF05.10",
+        "EAT-UX03-HF06.06"
+      ],
+      "acceptance": "Exact SHA lint/typecheck/unit/build, six adapters, 15 routes/screens, existing HF02 regression and CI evidence.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 84,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/84"
+    },
+    {
+      "id": "EAT-UX03-HF07.02",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Full Visual Regression",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF01.10",
+        "EAT-UX03-HF02.12",
+        "EAT-UX03-HF07.01"
+      ],
+      "acceptance": "Actual screenshots of all 15 + six gameplay states at target viewports; comparison and defect closure.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 85,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/85"
+    },
+    {
+      "id": "EAT-UX03-HF07.03",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Mobile / Tablet / Desktop QA",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF07.01"
+      ],
+      "acceptance": "320/390/768/1440 and landscape browser matrix; touch geometry, no overflow, keyboard.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 86,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/86"
+    },
+    {
+      "id": "EAT-UX03-HF07.04",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Android / iOS Device QA",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF07.03"
+      ],
+      "acceptance": "Real device evidence including Safari/iOS and Android; no emulator represented as physical test.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 87,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/87"
+    },
+    {
+      "id": "EAT-UX03-HF07.05",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Accessibility Audit",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF04.12",
+        "EAT-UX03-HF07.03"
+      ],
+      "acceptance": "Manual keyboard/screen reader, contrast, focus, motion and age usability; document limitations.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 88,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/88"
+    },
+    {
+      "id": "EAT-UX03-HF07.06",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Performance Benchmark",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF03.14",
+        "EAT-UX03-HF07.01"
+      ],
+      "acceptance": "Exact artifact budgets, loading/scene transitions, bounded memory and frame timing on named devices.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 89,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/89"
+    },
+    {
+      "id": "EAT-UX03-HF07.07",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Offline & PWA QA",
+      "role": "QA",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF05.10",
+        "EAT-UX03-HF07.01"
+      ],
+      "acceptance": "Approved-only pack hash/expiry/revocation, opt-in caching, offline behavior and no draft leakage.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 90,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/90"
+    },
+    {
+      "id": "EAT-UX03-HF07.08",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Asset Rights Audit",
+      "role": "EDU",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF02.12"
+      ],
+      "acceptance": "Independent rights reviewer verifies each runtime asset and source provenance; no invented license.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 91,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/91"
+    },
+    {
+      "id": "EAT-UX03-HF07.09",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Game Showcase hoàn chỉnh",
+      "role": "UX",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF07.02",
+        "EAT-UX03-HF07.03",
+        "EAT-UX03-HF07.06",
+        "EAT-UX03-HF07.07"
+      ],
+      "acceptance": "Actual native 15-screen, six-game and asset showcase; precise real counts and preview warning.",
+      "externalGate": false,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 92,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/92"
+    },
+    {
+      "id": "EAT-UX03-HF07.10",
+      "phase": "HF07",
+      "group": "Quality Assurance & Release Preview",
+      "title": "Merge & Deployment Preview",
+      "role": "RELEASE",
+      "priority": "P0",
+      "dependsOn": [
+        "EAT-UX03-HF07.01",
+        "EAT-UX03-HF07.02",
+        "EAT-UX03-HF07.03",
+        "EAT-UX03-HF07.04",
+        "EAT-UX03-HF07.05",
+        "EAT-UX03-HF07.06",
+        "EAT-UX03-HF07.07",
+        "EAT-UX03-HF07.08",
+        "EAT-UX03-HF07.09"
+      ],
+      "acceptance": "Owner-authorized exact artifact, backup, fast-forward and live hash/HTTP smoke. Adult technical preview only. Child release needs separate educational/pilot/license approval.",
+      "externalGate": true,
+      "status": "WAITING_DEPENDENCY",
+      "issue": 93,
+      "evidence": [],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/93"
+    }
+  ],
+  "issueReconciliation": {
+    "verifiedOpen": 76,
+    "uniqueTaskIds": 76,
+    "dependencyGraph": "acyclic",
+    "actualAgentSessions": 0,
+    "verifiedCompleted": 0,
+    "provisionalPassed": 5,
+    "phaseReviewsAccepted": 0
+  },
+  "executionPolicy": {
+    "id": "EAT-UX03-PM-HOTFIX",
+    "version": 2,
+    "ownerAuthorizedOn": "2026-12-03",
+    "technicalDependencyStatuses": [
+      "PROVISIONAL_PASS",
+      "VERIFIED"
+    ],
+    "protectedDependencyStatuses": [
+      "VERIFIED"
+    ],
+    "reviewMode": "phase-batch",
+    "publicationAllowed": false,
+    "requireEvidence": true,
+    "notes": "Owner explicitly authorized technical provisional acceptance and phase-batched review. External gates remain unchanged. This is not independent review, content approval, visual freeze or release authorization."
+  },
+  "phaseReviews": {
+    "HF01": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF02": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF03": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF04": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF05": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF06": {
+      "status": "PENDING",
+      "evidence": []
+    },
+    "HF07": {
+      "status": "PENDING",
+      "evidence": []
+    }
+  }
+}

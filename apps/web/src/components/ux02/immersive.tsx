@@ -17,7 +17,7 @@ const routeNodes=[{id:'a',label:'Cổng A',x:13,y:51},{id:'b',label:'Vườn B',
 const kindName=(id:string)=>routeNodes.find(n=>n.id===id)?.label||id;
 type GameKind=keyof typeof gameNames;
 const base=process.env.NEXT_PUBLIC_EAT_BASE_PATH||'';
-function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0];children?:React.ReactNode}){return <div className="ux-stage"><SceneArt kind={kind}/>{children}</div>}
+function Stage({kind,children}:{kind:Parameters<typeof SceneArt>[0]['kind'];children?:React.ReactNode}){return <div className="ux-stage"><SceneArt kind={kind}/>{children}</div>}
 function Guide({children}:{children:React.ReactNode}){return <div className="ux-guide"><StarFriend className="ux-guide-star"/><div>{children}</div></div>}
 function DiscoveryScene({scene,seen,onInspect,onReplay,onJournal}:{scene:SceneDefinition;seen:readonly string[];onInspect:(id:string)=>void;onReplay:()=>void;onJournal:()=>void}){
  const [active,setActive]=useState<string|null>(null);

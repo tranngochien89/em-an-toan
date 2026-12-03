@@ -131,3 +131,5 @@ footer{margin-top:30px;padding-top:12px;border-top:1px solid var(--eat-border);f
 .mission-companion[data-complete=true] .mascot-art{animation:star-celebrate .6s ease-out both}
 @keyframes star-celebrate{0%{transform:scale(1)}45%{transform:scale(1.06)}100%{transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.mission-companion .mascot-art{animation:none!important}}
+
+.ux02-entry{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 16px;border:2px solid #527f61;border-radius:12px;background:#e6efda;color:#264f38;font-weight:750;text-decoration:none}

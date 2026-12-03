@@ -1,92 +1,51 @@
-name: Stage exact UX02 HF01 adult technical preview
+name: Verify live UX02 HF01 preview
 on:
   push:
     branches: ['deploy/eat-ux02-hf01-20261203']
 permissions:
-  contents: write
+  contents: read
   actions: read
-concurrency:
-  group: eat-ux02-hf01-stage
-  cancel-in-progress: false
 jobs:
-  stage:
+  smoke:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 6
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: 'deploy/eat-ux02-hf01-pages-stage'
-          fetch-depth: 1
-      - name: Verify exact accepted CI artifact
+      - name: Confirm exact Pages deployment
+        shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
-        shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "92f59834be2792c1840c4e6a1966f2c02a3f568f"
           for attempt in $(seq 1 36); do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47021895052" > "$RUNNER_TEMP/eat-run.json"
-            test "$(jq -r .head_sha "$RUNNER_TEMP/eat-run.json")" = "d3341be993be87a1d2a3b536fe6c932da88446da"
-            if test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed; then break; fi
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47022483818" > "$RUNNER_TEMP/pages.json"
+            test "$(jq -r .head_sha "$RUNNER_TEMP/pages.json")" = "30141fa7ab30dd83c08d2ef50538cf95edb7975b"
+            if test "$(jq -r .status "$RUNNER_TEMP/pages.json")" = completed; then break; fi
             sleep 5
           done
-          test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed
-          test "$(jq -r .conclusion "$RUNNER_TEMP/eat-run.json")" = success
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47021895052/artifacts" > "$RUNNER_TEMP/eat-artifacts.json"
-          python - <<'PY'
-          import json,os,re
-          from pathlib import Path
-          p=Path(os.environ["RUNNER_TEMP"])
-          items=[a for a in json.loads((p/"eat-artifacts.json").read_text())["artifacts"] if a["name"]=="r03-pages-candidate" and not a["expired"]]
-          assert len(items)==1
-          a=items[0]
-          assert a["workflow_run"]["id"]==47021895052 and a["workflow_run"]["head_sha"]=="d3341be993be87a1d2a3b536fe6c932da88446da"
-          assert re.fullmatch(r"sha256:[a-f0-9]{64}",a["digest"])
-          (p/"eat-id").write_text(str(a["id"]))
-          (p/"eat-digest").write_text(a["digest"].split(":")[1])
-          PY
-          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$(cat "$RUNNER_TEMP/eat-id")/zip" > "$RUNNER_TEMP/eat-preview.zip"
-          echo "$(cat "$RUNNER_TEMP/eat-digest")  $RUNNER_TEMP/eat-preview.zip" | sha256sum --check
-      - name: Validate exact export and stage without publishing
+          test "$(jq -r .status "$RUNNER_TEMP/pages.json")" = completed
+          test "$(jq -r .conclusion "$RUNNER_TEMP/pages.json")" = success
+      - name: Verify public responses and exact hashes
         shell: bash
         run: |
-          set -euo pipefail
-          git rm -r --ignore-unmatch .
           python - <<'PY'
-          import hashlib,json,os,stat,zipfile
-          from pathlib import Path,PurePosixPath
-          expected={
-              "school.webp":"a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
-              "park.webp":"37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
-              "home.webp":"75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
-              "neighborhood.webp":"6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4"}
-          with zipfile.ZipFile(Path(os.environ["RUNNER_TEMP"])/"eat-preview.zip") as z:
-              names=z.namelist()
-              assert 40<=len(names)<=100 and len(set(names))==len(names)
-              for info in z.infolist():
-                  p=PurePosixPath(info.filename)
-                  assert not p.is_absolute() and ".." not in p.parts and "\\" not in info.filename
-                  assert not any(part.startswith(".") for part in p.parts) or p.as_posix()==".nojekyll"
-                  assert not stat.S_ISLNK(info.external_attr >> 16)
-                  assert not any(part in {"content","node_modules","apps","packages","docs","src","references","authoring"} for part in p.parts)
-              assert json.loads(z.read("offline/catalog.json"))=={"schemaVersion":1,"scenarios":[]}
-              m=json.loads(z.read("offline/manifest.json"))
-              assert m["scenarioCount"]==0 and m["sha256"]==hashlib.sha256(z.read("offline/catalog.json")).hexdigest()
-              h=z.read("index.html").decode()
-              ux=z.read("ux02/index.html").decode()
-              assert "noindex" in h and "/em-an-toan/ux02/" in h
-              assert "noindex" in ux and "Bản duyệt UX02 dành cho người lớn" in ux and "/em-an-toan/ux02-art/school.webp" in ux
-              assert ".nojekyll" in names
-              for n,d in expected.items(): assert hashlib.sha256(z.read("ux02-art/"+n)).hexdigest()==d
-              z.extractall(Path.cwd())
-              print("Verified",len(names),"files, exact painted art, empty catalog")
+          import hashlib,json,time,urllib.request
+          root="https://tranngochien89.github.io/em-an-toan/"
+          files=[["","415935e2a93c2edc248af215344ec95fe957eb623ecd8eb312524abcde208f14"],["ux02/","40a8881e01427bda0779090c906c2969543fa259f0926919475032c6c8e695e0"],["offline/catalog.json","94fe372f50f2bc42def7d865ff2b9cb22b83f19784ed0062dec3484d9a21171e"],["offline/manifest.json","cb5ae68e3d6bb54044bc3fb369f06192ea2d710588365e89635dd20221f12946"],["manifest.webmanifest","e470b061b4674389db3a49b3c5874859fca2bbd290562e86e6cd83cf8db28dfd"],["ux02-art/neighborhood.webp","6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4"],["ux02-art/home.webp","75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce"],["ux02-art/park.webp","37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f"],["ux02-art/school.webp","a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d"],["_next/static/chunks/29cootvis0py8.css","df0b8a96579a5f21f4a48642f7a62a5b49f17bd61705fe8e45b18f568300e3ee"],["_next/static/chunks/3e-7jhd_479x8.css","d2d3cd18d3b022e72ca320676e2e506e3448b3ca0496ab0e849d76f50ca84a85"]]
+          for path,expected in files:
+              for attempt in range(5):
+                  try:
+                      req=urllib.request.Request(root+path+"?ux02=d3341be-"+str(attempt),headers={"Cache-Control":"no-cache","User-Agent":"EAT-UX02-preview-smoke/1.0"})
+                      with urllib.request.urlopen(req,timeout=12) as r:
+                          assert r.status==200 and r.url.startswith(root)
+                          data=r.read(3000000)
+                      assert hashlib.sha256(data).hexdigest()==expected, "Live digest mismatch"
+                      if path=="offline/catalog.json":
+                          assert json.loads(data)=={"schemaVersion":1,"scenarios":[]}
+                      if path=="ux02/":
+                          assert "Bản duyệt UX02 dành cho người lớn" in data.decode()
+                      print("HTTP 200 + SHA256 PASS:",path or "/",flush=True)
+                      break
+                  except Exception:
+                      if attempt==4: raise
+                      time.sleep(4)
           PY
-          git -c core.autocrlf=false add -f --all
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "deploy: UX02 HF01 adult technical preview d3341be"
-          git push origin HEAD:refs/heads/deploy/eat-ux02-hf01-pages-stage
-          echo "STAGED_COMMIT=$(git rev-parse HEAD)"
-          echo "STAGED_TREE=$(git rev-parse HEAD^{tree})"
-          echo "ARTIFACT_ID=$(cat "$RUNNER_TEMP/eat-id")"
-          echo "ARTIFACT_SHA256=$(cat "$RUNNER_TEMP/eat-digest")"

@@ -1,10 +1,10 @@
 # UX03 task index — PM-HOTFIX
 
-Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). 76 tasks; 2 provisional, 1 REVIEW (HF01.02), 2 READY, 71 waiting; 0 VERIFIED, 0 independent agent sessions. Seven external gates unchanged. See [execution policy](EXECUTION-POLICY.md).
+Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). 76 tasks; 2 provisional, 2 REVIEW (HF01.02, HF01.05), 1 READY, 71 waiting; 0 VERIFIED, 0 independent agent sessions. Seven external gates unchanged. See [execution policy](EXECUTION-POLICY.md).
 
 | Phase | Scope | Tasks | Issues | Provisional | Verified | Ready |
 |---|---|---:|---|---:|---:|---:|
-| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 1 | 0 | 2 |
+| HF01 | Premium Art & Visual Design | 10 | #18–#27 | 1 | 0 | 1 |
 | HF02 | Professional Game Asset Production | 12 | #28–#39 | 0 | 0 | 0 |
 | HF03 | Phaser Game Engine | 14 | #40–#53 | 0 | 0 | 0 |
 | HF04 | Redesign Gameplay | 12 | #54–#65 | 0 | 0 | 0 |
@@ -18,7 +18,7 @@ Master [#17](https://github.com/tranngochien89/em-an-toan/issues/17). 76 tasks; 
 | EAT-UX03-HF01.02 — Hoàn thiện 15 mockup High-Fidelity độc lập | [#19](https://github.com/tranngochien89/em-an-toan/issues/19) | ART | P0 | REVIEW | #18 | — |
 | EAT-UX03-HF01.03 — Thiết kế landscape 16:9 | [#20](https://github.com/tranngochien89/em-an-toan/issues/20) | UX | P0 | READY | #18 | — |
 | EAT-UX03-HF01.04 — Thiết kế portrait dành riêng cho mobile | [#21](https://github.com/tranngochien89/em-an-toan/issues/21) | UX | P0 | WAITING_DEPENDENCY | #20 | — |
-| EAT-UX03-HF01.05 — Chuẩn hóa logo và nhận diện game | [#22](https://github.com/tranngochien89/em-an-toan/issues/22) | ART | P0 | READY | #18 | — |
+| EAT-UX03-HF01.05 — Chuẩn hóa logo và nhận diện game | [#22](https://github.com/tranngochien89/em-an-toan/issues/22) | ART | P0 | REVIEW | #18 | — |
 | EAT-UX03-HF01.06 — Game HUD Design | [#23](https://github.com/tranngochien89/em-an-toan/issues/23) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
 | EAT-UX03-HF01.07 — Dialogue & Storytelling UI | [#24](https://github.com/tranngochien89/em-an-toan/issues/24) | UX | P0 | WAITING_DEPENDENCY | #20, #22 | — |
 | EAT-UX03-HF01.08 — Navigation & Transition Design | [#25](https://github.com/tranngochien89/em-an-toan/issues/25) | UX | P1 | WAITING_DEPENDENCY | #21, #23 | — |

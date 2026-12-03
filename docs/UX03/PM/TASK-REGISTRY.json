@@ -165,9 +165,31 @@
       ],
       "acceptance": "Original scalable logo, usage rules, palette and contrast; no third-party branding.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 22,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "original-vector-brand-candidate",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01.05.md",
+          "baseline": "5794252b9e68df0bde74fa82aef2f6fb52733549",
+          "baseCI": 47079396626,
+          "files": [
+            "docs/UX03/design-review/HF01.05/mark.svg",
+            "docs/UX03/design-review/HF01.05/lockup.svg",
+            "docs/UX03/design-review/HF01.05/BRAND-GUIDE.md"
+          ],
+          "localRender": "CairoSVG 2.8.2; both SVGs and four mark sizes inspected",
+          "contrastRatios": [
+            10.61,
+            6.95,
+            5.04,
+            6.62,
+            6.3
+          ],
+          "reviewer": "phase-pending",
+          "candidateCI": "pending"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/22"
     },
     {

@@ -23,16 +23,16 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "30141fa7ab30dd83c08d2ef50538cf95edb7975b"
+          test "$(git rev-parse HEAD)" = "06127491a1b40268aa13ebf7f55bc1794997f46e"
           for attempt in $(seq 1 48); do
-            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47024792378" > "$RUNNER_TEMP/eat-run.json"
-            test "$(jq -r .head_sha "$RUNNER_TEMP/eat-run.json")" = "478f273643dbddf233b3e7a96e973d509fb357a6"
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/47025385727" > "$RUNNER_TEMP/eat-run.json"
+            test "$(jq -r .head_sha "$RUNNER_TEMP/eat-run.json")" = "945a44f6a235e8764a66c02028f7bd75e1688da9"
             if test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed; then break; fi
             sleep 5
           done
           test "$(jq -r .status "$RUNNER_TEMP/eat-run.json")" = completed
           test "$(jq -r .conclusion "$RUNNER_TEMP/eat-run.json")" = success
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47024792378/artifacts" > "$RUNNER_TEMP/eat-artifacts.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/47025385727/artifacts" > "$RUNNER_TEMP/eat-artifacts.json"
           python - <<'PY'
           import json,os,re
           from pathlib import Path
@@ -40,7 +40,7 @@ jobs:
           items=[a for a in json.loads((p/"eat-artifacts.json").read_text())["artifacts"] if a["name"]=="r03-pages-candidate" and not a["expired"]]
           assert len(items)==1
           a=items[0]
-          assert a["workflow_run"]["id"]==47024792378 and a["workflow_run"]["head_sha"]=="478f273643dbddf233b3e7a96e973d509fb357a6"
+          assert a["workflow_run"]["id"]==47025385727 and a["workflow_run"]["head_sha"]=="945a44f6a235e8764a66c02028f7bd75e1688da9"
           assert re.fullmatch(r"sha256:[a-f0-9]{64}",a["digest"])
           (p/"eat-id").write_text(str(a["id"]))
           (p/"eat-digest").write_text(a["digest"].split(":")[1])
@@ -80,7 +80,7 @@ jobs:
           git -c core.autocrlf=false add -f --all
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "deploy: UX02 HF02 adult technical preview 478f273"
+          git commit -m "deploy: UX02 HF02 adult technical preview 945a44f"
           git push origin HEAD:refs/heads/deploy/eat-ux02-hf02-pages-stage
           echo "STAGED_COMMIT=$(git rev-parse HEAD)"
           echo "STAGED_TREE=$(git rev-parse HEAD^{tree})"

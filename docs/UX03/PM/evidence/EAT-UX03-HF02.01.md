@@ -4,9 +4,9 @@
 - **Role:** ART · P0
 - **Baseline:** `6b67c0a10df7a62958ceadad9b9c2b4bbe8a3f03` (`feature/ux03-premium`)
 - **Task branch:** `feature/ux03-hf02-01-character-bible`
-- **Candidate:** pending candidate commit and exact CI
-- **CI:** pending exact candidate run
-- **Decision:** `REVIEW` until exact CI and all checks are recorded; phase review remains pending.
+- **Candidate:** `a2b9b76c228d018830e214c3a2609333d62a21ba`
+- **CI:** [run 47226169854 — success](https://github.com/tranngochien89/em-an-toan/actions/runs/47226169854), exact candidate SHA.
+- **Decision:** `PROVISIONAL_PASS` technical-only; phase review remains pending.
 
 ## Delivered evidence
 
@@ -22,6 +22,7 @@
 - `test-character-showcase.mjs`: headless Chromium verifies title/review notice, 4 rendered cards, all 4 SVG loads at 1540×800, descriptive alternatives, no horizontal overflow at 360/390/768/1440 px, and no browser page errors. Result recorded in `evidence/showcase-browser-check.json`.
 - `npm run check`: PASS. Lint, 61/61 unit/regression tests, draft-art validation (60 draft scenes, none approved), workspace typecheck, Next production build, Pages export preparation, API build, and static export verification all completed successfully.
 - The production catalog remained at 0 approved records; export output and runtime routes did not include these review SVGs.
+- Exact CI run 47226169854: `verify`, `mariadb` and `dependency-audit` all SUCCESS on the exact candidate. Development browser regression: 39 passed, 7 expected project/viewport skips. Static export browser regression: 45 passed, 1 expected viewport skip. CI generated adult visual QA artifacts without deployment.
 
 ## Review and limits
 

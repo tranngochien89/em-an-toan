@@ -348,10 +348,33 @@
       ],
       "acceptance": "Original character sheets, consistent proportions, age-appropriate representation, palette, poses and provenance.",
       "externalGate": false,
-      "status": "IN_PROGRESS",
+      "status": "PROVISIONAL_PASS",
       "issue": 28,
-      "evidence": [],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/28"
+      "evidence": [
+        {
+          "ciRun": 47226169854,
+          "assetAssertions": 45,
+          "kind": "original-character-bible-and-visual-validation",
+          "inheritedReferences": 4,
+          "candidate": "a2b9b76c228d018830e214c3a2609333d62a21ba",
+          "originalSheets": 4,
+          "showcaseBrowserChecks": 9,
+          "turnaroundViews": 16,
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF02.01.md",
+          "ciConclusion": "success",
+          "phaseReviewPending": true
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/28",
+      "provisionalAcceptance": {
+        "phaseReviewPending": true,
+        "candidate": "a2b9b76c228d018830e214c3a2609333d62a21ba",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF02.01.md",
+        "ciConclusion": "success",
+        "ciRun": 47226169854,
+        "scope": "Four original SVG turnaround sheets for the named roster, adult review showcase, metadata and provenance; 45 asset assertions; 9 responsive showcase checks; npm run check PASS; exact CI PASS including dev/export browser regressions. Rights, human cultural/child-safety/accessibility review, owner decision and HF02 phase review remain pending.",
+        "decision": "technical-only"
+      }
     },
     {
       "id": "EAT-UX03-HF02.02",

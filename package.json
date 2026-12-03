@@ -31,7 +31,8 @@
     "authoring:art:check": "node scripts/render-draft-art.mjs",
     "authoring:art:generate": "node scripts/render-draft-art.mjs --write",
     "release:check": "npm run content:build && node scripts/release-preflight.mjs",
-    "authoring:review:batch": "node scripts/review-batch.mjs"
+    "authoring:review:batch": "node scripts/review-batch.mjs",
+    "authoring:review:check": "node scripts/verify-review-batch.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",

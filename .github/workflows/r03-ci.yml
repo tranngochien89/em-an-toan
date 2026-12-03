@@ -23,6 +23,8 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run typecheck
+      - name: Generate and verify local review packet (not published)
+        run: npm run authoring:review:batch && npm run authoring:review:check
       - name: Build static Pages candidate and API
         run: npm run build
         env:

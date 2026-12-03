@@ -25,3 +25,5 @@ Status: technical candidate tested; product / child release HOLD. No real child 
 | Release | Exact candidate CI, dependency triage, rights/licensing, P0/P1 zero open, rollback | Owner/maintainer approval; no auto merge/deploy |
 
 Severity: P0 unsafe advice, exposed child data or bypass of release controls: stop/withdraw; P1 serious defects: block release; P2/P3 track. Record case ID, expected/observed, device and exact SHA, no child identifiers or sensitive content in public issues. Automated green CI does not establish education effectiveness, security certification or human approval.
+
+Integration repair: run #47007853892 failed on newly added preflight test (await in a non-async test callback). Fixed in subsequent locked candidate; no previous failure concealed. TypeORM resolution experiment #47007604538 3/3 PASS, audit zero findings. Exact lock hash verified and included; final strict CI pending. Release preflight output is now captured in CI (HOLD remains expected, not a technical failure). See [dependency evidence](../R03/TYPEORM1-UPGRADE-CANDIDATE.md).

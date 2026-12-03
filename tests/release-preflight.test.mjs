@@ -9,7 +9,7 @@ test('empty catalog, draft catalog and pending evidence cannot release',()=>{
   assert.equal(report.status,'HOLD');assert.equal(report.automaticDeployAllowed,false);
  }
 });
-test('metadata never authorizes automatic deployment, even on synthetic complete pointers',()=>{
+test('metadata never authorizes automatic deployment, even on synthetic complete pointers',async()=>{
  const evidence=JSON.parse(await readFile(new URL('../docs/release/RELEASE-EVIDENCE-TEMPLATE.json',import.meta.url),'utf8'));
  for(const k of Object.keys(evidence))if(k.endsWith('Ref'))evidence[k]='SYNTHETIC-TEST-ONLY';
  evidence.status='reviewed';evidence.technicalCommit='a'.repeat(40);

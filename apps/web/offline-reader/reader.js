@@ -1,4 +1,4 @@
-import {parseScenario} from './content-sdk.js';
+import {parseScenario,evaluateRichActivity,richRouteNext} from './content-sdk.js';
 import {validateManifest,verifyPack,sameManifest,MAX_PACK_BYTES} from './pack-core.js';
 const el=id=>document.getElementById(id);
 const KEY='eat-offline-pack-v1',scope=new URL('./',location.href).href,prefix='eat-offline-shell-'+encodeURIComponent(scope)+'-';
@@ -25,20 +25,38 @@ function show(catalog,manifest,lastSeen){
  el('summary').textContent='Gói hợp lệ: '+catalog.scenarios.length+' bài. '+(manifest.excludedCount?'Chưa hỗ trợ ngoại tuyến '+manifest.excludedCount+' bài thuộc cơ chế khác. ':'')+'Hạn đến '+new Date(manifest.expiresAt).toLocaleString('vi-VN');
  for(const s of catalog.scenarios){const b=document.createElement('button');b.textContent=s.title;b.addEventListener('click',()=>{if(!fresh())return;lesson=s;nodeId=s.start;el('player').hidden=false;el('lesson-title').textContent=s.title;renderNode();el('stop').focus()});el('catalog').append(b)}
 }
+function richNode(node,respond){
+ const a=node.activity,container=el('options');let selected=[],order=a.items.map(i=>i.id),pairs={},choice='',path=a.kind==='G05'?[a.start]:[],seen=false,revealed=false;
+ const label=id=>a.items.find(i=>i.id===id)?.label||id;
+ const draw=()=>{
+  container.replaceChildren();
+  const btn=(text,fn,disabled=false,pressed)=>{const b=document.createElement('button');b.textContent=text;b.disabled=disabled;if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));b.addEventListener('click',()=>{if(!fresh())return;fn()});container.append(b);return b};
+  if(a.kind==='G02')for(const i of a.items)btn(i.label,()=>{selected=selected.includes(i.id)?selected.filter(x=>x!==i.id):[...selected,i.id];draw()},false,selected.includes(i.id));
+  if(a.kind==='G03')for(const i of a.items){const l=document.createElement('label');l.textContent=i.label;const s=document.createElement('select');s.setAttribute('aria-label','Ghép '+i.label);const empty=document.createElement('option');empty.value='';empty.textContent='Chọn cặp';s.append(empty);for(const t of a.targets){const o=document.createElement('option');o.value=t.id;o.textContent=t.label;s.append(o)}s.value=pairs[i.id]||'';s.addEventListener('change',()=>{if(fresh())pairs[i.id]=s.value});l.append(s);container.append(l)}
+  if(a.kind==='G04')order.forEach((id,index)=>{const p=document.createElement('p');p.textContent=(index+1)+'. '+label(id);container.append(p);for(const [delta,word] of [[-1,'lên'],[1,'xuống']])btn('Đưa '+label(id)+' '+word,()=>{const target=index+delta;if(target>=0&&target<order.length){[order[index],order[target]]=[order[target],order[index]];draw()}},index+delta<0||index+delta>=order.length)});
+  if(a.kind==='G05'){const p=document.createElement('p');p.textContent='Tuyến: '+path.map(label).join(' → ');container.append(p);for(const id of richRouteNext(a,path))btn(label(id),()=>{path=[...path,id];draw()});btn('Lùi một điểm',()=>{path=path.slice(0,-1);draw()},path.length<2)}
+  if(a.kind==='G06'){btn(revealed?'Úp thẻ':'Lật thẻ',()=>{seen=true;revealed=!revealed;draw()});if(revealed){const p=document.createElement('p');p.textContent=a.reveal;container.append(p)}for(const i of a.items)btn(i.label,()=>{choice=i.id;draw()},!seen||revealed,choice===i.id)}
+  btn('Kiểm tra nhiệm vụ',()=>{const response=a.kind==='G02'?selected:a.kind==='G03'?pairs:a.kind==='G04'?order:a.kind==='G05'?path:choice;const correct=evaluateRichActivity(a,response);respond(node.options.find(o=>o.correct===correct));},a.kind==='G06'&&(!seen||revealed));
+ };
+ draw();
+}
+
 function renderNode(){
  if(!fresh()||!lesson)return;
  const node=lesson.nodes.find(n=>n.id===nodeId);
  if(!node){stop();return}
  el('prompt').textContent=node.prompt;el('options').replaceChildren();el('feedback').textContent='';
- for(const option of node.options){const b=document.createElement('button');b.textContent=option.label;b.addEventListener('click',()=>{
-  if(!fresh()||!lesson)return;
+ function respond(option){
+  if(!option||!fresh()||!lesson)return;
   el('feedback').textContent=option.feedback;
   if(option.correct){
-   for(const child of el('options').children)child.disabled=true;
+   for(const child of el('options').querySelectorAll('button,select'))child.disabled=true;
    if(option.next===null){el('prompt').textContent='Đã hoàn thành bài luyện tập.';return}
    const next=document.createElement('button');next.textContent='Tiếp tục';next.addEventListener('click',()=>{if(!fresh())return;nodeId=option.next;renderNode()});el('options').append(next);next.focus();
   }
- });el('options').append(b)}
+ }
+ if(node.activity){richNode(node,respond);return}
+ for(const option of node.options){const b=document.createElement('button');b.textContent=option.label;b.addEventListener('click',()=>respond(option));el('options').append(b)}
 }
 async function refresh(){
  if(busy)return;

@@ -36,7 +36,7 @@ const {parseScenario}=await import('../packages/content-sdk/src/index.ts');
 const {verifyPack}=await import('../apps/web/offline-reader/pack-core.js');
 const offlineManifest=JSON.parse(await readFile(new URL('offline/manifest.json',out),'utf8'));
 const offline=await verifyPack(await readFile(new URL('offline/catalog.json',out),'utf8'),offlineManifest,parseScenario);
-assert.deepEqual(offline.scenarios,pack.scenarios.filter(s=>s.gameKind==='G01'));
+assert.deepEqual(offline.scenarios,pack.scenarios);
 assert.equal(offlineManifest.excludedCount,pack.scenarios.length-offline.scenarios.length);
 const {gzipSync}=await import('node:zlib');
 let initialBytes=gzipSync(html).length;

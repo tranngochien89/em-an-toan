@@ -20,9 +20,9 @@ await writeFile(new URL('sw.js',dest),worker.replace('__SHELL_HASH__',hash.diges
 const catalog=JSON.parse(await readFile(new URL('../apps/web/src/generated/catalog.json',import.meta.url),'utf8'));
 const all=catalog.scenarios.map(parseScenario);
 if(all.some(s=>s.status!=='published'))throw new Error('Draft in generated catalog');
-const scenarios=all.filter(s=>s.gameKind==='G01'),text=JSON.stringify({schemaVersion:1,scenarios},null,2)+'\n',bytes=Buffer.byteLength(text);
+const scenarios=all,text=JSON.stringify({schemaVersion:1,scenarios},null,2)+'\n',bytes=Buffer.byteLength(text);
 if(bytes>MAX_PACK_BYTES)throw new Error('Offline pack budget exceeded');
 const now=Date.now(),manifest={schemaVersion:1,issuedAt:new Date(now).toISOString(),expiresAt:new Date(now+PACK_TTL).toISOString(),sha256:createHash('sha256').update(text).digest('hex'),bytes,scenarioCount:scenarios.length,excludedCount:all.length-scenarios.length};
 await verifyPack(text,manifest,parseScenario,now);
 await writeFile(new URL('catalog.json',dest),text);await writeFile(new URL('manifest.json',dest),JSON.stringify(manifest,null,2)+'\n');
-console.log('Prepared Pages export and isolated offline reader: '+scenarios.length+' approved-by-register G01 lesson(s); '+bytes+' bytes; no draft content.');
+console.log('Prepared Pages export and isolated offline reader: '+scenarios.length+' approved-by-register supported lesson(s); '+bytes+' bytes; no draft content.');

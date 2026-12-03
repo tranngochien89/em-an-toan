@@ -20,7 +20,7 @@ export async function verifyPack(text,m,parseScenario,now=Date.now()){
  need(digest===m.sha256,'Pack integrity mismatch');
  const catalog=JSON.parse(text);need(exact(catalog,['schemaVersion','scenarios'])&&catalog.schemaVersion===1&&Array.isArray(catalog.scenarios)&&catalog.scenarios.length===m.scenarioCount,'Invalid catalog');
  const ids=new Set();
- for(const raw of catalog.scenarios){const s=parseScenario(raw);need(s.status==='published'&&s.gameKind==='G01'&&!ids.has(s.id),'Unpublished, unsupported or duplicate lesson');ids.add(s.id)}
+ for(const raw of catalog.scenarios){const s=parseScenario(raw);need(s.status==='published'&&!ids.has(s.id),'Unpublished, unsupported or duplicate lesson');ids.add(s.id)}
  return catalog;
 }
 export function sameManifest(a,b){return ['schemaVersion','issuedAt','expiresAt','sha256','bytes','scenarioCount','excludedCount'].every(k=>a?.[k]===b?.[k])}

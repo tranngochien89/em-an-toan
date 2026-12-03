@@ -6,9 +6,16 @@ export type Topic = typeof topics[number];
 export type Grade = typeof grades[number];
 export type GameKind = typeof gameKinds[number];
 export type Option = { id: string; label: string; feedback: string; correct: boolean; next: string | null };
-export type ScenarioNode = { id: string; prompt: string; options: Option[] };
+export type RichItem={id:string;label:string};
+export type RichActivity=
+ | {kind:'G02';items:RichItem[];answer:string[]}
+ | {kind:'G03';items:RichItem[];targets:RichItem[];answer:Record<string,string>}
+ | {kind:'G04';items:RichItem[];answer:string[]}
+ | {kind:'G05';items:RichItem[];start:string;goal:string;edges:[string,string][];checkpoints:string[];answer:string[]}
+ | {kind:'G06';items:RichItem[];answer:string;reveal:string};
+export type ScenarioNode = { id: string; prompt: string; options: Option[]; activity?:RichActivity };
 export type Scenario = {
-  schemaVersion: 1; id: string; revision: number; locale: 'vi-VN';
+  schemaVersion: 1|2; id: string; revision: number; locale: 'vi-VN';
   topic: Topic; grade: Grade; title: string; objective: string; gameKind: GameKind;
   status: 'draft' | 'published'; start: string; nodes: ScenarioNode[];
   sources: { id: string; locator: string }[];
@@ -26,12 +33,70 @@ function need(condition: unknown, message: string): asserts condition {
 function exactKeys(x: Record<string, unknown>, keys: readonly string[], message: string) {
   need(Object.keys(x).every(k => keys.includes(k)) && keys.every(k => Object.hasOwn(x,k)), message);
 }
+// Shared, data-only rich payload: no HTML, external URLs or dynamic execution.
+const richToken=(x:unknown):x is string=>token(x)&&!['__proto__','constructor','prototype'].includes(x as string);
+function richItems(value:unknown):RichItem[]{
+ need(Array.isArray(value)&&value.length>=2&&value.length<=12,'Rich items');
+ const seen=new Set<string>();
+ for(const item of value){
+  need(rec(item),'Rich item');exactKeys(item,['id','label'],'Rich item fields');
+  need(richToken(item.id)&&str(item.label)&&item.label.length<=240&&!seen.has(item.id),'Rich item identity');seen.add(item.id)
+ }
+ return value as RichItem[];
+}
+const uniqueList=(x:unknown,ids:ReadonlySet<string>):x is string[]=>Array.isArray(x)&&new Set(x).size===x.length&&x.every(v=>typeof v==='string'&&ids.has(v));
+function validRichRoute(a:Extract<RichActivity,{kind:'G05'}>,path:unknown,complete:boolean):path is string[]{
+ const ids=new Set(a.items.map(i=>i.id));
+ if(!uniqueList(path,ids)||path.length===0||path[0]!==a.start||path.slice(0,-1).includes(a.goal))return false;
+ if(!path.slice(1).every((n,i)=>a.edges.some(([from,to])=>from===path[i]&&to===n)))return false;
+ if(!complete)return true;
+ if(path.at(-1)!==a.goal)return false;
+ let k=0;for(const id of path)if(id===a.checkpoints[k])k++;
+ return k===a.checkpoints.length;
+}
+export function parseRichActivity(value:unknown):RichActivity{
+ need(rec(value)&&member(value.kind,['G02','G03','G04','G05','G06']),'Rich activity kind');
+ const kind=value.kind;
+ exactKeys(value,['kind','items','answer',...(kind==='G03'?['targets']:kind==='G05'?['start','goal','edges','checkpoints']:kind==='G06'?['reveal']:[])],'Rich activity fields');
+ const items=richItems(value.items),ids=new Set(items.map(i=>i.id)),a=value.answer;
+ if(kind==='G02'||kind==='G04'){
+  need(uniqueList(a,ids)&&a.length>0&&(kind!=='G04'||a.length===ids.size),'Rich answer set/order');
+ }else if(kind==='G03'){
+  const targets=new Set(richItems(value.targets).map(i=>i.id));
+  need(rec(a)&&Object.keys(a).length===ids.size&&Object.entries(a).every(([k,v])=>ids.has(k)&&typeof v==='string'&&targets.has(v)),'Rich matching');
+ }else if(kind==='G05'){
+  need(items.length<=12&&richToken(value.start)&&richToken(value.goal)&&ids.has(value.start)&&ids.has(value.goal)&&value.start!==value.goal,'Rich route endpoints');
+  need(uniqueList(value.checkpoints,ids)&&!value.checkpoints.includes(value.start)&&!value.checkpoints.includes(value.goal),'Rich checkpoints');
+  need(Array.isArray(value.edges)&&value.edges.length>=1&&value.edges.length<=120,'Rich route edges');
+  const keys=new Set<string>();
+  for(const edge of value.edges){need(Array.isArray(edge)&&edge.length===2&&richToken(edge[0])&&richToken(edge[1])&&ids.has(edge[0])&&ids.has(edge[1])&&edge[0]!==edge[1],'Rich route edge');const key=edge.join('>');need(!keys.has(key),'Duplicate route edge');keys.add(key)}
+  need(validRichRoute(value as unknown as Extract<RichActivity,{kind:'G05'}>,a,true),'Rich route proof');
+ }else need(typeof a==='string'&&ids.has(a)&&str(value.reveal)&&value.reveal.length<=1000,'Rich recall');
+ return value as RichActivity;
+}
+export function richRouteNext(raw:unknown,path:unknown):string[]{
+ const a=parseRichActivity(raw);
+ if(a.kind!=='G05'||!validRichRoute(a,path,false)||path.at(-1)===a.goal)return [];
+ return a.edges.filter(([from,to])=>from===path.at(-1)&&!path.includes(to)).map(([,to])=>to);
+}
+export function evaluateRichActivity(raw:unknown,response:unknown):boolean{
+ const a=parseRichActivity(raw);
+ if(a.kind==='G02'||a.kind==='G04'){
+  if(!uniqueList(response,new Set(a.items.map(i=>i.id)))||response.length!==a.answer.length)return false;
+  return a.kind==='G02'?a.answer.every(x=>response.includes(x)):a.answer.every((x,i)=>x===response[i]);
+ }
+ if(a.kind==='G03')return rec(response)&&Object.keys(response).length===Object.keys(a.answer).length&&Object.entries(a.answer).every(([k,v])=>Object.hasOwn(response,k)&&response[k]===v);
+ if(a.kind==='G05')return validRichRoute(a,response,true);
+ return typeof response==='string'&&response===a.answer;
+}
+
 export function parseScenario(input: unknown): Scenario {
   need(rec(input), 'Scenario must be an object');
   exactKeys(input,['schemaVersion','id','revision','locale','topic','grade','title','objective','gameKind','status','start','nodes','sources'],'Scenario fields');
-  need(input.schemaVersion === 1 && typeof input.id === 'string' && input.id.length <= 80 && /^[A-Z]+-[0-9]{3}$/.test(input.id) && int(input.revision),'Scenario identity');
+  need((input.schemaVersion === 1||input.schemaVersion===2) && typeof input.id === 'string' && input.id.length <= 80 && /^[A-Z]+-[0-9]{3}$/.test(input.id) && int(input.revision),'Scenario identity');
   need(input.locale === 'vi-VN' && member(input.topic,topics) && member(input.grade,grades) && member(input.gameKind,gameKinds),'Scenario classification');
   need(str(input.title) && str(input.objective) && member(input.status,['draft','published']) && token(input.start),'Scenario metadata');
+  need(input.schemaVersion===2?input.gameKind!=='G01':input.status!=='published'||input.gameKind==='G01','Unsupported published adapter/schema');
   need(Array.isArray(input.sources) && input.sources.length <= 50,'Sources');
   const sourceKeys = new Set<string>();
   for (const s of input.sources) {
@@ -43,7 +108,8 @@ export function parseScenario(input: unknown): Scenario {
   const nodes = new Map<string,ScenarioNode>();
   for (const n of input.nodes) {
     need(rec(n) && token(n.id) && str(n.prompt) && Array.isArray(n.options) && n.options.length >= 2 && n.options.length <= 4,'Invalid node');
-    exactKeys(n,['id','prompt','options'],'Node fields');
+    exactKeys(n,['id','prompt','options',...(input.schemaVersion===2?['activity']:[])],'Node fields');
+    if(input.schemaVersion===2){const a=parseRichActivity(n.activity);need(a.kind===input.gameKind&&n.options.length===2,'Rich node adapter mismatch');}
     need(!nodes.has(n.id),'Duplicate node');
     const ids = new Set<string>(); let correct = 0;
     for (const o of n.options) {
@@ -54,6 +120,7 @@ export function parseScenario(input: unknown): Scenario {
       else need(o.next === null,'Incorrect choice must not advance');
     }
     need(correct >= 1,'No safe/correct option');
+    if(input.schemaVersion===2)need(correct===1,'Rich node requires one completion and one retry response');
     nodes.set(n.id,n as ScenarioNode);
   }
   need(nodes.has(input.start),'Start node missing');

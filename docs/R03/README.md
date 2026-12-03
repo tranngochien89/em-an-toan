@@ -51,3 +51,7 @@ Static export includes isolated approved-only G01 offline reader: `.../offline/i
 ## R03.03 HF01 — Illustrated mission studio
 
 See [experience and art direction](R03.03-EXPERIENCE-HF01.md). Neutral technical preview, grade-specific layouts, illustrated game surfaces, actual fictional route graph. Not a child release.
+
+## Rich content runtime v2
+
+[Schema and online/offline reader](R03.04-RICH-RUNTIME-V2.md). G01 v1 retained; G02–G06 v2 typed payloads use the same review/hash boundary. No official lessons or automatic draft conversion.

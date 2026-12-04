@@ -1007,7 +1007,7 @@
       ],
       "acceptance": "Scene registry/lifecycle with deterministic enter/exit/cleanup, actual transitions and test coverage.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 40,
       "evidence": [
         {
@@ -1040,9 +1040,25 @@
           "result": "PASS",
           "tests": 66,
           "path": "docs/UX03/design-review/HF03.01/evidence/npm-run-check.log"
+        },
+        {
+          "kind": "exact-ci",
+          "candidate": "6dd528a53648986bf06cde8c4c07f1735fa3a968",
+          "ciRun": 47289639087,
+          "ciConclusion": "success",
+          "path": "docs/UX03/design-review/HF03.01/SCENE-MANAGER.md"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40",
+      "provisionalAcceptance": {
+        "candidate": "6dd528a53648986bf06cde8c4c07f1735fa3a968",
+        "ciRun": 47289639087,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/design-review/HF03.01/SCENE-MANAGER.md",
+        "scope": "Canonical UX03 screen registry and real state transitions; deterministic cleanup, rollback and disposal; desktop/mobile browser regression and repository checks. No claim of fifteen Phaser-rendered worlds, manual accessibility/device review, owner phase acceptance, rights clearance or child release.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF03.02",

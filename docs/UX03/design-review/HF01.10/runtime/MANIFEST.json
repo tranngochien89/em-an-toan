@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "baseUrl": "http://127.0.0.1:3147",
+  "screenshots": [
+    {
+      "name": "ux03-welcome-desktop",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-welcome-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1330811,
+      "sha256": "7f03ea9a5607783d6832b50092625b2533b8adf5213c1acb9c41f94f959bac05"
+    },
+    {
+      "name": "ux03-dialogue-runtime-portrait",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-dialogue-runtime-portrait.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 248707,
+      "sha256": "1a0a6aa8113ce9a06bc79f73ef957c569390b31a1e8f8c4bc01b5794bef592bb"
+    }
+  ],
+  "consoleOrRequestErrors": []
+}

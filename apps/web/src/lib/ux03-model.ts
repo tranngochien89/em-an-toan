@@ -32,7 +32,7 @@ export const gradeOptions=[{id:'primary-early',label:'Lớp 1–2',desc:'Nhìn t
 export type State=Readonly<{screen:Screen;companion:Companion;grade:Grade|null;region:Topic|null;chapter:0|1;discovery:Discovery;games:readonly Kind[];routeDone:boolean;back:Screen}>;
 export type Action=
  |{type:'START'}|{type:'COMPANION';id:Companion}|{type:'GRADE_PAGE'}|{type:'GRADE';id:Grade}|{type:'MAP'}
- |{type:'PLACE';id:Topic}|{type:'STORY'}|{type:'CHAPTER'}|{type:'OBSERVE'}|{type:'INSPECT';id:string}|{type:'REPLAY'}
+ |{type:'PLACE';id:Topic}|{type:'STORY'}|{type:'CHAPTER'}|{type:'OBSERVE'}|{type:'DIALOGUE_REPLAY'}|{type:'DIALOGUE_SKIP'}|{type:'INSPECT';id:string}|{type:'REPLAY'}
  |{type:'GAMES'}|{type:'GAME_DONE';id:Kind}|{type:'ROUTE'}|{type:'ROUTE_DONE'}|{type:'COLLECTION'}|{type:'JOURNAL'}
  |{type:'ADULT'}|{type:'BACK'}|{type:'RESET'};
 export function initial():State{return {screen:'S01',companion:'star',grade:null,region:null,chapter:0,discovery:{},games:[],routeDone:false,back:'S01'}}
@@ -51,6 +51,8 @@ export function reduce(s:State,a:Action):State{
  case 'PLACE':{const p=places.find(p=>p.id===a.id);return s.screen==='S04'&&s.grade&&p?{...open(s,p.screen),region:p.id,chapter:0}:s}
  case 'STORY':return s.region&&s.screen===regionScreen(s)?{...open(s,'S09'),chapter:0}:s;
  case 'CHAPTER':return s.screen==='S09'?{...s,chapter:1}:s;
+ case 'DIALOGUE_REPLAY':return s.screen==='S09'?{...s,chapter:0}:s;
+ case 'DIALOGUE_SKIP':return s.screen==='S09'&&s.region?open(s,'S10'):s;
  case 'OBSERVE':return s.screen==='S09'&&s.region?open(s,'S10'):s;
  case 'INSPECT':return s.screen==='S10'&&s.region?{...s,discovery:inspectObject(s.discovery,scenes[s.region],a.id)}:s;
  case 'REPLAY':return s.screen==='S10'&&s.region?{...s,discovery:{...s.discovery,[scenes[s.region].kind]:[]}}:s;

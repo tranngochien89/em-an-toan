@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01-FINAL-CORRECTIONS",
+  "status": "PASS_EXACT_CI",
+  "branch": "feature/ux03-hf01-final-local",
+  "baseSha": "8df3202af151d989e7e006eeec69dba2c8e0c5bc",
+  "candidateSha": "344f81a827711626672b51c819fcf7a9208793ef",
+  "exactCi": {
+    "runId": 47240757931,
+    "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+    "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+    "conclusion": "success"
+  },
+  "checks": {
+    "fix01": {
+      "status": "PASS",
+      "distinctPurposeSpecificComponents": 44,
+      "runtimeIntegrated": 15,
+      "interactiveGallerySpecimens": 22,
+      "semanticGallerySpecimens": 22,
+      "galleryBrowserResult": "PASS",
+      "validatorNegativeFixtures": 5
+    },
+    "fix02": {
+      "status": "PASS",
+      "runtimeSurfaces": [
+        "HUD",
+        "grade selector",
+        "map landmarks",
+        "object hotspots",
+        "accessible object list",
+        "dialogue page and local voice",
+        "adult settings",
+        "reset confirmation"
+      ],
+      "scenarios": [
+        "dialogue page/replay/skip",
+        "four regions",
+        "six game selectors",
+        "route backtracking",
+        "empty and filled session",
+        "reset cancel/confirm",
+        "focus return",
+        "local voice unavailable",
+        "reduced motion"
+      ]
+    },
+    "fix03": {
+      "status": "PASS",
+      "portraitArtboards": 15,
+      "viewport": [
+        390,
+        844
+      ],
+      "manifestSha256Entries": 15,
+      "nativeSizeVisualInspection": true,
+      "g03MatchPresentationAndSixSelectors": true,
+      "canonicalRiversideFixture": [
+        "Cây xanh",
+        "Ghế nghỉ",
+        "Bông hoa",
+        "Chiếc diều"
+      ]
+    },
+    "fix04": {
+      "status": "PASS",
+      "portraitCases": 75,
+      "portraitViewports": [
+        [
+          320,
+          640
+        ],
+        [
+          390,
+          844
+        ],
+        [
+          412,
+          915
+        ],
+        [
+          430,
+          932
+        ],
+        [
+          768,
+          1024
+        ]
+      ],
+      "landscapeCases": 105,
+      "landscapeViewports": [
+        [
+          1280,
+          720
+        ],
+        [
+          1366,
+          768
+        ],
+        [
+          1440,
+          810
+        ],
+        [
+          1440,
+          900
+        ],
+        [
+          1920,
+          1080
+        ],
+        [
+          1024,
+          768
+        ],
+        [
+          844,
+          390
+        ]
+      ],
+      "developmentE2E": {
+        "passed": 27,
+        "skipped": 3,
+        "failed": 0
+      },
+      "staticExportE2E": {
+        "passed": 27,
+        "skipped": 3,
+        "failed": 0
+      },
+      "npmRunCheck": {
+        "lint": "PASS",
+        "unitAndContractTests": {
+          "passed": 62,
+          "failed": 0
+        },
+        "typecheck": "PASS",
+        "build": "PASS",
+        "exportVerification": "PASS"
+      },
+      "exportBasePath": "/em-an-toan",
+      "approvedLessonCount": 0,
+      "reviewGalleryInExport": false
+    }
+  },
+  "limitations": [
+    "Browser automation is desktop Chromium emulation, not physical-device or manual screen-reader testing.",
+    "195x422 CSS viewport emulation is not actual 200 percent system text scaling.",
+    "S06 inherited room artwork is unfurnished; no replacement artwork was fabricated.",
+    "S12 route edges remain decorative and do not represent a real route.",
+    "Asset rights, educational content, child safety and owner visual freeze remain pending.",
+    "HF01.10 remains EXTERNAL_GATE with PENDING_OWNER_APPROVAL; owner approval fields remain null."
+  ],
+  "final05": {
+    "status": "LOCAL_PACKET_PASS",
+    "designSystemCandidate": "docs/UX03/design-review/HF01.09/DESIGN-SYSTEM.md",
+    "componentCatalog": "docs/UX03/design-review/HF01.09/COMPONENT-CATALOG.md",
+    "designTokens": "docs/UX03/design-review/HF01.09/DESIGN-TOKENS.json",
+    "usageGuidelines": "docs/UX03/design-review/HF01.09/USAGE-GUIDELINES.md",
+    "offlineShowcase": "docs/UX03/design-review/HF01.09/index.html",
+    "offlineShowcaseVerification": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL05-TEST-REPORT.json",
+    "screenshotIndex": "docs/UX03/design-review/HF01.10/SCREENSHOT-INDEX.md",
+    "assetInventory": "docs/UX03/design-review/HF01.09/asset-inventory.json",
+    "reviewChecklist": "docs/UX03/design-review/HF01.10/REVIEW-CHECKLIST.md",
+    "humanApproval": "PENDING_OWNER_APPROVAL",
+    "releaseGate": "HOLD"
+  }
+}

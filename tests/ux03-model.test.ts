@@ -24,3 +24,11 @@ test('UX03 route is neutral age-scoped; callbacks only record current session',(
  const games=apply(map,{type:'GAMES'},{type:'GAME_DONE',id:'G03'},{type:'GAME_DONE',id:'G03'});assert.deepEqual(games.games,['G03']);
  assert.equal(reduce(map,{type:'GAME_DONE',id:'G03'}),map);
 });
+const flow=(s:State,...actions:Action[])=>actions.reduce(reduce,s);
+test('dialogue replay, skip and back preserve canonical region and session',()=>{
+ const s=flow(initial(),{type:'START'},{type:'GRADE_PAGE'},{type:'GRADE',id:'primary-late'},{type:'MAP'},{type:'PLACE',id:'water-safety'},{type:'STORY'},{type:'CHAPTER'});
+ assert.equal(s.screen,'S09');assert.equal(s.chapter,1);const replay=reduce(s,{type:'DIALOGUE_REPLAY'});assert.equal(replay.chapter,0);assert.equal(replay.region,'water-safety');
+ const skipped=reduce(replay,{type:'DIALOGUE_SKIP'});assert.equal(skipped.screen,'S10');assert.equal(skipped.region,'water-safety');
+ const back=reduce(skipped,{type:'BACK'});assert.equal(back.screen,'S09');assert.equal(back.region,'water-safety');
+ assert.equal(reduce(initial(),{type:'DIALOGUE_SKIP'}).screen,'S01');
+});

@@ -565,7 +565,7 @@
       ],
       "acceptance": "Owner approves exact references, character/style and UI contracts; actual decision recorded, not self-approved.",
       "externalGate": true,
-      "status": "EXTERNAL_GATE",
+      "status": "VERIFIED",
       "issue": 27,
       "evidence": [
         {
@@ -604,9 +604,27 @@
           "licenseClearedCount": 0,
           "ownerDecision": "PENDING_OWNER_APPROVAL",
           "releaseStatus": "HOLD"
+        },
+        {
+          "kind": "owner-visual-freeze-decision",
+          "candidate": "cd586e092e99795a9c41540b71f980ec27af04fb",
+          "ciRun": 47255322383,
+          "ciConclusion": "success",
+          "path": "docs/UX03/design-review/HF01.10/OWNER-VISUAL-FREEZE-DECISION.json",
+          "decision": "APPROVED",
+          "approvedAt": "2026-12-04T05:45:19Z",
+          "releaseStatus": "HOLD"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27",
+      "finalAcceptance": {
+        "decision": "accepted",
+        "kind": "human-gate",
+        "candidate": "cd586e092e99795a9c41540b71f980ec27af04fb",
+        "reviewer": "Project owner (decision supplied in ChatGPT conversation)",
+        "evidencePath": "docs/UX03/design-review/HF01.10/OWNER-VISUAL-FREEZE-DECISION.json",
+        "approvedAt": "2026-12-04T05:45:19Z"
+      }
     },
     {
       "id": "EAT-UX03-HF02.01",
@@ -661,7 +679,7 @@
       ],
       "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 29,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/29"
@@ -712,7 +730,7 @@
       ],
       "acceptance": "12–16 separate usable background files, no embedded UI/text; local setting and scene geometry reviewed.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 32,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/32"
@@ -729,7 +747,7 @@
       ],
       "acceptance": "60+ distinct original transparent object sprites with collision/touch anchors, names and provenance.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 33,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/33"
@@ -764,7 +782,7 @@
       ],
       "acceptance": "40+ UI assets with state variants, 9-slice or vector contracts; controls remain semantic DOM.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 35,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/35"
@@ -854,7 +872,7 @@
       ],
       "acceptance": "Scene registry/lifecycle with deterministic enter/exit/cleanup, actual transitions and test coverage.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "READY",
       "issue": 40,
       "evidence": [],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40"

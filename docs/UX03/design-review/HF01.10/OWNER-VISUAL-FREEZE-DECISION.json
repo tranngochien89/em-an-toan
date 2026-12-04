@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.10",
+  "decision": "APPROVED",
+  "candidateSha": "cd586e092e99795a9c41540b71f980ec27af04fb",
+  "ciRunId": 47255322383,
+  "ciConclusion": "success",
+  "approvedBy": "Project owner (decision supplied in ChatGPT conversation)",
+  "approvedAt": "2026-12-04T05:45:19Z",
+  "approvalEvidence": {
+    "channel": "ChatGPT conversation",
+    "verbatim": "tôi dong y",
+    "context": "Agreement to option A (Visual Design Freeze for RECON02) in the preceding assistant message. Recorded by the assistant; no claim of independent identity verification or item-by-item visual inspection."
+  },
+  "scope": "HF01 visual design direction, UI contracts and exact RECON02 review candidate; unlock technical HF02 dependencies only.",
+  "historicalPacket": "docs/UX03/design-review/HF01.10/freeze-candidate.json",
+  "hf01VisualBaseline": "d2a22def4881177acf67f2b4193c9dbaf6bcc1a2",
+  "stagingReviewCommit": "0e7d5c272aac91ea688e0c3ab057c99853de024d",
+  "releaseStatus": "HOLD",
+  "approvedCatalogCount": 0,
+  "notApproved": [
+    "asset rights",
+    "education and cultural review",
+    "child safeguarding",
+    "physical-device QA",
+    "manual accessibility",
+    "independent phase acceptance",
+    "child-facing publication",
+    "production or preview merge/deployment authorization"
+  ]
+}

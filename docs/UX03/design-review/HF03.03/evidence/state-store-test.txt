@@ -1,0 +1,14 @@
+✔ state store delegates transitions to the supplied reducer and publishes only changed snapshots (2.0612ms)
+✔ initial and subsequent snapshots are deeply immutable plain data (1.5088ms)
+✔ safe reset delegates to the authoritative reducer and notifies once (0.2828ms)
+✔ invalid state object types are rejected instead of exposing mutable class instances (0.2127ms)
+✔ subscriber failures are reported after remaining listeners receive the snapshot (0.2682ms)
+✔ mutation attempts inside a reducer cannot alter the frozen prior snapshot (0.2211ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 158.5958

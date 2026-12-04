@@ -1,8 +1,8 @@
 'use client';
-import {useEffect,useReducer,useState,useRef,type ReactNode} from 'react';
+import {useCallback,useEffect,useState,useRef,useSyncExternalStore,type ReactNode} from 'react';
 import Link from 'next/link';
 import type {Scenario,Grade} from '@eat/content-sdk';
-import {evaluateRoute,routeNext,type RouteGraph,gameNames} from '@eat/game-engine';
+import {evaluateRoute,routeNext,type RouteGraph,gameNames,GameStateStore} from '@eat/game-engine';
 import {Child,StarFriend,ObjectSprite,DeskLayer} from '../ux02/scene-art';
 import {GamePreview} from '../game-preview';
 import {scenes,discoveryCount,type SpriteKind} from '../../lib/ux02-scenes';
@@ -27,16 +27,24 @@ function RoutePuzzle({onDone,onJournal}:{onDone:()=>void;onJournal:()=>void}){
  return <><div className="u3-route-board"><svg viewBox="0 0 1000 562.5" preserveAspectRatio="none" aria-hidden="true">{route.edges.map(([a,b])=>{const x=nodes.find(n=>n.id===a)!,y=nodes.find(n=>n.id===b)!,on=path.some((id,i)=>id===a&&path[i+1]===b);return <line key={a+b} x1={x.x*10} y1={x.y*5.625} x2={y.x*10} y2={y.y*5.625} stroke={on?'#35714d':'#b5a484'} strokeWidth={on?12:5} strokeDasharray={on?'none':'12 9'} strokeLinecap="round"/>})}</svg>{nodes.map(n=><button key={n.id} className="u3-route-point" style={{left:n.x+'%',top:n.y+'%'}} aria-pressed={path.includes(n.id)} disabled={done||!available.includes(n.id)} onClick={()=>{setPath(p=>routeNext(route,p).includes(n.id)?[...p,n.id]:p);setFeedback('')}}>{n.name}{path.includes(n.id)&&' ✓'}</button>)}</div><p className="u3-trail" aria-live="polite">{path.map(x=>nodes.find(n=>n.id===x)?.name).join(' → ')}</p><p role="status">{feedback}</p><div className="u3-actions"><Button disabled={done||path.length<=1} onClick={()=>{setPath(p=>p.slice(0,-1));setFeedback('')}}>Lùi một điểm</Button><Button onClick={()=>{setPath(['a']);setFeedback('');setDone(false)}}>Bắt đầu lại</Button>{done?<Button primary onClick={onJournal}>Ghi vào nhật ký</Button>:<Button primary onClick={()=>{const ok=evaluateRoute(route,path);setFeedback(ok?'Đã ghé đủ hai điểm theo thứ tự.':'Chưa đủ hai điểm theo thứ tự. Em có thể đổi lựa chọn.');if(ok){setDone(true);onDone()}}}>Kiểm tra lựa chọn</Button>}</div></>
 }
 export function Experience({scenarios,review=false}:{scenarios:Scenario[];review?:boolean}){
- const [s,dispatch]=useReducer(reduce,undefined,initial),[fixture,setFixture]=useState<State|null>(null);
- // The review shell mounts a fresh isolated game when switching contracts; no fake completion or data writes.
- if(review&&fixture)return <ReviewShell scenarios={scenarios} screen={fixture.screen} onSelect={id=>setFixture(reviewState(id))}/>;
- if(review)return <ReviewShell scenarios={scenarios} screen="S01" onSelect={id=>setFixture(reviewState(id))}/>;
- return <Game state={s} dispatch={dispatch} scenarios={scenarios}/>;
+ const [fixture,setFixture]=useState<State|null>(null);
+ // The review shell mounts a fresh isolated store when switching contracts; no fake completion or data writes.
+ if(review)return <ReviewShell scenarios={scenarios} screen={fixture?.screen??'S01'} onSelect={id=>setFixture(reviewState(id))}/>;
+ return <RuntimeGame scenarios={scenarios}/>;
 }
+function useUX03StateStore(initialState:()=>State){
+ const ref=useRef<GameStateStore<State,Action>|null>(null);
+ if(!ref.current)ref.current=new GameStateStore(initialState,reduce);
+ const store=ref.current;
+ const state=useSyncExternalStore(store.subscribe,store.getSnapshot,store.getServerSnapshot);
+ const dispatch=useCallback((action:Action)=>action.type==='RESET'?store.reset(action):store.dispatch(action),[store]);
+ return [state,dispatch] as const;
+}
+function RuntimeGame({scenarios}:{scenarios:Scenario[]}){const [state,dispatch]=useUX03StateStore(initial);return <Game state={state} dispatch={dispatch} scenarios={scenarios}/>}
 function ReviewShell({scenarios,screen,onSelect}:{scenarios:Scenario[];screen:Screen;onSelect:(id:Screen)=>void}){
  return <div className="u3-review"><nav aria-label="15 hợp đồng màn hình" className="u3-contract-nav">{screens.map(x=><button key={x.id} aria-pressed={screen===x.id} onClick={()=>onSelect(x.id)}>{x.id} · {x.title}</button>)}</nav><ReviewGame key={screen} screen={screen} scenarios={scenarios}/></div>
 }
-function ReviewGame({screen,scenarios}:{screen:Screen;scenarios:Scenario[]}){const [s,dispatch]=useReducer(reduce,screen,reviewState);return <Game state={s} dispatch={dispatch} scenarios={scenarios} review/>}
+function ReviewGame({screen,scenarios}:{screen:Screen;scenarios:Scenario[]}){const [state,dispatch]=useUX03StateStore(()=>reviewState(screen));return <Game state={state} dispatch={dispatch} scenarios={scenarios} review/>}
 function Game({state:s,dispatch,scenarios,review=false}:{state:State;dispatch:(a:Action)=>void;scenarios:Scenario[];review?:boolean}){
  const [focusObject,setFocusObject]=useState<string|null>(null),[labGrade,setLabGrade]=useState<Grade>(s.grade||'primary-early'),[voice,setVoice]=useState(''),[offline,setOffline]=useState('Chưa kiểm tra'),[approvedDone,setApprovedDone]=useState<string[]>([]),[confirm,setConfirm]=useState(false),[canvas,setCanvas]=useState(true),[listFallback,setListFallback]=useState(false),[activeScene,setActiveScene]=useState<Screen|null>(null);
  const heading=useRef<HTMLHeadingElement>(null),storyHeading=useRef<HTMLHeadingElement>(null),lastChapter=useRef(s.chapter),sceneManager=useRef<UX03SceneManager<void>|null>(null);

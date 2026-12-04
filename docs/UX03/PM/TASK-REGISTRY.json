@@ -1127,9 +1127,41 @@
       ],
       "acceptance": "Single authoritative shared state contract, immutable transitions, safe reset; no duplicate correctness engine.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "REVIEW",
       "issue": 42,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "single-authority-shared-state",
+          "baseline": "63ac625d7e1c429a0976d6fcf9876c59c1d28c9a",
+          "path": "docs/UX03/design-review/HF03.03/STATE-STORE.md",
+          "implementation": "packages/game-engine/src/state-store.ts",
+          "runtimeIntegration": "apps/web/src/components/ux03/experience.tsx",
+          "reducer": "apps/web/src/lib/ux03-model.ts"
+        },
+        {
+          "kind": "state-store-tests",
+          "result": "PASS",
+          "testCount": 6,
+          "path": "docs/UX03/design-review/HF03.03/evidence/state-store-test.txt"
+        },
+        {
+          "kind": "browser-runtime-regression",
+          "result": "PASS",
+          "projects": [
+            "desktop",
+            "mobile"
+          ],
+          "path": "docs/UX03/design-review/HF03.03/evidence/browser-runtime-regression.txt"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "tests": 78,
+          "typecheck": "PASS including invalid action/reset contracts",
+          "path": "docs/UX03/design-review/HF03.03/evidence/npm-run-check.log"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"
     },
     {

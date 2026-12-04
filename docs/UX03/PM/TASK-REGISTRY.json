@@ -679,7 +679,7 @@
       ],
       "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 29,
       "evidence": [
         {
@@ -1160,6 +1160,16 @@
           "tests": 78,
           "typecheck": "PASS including invalid action/reset contracts",
           "path": "docs/UX03/design-review/HF03.03/evidence/npm-run-check.log"
+        },
+        {
+          "kind": "exact-head-ci",
+          "result": "PASS",
+          "candidate": "3534f083545fcde3700726b6e8e5946132713351",
+          "ciRun": "47295253551",
+          "ciConclusion": "success",
+          "ciUrl": "https://github.com/tranngochien89/em-an-toan/actions/runs/47295253551",
+          "scope": "technical-only",
+          "phaseReviewPending": true
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"

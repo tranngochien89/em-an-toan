@@ -1,0 +1,174 @@
+
+> em-an-toan@0.1.0 check
+> npm run lint && npm test && npm run typecheck && npm run build && npm run verify:export
+
+
+> em-an-toan@0.1.0 lint
+> eslint apps/web apps/api packages tests scripts
+
+
+> em-an-toan@0.1.0 test
+> node --test tests/core.test.ts tests/release.test.ts tests/runtime-quality.test.ts tests/content-build.test.mjs tests/sw.test.mjs tests/activities.test.ts tests/authoring.test.mjs tests/offline-pack.test.mjs tests/release-preflight.test.mjs tests/route.test.ts tests/rich-content.test.ts tests/runtime-draft.test.mjs tests/ux02-flow.test.ts tests/ux02-scenes.test.ts tests/ux03-model.test.ts tests/ux03-scene-manager.test.ts tests/ux03-layout.test.ts tests/review-index.test.mjs tests/ux03-queue.test.mjs && npm run authoring:art:check && node scripts/validate-ux03-portrait-contracts.mjs && node scripts/validate-ux03-design-system.mjs
+
+✔ six data-driven adapter mechanisms (3.6824ms)
+✔ malformed adapters fail closed (0.9051ms)
+✔ all 60 authoring drafts reconcile with backlog and 12 pilot slots (16.4131ms)
+✔ authoring rejects approvals, release status, duplicate IDs and missing evidence (28.116ms)
+✔ review HTML is inert and revision copy does not mutate original (1.4205ms)
+✔ content build emits identical catalogs, ignores drafts and removes stale output on revocation (635.1674ms)
+✔ content build rejects missing allowlist, tampering, missing source and unlisted file (622.2731ms)
+✔ content build rejects allowlist references to missing file (139.9003ms)
+✔ scenario: retry, correct branch and completion (3.7267ms)
+✔ scenario: invalid option and revision mismatch (2.0472ms)
+✔ schema: broken links, cycle and unreachable nodes rejected (0.8134ms)
+✔ schema: draft cannot advance on incorrect answer (0.3864ms)
+✔ set, order, move and match semantics (1.9374ms)
+✔ offline integrity, empty and synthetic approved-only G01 pack (29.2585ms)
+✔ offline pack rejects drafts, unsupported adapters, duplicate IDs and bad manifests (4.0037ms)
+✔ empty catalog, draft catalog and pending evidence cannot release (2.6343ms)
+✔ metadata never authorizes automatic deployment, even on synthetic complete pointers (15.6946ms)
+✔ release: exact approved revision with three distinct reviews (3.3486ms)
+✔ release: drafts, hashes, revoke and unverified sources rejected (1.2804ms)
+✔ release: self-duplicate role reviews and stale review hash rejected (1.0922ms)
+✔ local index covers all 60 exact revision links in four groups (29.6577ms)
+✔ index fails closed on duplicate ids, invalid paths, wrong review status and incomplete bundle (20.6303ms)
+✔ local reader escapes visible scenario title (5.9676ms)
+✔ rich schema v2 and adapter results use shared validated data (8.1923ms)
+✔ published legacy rich metadata is rejected; v2 requires matching bounded payload (1.3474ms)
+✔ rich payload still requires hash, source and distinct reviews; no implicit promotion (1.0152ms)
+✔ route must be connected and visit the required waypoint (4.8293ms)
+✔ route graph rejects invalid edges, duplicates and invalid checkpoints (0.8007ms)
+✔ all 60 draft records map to a valid v1 or v2 candidate, never released (14.5134ms)
+✔ draft converter refuses publication or unreviewed state changes (0.4678ms)
+✔ 60 Vietnamese narration transcripts remain draft with no recording or rights grant (7.6346ms)
+✔ DB and content identity bounds agree (5.2333ms)
+✔ direct release verification rejects malformed sources and case-only reviewer duplicates (1.2654ms)
+✔ schema rejects malformed options, duplicate IDs and unsafe graph (0.7546ms)
+✔ scenario attempts are bounded and wrong choices never progress (1.0914ms)
+✔ game helpers reject invalid motion and duplicate set values (1.8049ms)
+✔ SW bypasses documents, scripts, catalog, other scopes, cross origin and POST (61.7513ms)
+✔ SW caches valid static styles, not redirects or incorrect MIME (10.977ms)
+✔ SW falls back safely with network/cache failures (7.9175ms)
+✔ welcome, age, map, school briefing, scene, journal and adult navigation (3.1069ms)
+✔ all regions reachable; neutral discovery and grade-appropriate fictional puzzle only (0.645ms)
+✔ grade change and map reset only navigation context; no learner data or release mutation (0.3543ms)
+✔ changing grade from adult corner cannot backtrack into a stale mission (0.338ms)
+✔ four valid bounded scenes, actual inspections and unique session journal (4.6708ms)
+✔ home and neighborhood enter actual observation through briefing (0.7166ms)
+✔ contain transform centers without cropping and maps points in both directions (1.2872ms)
+✔ safe bounds, overlap, touch policy and responsive fallback are explicit (0.761ms)
+✔ all 15 contracts bind to canonical screens, places and all four runtime scenes (1.8201ms)
+✔ contract validator rejects duplicate, missing and malformed contract input (2.2462ms)
+✔ UX03 has fifteen unique reachable review contracts and no fake progress (2.1577ms)
+✔ UX03 real navigation, inspection dedupe, journal, collection and reset (1.4337ms)
+✔ UX03 route is neutral age-scoped; callbacks only record current session (0.4447ms)
+✔ dialogue replay, skip and back preserve canonical region and session (0.3677ms)
+✔ registry validates all 76 task IDs and keeps automatic deploy disabled (5.6756ms)
+✔ technical provisional pass unblocks all three direct visual tasks in registry order (5.8508ms)
+✔ review or failed checks never unblock dependent work (3.2813ms)
+✔ provisional evidence cannot be empty or omit exact successful CI (1.6835ms)
+✔ all external gates are immutable and cannot use provisional status (17.4635ms)
+✔ transitive regression invalidates downstream evidence and stops new dispatch (1.4086ms)
+✔ verified technical status requires phase evidence, not CI alone (2.8353ms)
+✔ visual freeze can be prepared but not satisfy dependencies without real acceptance record (1.5322ms)
+✔ missing dependencies and cycles fail closed (1.3795ms)
+✔ UX03 scene registry transitions deterministically and cleans the prior scene before entry (3.4728ms)
+✔ UX03 scene registry rejects invalid registration and unknown transitions without losing the active scene (0.7946ms)
+✔ UX03 failed scene entry rolls back and disposal is idempotent (0.5004ms)
+✔ UX03 cleanup failures still run scene exit and leave the manager inactive (0.5512ms)
+ℹ tests 66
+ℹ suites 0
+ℹ pass 66
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1567.953
+
+> em-an-toan@0.1.0 authoring:art:check
+> node scripts/render-draft-art.mjs
+
+Draft-only concept art verified: 60 scenes. Not approved.
+{"status":"PASS","portraitScreens":15,"verifiedPngHashes":15,"regions":4,"regionObjectBindings":16,"negativeCases":2}
+{"status":"PASS","meaningfulComponents":44,"integratedRuntimeCount":15,"interactiveGalleryCount":22,"registryEntries":44,"negativeCases":5}
+
+> em-an-toan@0.1.0 typecheck
+> npm run typecheck -w @eat/content-sdk && npm run typecheck -w @eat/scenario-engine && npm run typecheck -w @eat/game-engine && npm run content:build && npm run typecheck -w @eat/web && npm run typecheck -w @eat/api
+
+
+> @eat/content-sdk@0.1.0 typecheck
+> tsc -p tsconfig.json
+
+
+> @eat/scenario-engine@0.1.0 typecheck
+> tsc -p tsconfig.json
+
+
+> @eat/game-engine@0.1.0 typecheck
+> tsc -p tsconfig.json
+
+
+> em-an-toan@0.1.0 content:build
+> node scripts/build-content.mjs
+
+Content gate PASS: 0 approved-by-register scenario(s); human review evidence still required.
+
+> @eat/web@0.1.0 typecheck
+> tsc --noEmit
+
+
+> @eat/api@0.1.0 typecheck
+> tsc -p tsconfig.json --noEmit
+
+
+> em-an-toan@0.1.0 build
+> npm run content:build && npm run build -w @eat/web && node scripts/prepare-pages.mjs && npm run build -w @eat/api
+
+
+> em-an-toan@0.1.0 content:build
+> node scripts/build-content.mjs
+
+Content gate PASS: 0 approved-by-register scenario(s); human review evidence still required.
+
+> @eat/web@0.1.0 build
+> next build
+
+▲ Next.js 16.4.6 (Turbopack)
+✓ Running next.config.ts took 44ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 5.6s
+  Running TypeScript ...
+  Finished TypeScript in 4.5s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/6) ...
+  Generating static pages using 7 workers (1/6) 
+  Generating static pages using 7 workers (2/6) 
+  Generating static pages using 7 workers (4/6) 
+✓ Generating static pages using 7 workers (6/6) in 693ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /ux02
+├ ○ /ux03
+└ ○ /ux03/showcase
+
+
+○  (Static)  prerendered as static content
+
+Prepared Pages export and isolated offline reader: 0 approved-by-register supported lesson(s); 44 bytes; no draft content.
+
+> @eat/api@0.1.0 build
+> tsc -p tsconfig.json
+
+
+> em-an-toan@0.1.0 verify:export
+> node scripts/verify-export.mjs
+
+Static export checks PASS: Pages marker, base path, 11 linked assets, manifest and matching catalogs.
+Offline pack and draft isolation PASS; initial linked gzip bytes 214548; offline shell bytes 28141; pack bytes 44.
+UX02 painted scenery PASS: 4 assets, 302240 bytes, exact hashes.
+UX02 character sprites PASS: 71882 bytes; full imagery 374122 bytes; UX02 linked gzip + image budget 602192 bytes.
+UX03 asset registry and boundary PASS: 9 WebP, 12 SVG object kinds; 631822 bytes artwork; 865812 bytes linked gzip + art.

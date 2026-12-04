@@ -12,6 +12,7 @@ import {WorldRenderer,type SceneAsset} from './world-renderer';
 import {AccessibleObjectList,ActionButton,BackControl,CompanionBadge,ContextTitle,ConfirmationDialog,DialoguePanel,GameHUD,GradeSelector,LandmarkSign,ObjectHotspot,PageIndicator,SceneNavigation,SettingsRow,VoiceControl} from './ui';
 import {stopVoice,speakLocal} from '../../lib/local-narration';
 import {readProgress,clearProgress} from '../../lib/progress';
+import {UX03SceneManager} from '../../lib/ux03-scene-manager';
 import {registerOffline} from '../../lib/offline';
 const base=process.env.NEXT_PUBLIC_EAT_BASE_PATH||'';
 const asset=(id:string):SceneAsset=>{const found=registry.assets.find(a=>a.id===id);if(!found)throw Error('Missing asset '+id);return found};
@@ -37,19 +38,27 @@ function ReviewShell({scenarios,screen,onSelect}:{scenarios:Scenario[];screen:Sc
 }
 function ReviewGame({screen,scenarios}:{screen:Screen;scenarios:Scenario[]}){const [s,dispatch]=useReducer(reduce,screen,reviewState);return <Game state={s} dispatch={dispatch} scenarios={scenarios} review/>}
 function Game({state:s,dispatch,scenarios,review=false}:{state:State;dispatch:(a:Action)=>void;scenarios:Scenario[];review?:boolean}){
- const [focusObject,setFocusObject]=useState<string|null>(null),[labGrade,setLabGrade]=useState<Grade>(s.grade||'primary-early'),[voice,setVoice]=useState(''),[offline,setOffline]=useState('Chưa kiểm tra'),[approvedDone,setApprovedDone]=useState<string[]>([]),[confirm,setConfirm]=useState(false),[canvas,setCanvas]=useState(true),[listFallback,setListFallback]=useState(false);
- const heading=useRef<HTMLHeadingElement>(null),storyHeading=useRef<HTMLHeadingElement>(null),last=useRef({screen:s.screen,chapter:s.chapter});
+ const [focusObject,setFocusObject]=useState<string|null>(null),[labGrade,setLabGrade]=useState<Grade>(s.grade||'primary-early'),[voice,setVoice]=useState(''),[offline,setOffline]=useState('Chưa kiểm tra'),[approvedDone,setApprovedDone]=useState<string[]>([]),[confirm,setConfirm]=useState(false),[canvas,setCanvas]=useState(true),[listFallback,setListFallback]=useState(false),[activeScene,setActiveScene]=useState<Screen|null>(null);
+ const heading=useRef<HTMLHeadingElement>(null),storyHeading=useRef<HTMLHeadingElement>(null),lastChapter=useRef(s.chapter),sceneManager=useRef<UX03SceneManager<void>|null>(null);
  const scene=s.region?scenes[s.region]:null,seen=scene?s.discovery[scene.kind]||[]:[],grade=s.grade||'primary-early';
  const title=screens.find(x=>x.id===s.screen)!.title;
  useEffect(()=>{const media=window.matchMedia('(max-width: 560px)'),sync=()=>setListFallback(media.matches);sync();media.addEventListener('change',sync);return()=>media.removeEventListener('change',sync)},[]);
  useEffect(()=>{if(!review)setApprovedDone(readProgress().done);return()=>stopVoice()},[review]);
- useEffect(()=>{if(last.current.screen!==s.screen){heading.current?.focus()}else if(last.current.chapter!==s.chapter&&s.screen==='S09'){storyHeading.current?.focus()}last.current={screen:s.screen,chapter:s.chapter}},[s.screen,s.chapter]);
+ useEffect(()=>{
+  const manager=new UX03SceneManager<void>();
+  for(const {id} of screens)manager.register(id,{enter:()=>{setActiveScene(id);return stopVoice}});
+  sceneManager.current=manager;
+  manager.transition(s.screen,undefined);
+  return()=>{manager.destroy();if(sceneManager.current===manager)sceneManager.current=null};
+ },[]);
+ useEffect(()=>{if(sceneManager.current?.transition(s.screen,undefined))heading.current?.focus()},[s.screen]);
+ useEffect(()=>{if(lastChapter.current!==s.chapter&&s.screen==='S09')storyHeading.current?.focus();lastChapter.current=s.chapter},[s.screen,s.chapter]);
  const go=(a:Action)=>{stopVoice();setVoice('');setConfirm(false);setFocusObject(null);if(a.type==='GAMES')setLabGrade(grade);dispatch(a)};
  const speak=(text:string)=>speakLocal(text,setVoice);
  const total=Object.values(scenes).reduce((n,x)=>n+discoveryCount(s.discovery,x),0);
  const companionName=companions.find(x=>x.id===s.companion)?.label;
  const visited=places.filter(p=>discoveryCount(s.discovery,scenes[p.id])>0);
- return <main className="u3" data-ux03-screen={s.screen} data-grade={grade}>
+ return <main className="u3" data-ux03-screen={s.screen} data-scene-manager={activeScene??'initializing'} data-grade={grade}>
  <a href="#u3-content" className="u3-skip">Bỏ qua điều hướng</a>
  <GameHUD className="u3-hud"><Link href="/ux03/" className="u3-logo"><StarFriend/><span>Em An Toàn<small>Cuộc phiêu lưu quanh em</small></span></Link><SceneNavigation label="Điều hướng game">{s.screen!=='S01'&&<BackControl onClick={()=>go({type:'BACK'})}>Quay lại</BackControl>}{s.grade&&s.screen!=='S04'&&<ActionButton onClick={()=>go({type:'MAP'})}>Bản đồ</ActionButton>}{s.grade&&<ActionButton onClick={()=>go({type:'JOURNAL'})}>Nhật ký</ActionButton>}<ActionButton onClick={()=>go({type:'ADULT'})}>Góc người lớn</ActionButton></SceneNavigation></GameHUD>
  <aside className="u3-notice">Bản duyệt UX03 dành cho người lớn · cảnh và trò chơi trung tính, không phải học liệu an toàn đã thẩm định.</aside>

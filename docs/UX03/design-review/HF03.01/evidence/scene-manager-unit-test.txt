@@ -1,0 +1,12 @@
+✔ UX03 scene registry transitions deterministically and cleans the prior scene before entry (1.9151ms)
+✔ UX03 scene registry rejects invalid registration and unknown transitions without losing the active scene (0.5866ms)
+✔ UX03 failed scene entry rolls back and disposal is idempotent (0.3076ms)
+✔ UX03 cleanup failures still run scene exit and leave the manager inactive (0.3325ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 144.0058

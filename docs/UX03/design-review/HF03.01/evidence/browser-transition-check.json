@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "runtime": "UX03 adult technical preview",
+  "transitions": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S14",
+    "S13",
+    "S12",
+    "S11",
+    "S15"
+  ],
+  "reset": "S15→S01",
+  "sceneManagerMatchedEveryTransition": true,
+  "pageErrors": [],
+  "screenshot": "scene-manager-map-runtime.png",
+  "runs": {
+    "desktop": "PASS",
+    "mobile": "PASS"
+  },
+  "viewportNote": "Desktop Chrome and iPhone 13 emulated Chromium"
+}

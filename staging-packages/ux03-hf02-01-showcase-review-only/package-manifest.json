@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "packageId": "EAT-UX03-HF02.01-REVIEW-ONLY",
+  "access": "AUTHENTICATED_STAGING_REQUIRED",
+  "publicRelease": false,
+  "childFacing": false,
+  "containsDraftLessons": false,
+  "containsProjectDocumentation": false,
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 4903,
+      "sha256": "138a5187ea42eadbe6bebd2b4e681a8cc8cbb9a7605114dc1abaa305c632fb18"
+    },
+    {
+      "path": "README.md",
+      "bytes": 565,
+      "sha256": "d345f680db6b57b26c220c0a5cdf60f94897453e58897526356132cc09645ba9"
+    },
+    {
+      "path": "art/ch-an-turnaround.svg",
+      "bytes": 10746,
+      "sha256": "d265a4f04cf292909105a16d457c32b742a39f8eab1059c084b19bf15b712925"
+    },
+    {
+      "path": "art/ch-linh-turnaround.svg",
+      "bytes": 11134,
+      "sha256": "dde358a1d27741df9738e986a6b52ca3535b94f98e6cb905e91f779852a5e8d0"
+    },
+    {
+      "path": "art/ch-minh-turnaround.svg",
+      "bytes": 10780,
+      "sha256": "f92e1e6a53530dd539ea9bde8f335decdded058815ded1baf1d1fe7ac588c4b9"
+    },
+    {
+      "path": "art/ch-sao-turnaround.svg",
+      "bytes": 5837,
+      "sha256": "c84a8607ebb0e97e06212f536c6ee4434c630dbd77d751c808803a4343dfcf3f"
+    }
+  ],
+  "notes": [
+    "Serve only behind staging authentication/authorization configured by the hosting layer.",
+    "The noindex meta tag is not an access-control mechanism.",
+    "No Render or staging deployment is performed by this package.",
+    "Character rights, owner visual approval, cultural/safeguarding/accessibility reviews remain pending."
+  ]
+}

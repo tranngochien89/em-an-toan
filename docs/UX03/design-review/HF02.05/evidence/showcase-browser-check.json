@@ -1,0 +1,57 @@
+{
+  "testedAt": "2026-12-04T06:33:06.527Z",
+  "browser": "Playwright Chromium",
+  "offline": true,
+  "viewports": [
+    {
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "columns": "328px"
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "columns": "358px"
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "columns": "360px 360px"
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "columns": "392px 392px 392px"
+    }
+  ],
+  "groups": [
+    {
+      "name": "showcase",
+      "cards": 12,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-a-school-and-river",
+      "cards": 4,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-b-neighborhood",
+      "cards": 4,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-c-community-and-home",
+      "cards": 4,
+      "allImagesLoaded": true
+    }
+  ],
+  "externalRequests": [],
+  "screenshots": [
+    "evidence/hf02-05-environment-showcase.png"
+  ]
+}

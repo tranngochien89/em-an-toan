@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF02.05",
+  "baseline": "3af46f617f1be3a496125bd7ce196f44547eea3b",
+  "date": "2026-12-04",
+  "visualDirection": "HF01.10 frozen brand direction; Mekong storybook landscape art, local Vietnamese settings, open game geometry",
+  "characters": [
+    {"id":"ENV-01","name":"Mekong canal bend","file":"BG-MEKONG-CANAL.png","setting":"Mekong Delta waterway","description":"A calm canal bend, tropical tree layers, modest riverside homes and a broad dry path in the foreground.","alt":"A quiet Mekong canal with leafy banks, small riverside homes and a sunlit walking path."},
+    {"id":"ENV-02","name":"School courtyard","file":"BG-SCHOOL-COURTYARD.png","setting":"Vietnamese primary school exterior","description":"Open tiled courtyard, school veranda, shade trees, plants and distant playground shapes.","alt":"An empty primary school courtyard with a veranda, shade trees and potted plants."},
+    {"id":"ENV-03","name":"School corridor","file":"BG-SCHOOL-CORRIDOR.png","setting":"Vietnamese school veranda","description":"Covered school corridor opens into a sunlit green courtyard, with broad clear tile floor.","alt":"A covered school corridor opening onto a leafy courtyard."},
+    {"id":"ENV-04","name":"Community library","file":"BG-COMMUNITY-LIBRARY.png","setting":"Local reading room","description":"Bright small library with blank book spines, low table, simple stools, windows and plants.","alt":"A welcoming community library with low bookshelves, a reading table and green views."},
+    {"id":"ENV-05","name":"Neighborhood lane","file":"BG-NEIGHBORHOOD-LANE.png","setting":"Mekong town residential street","description":"A quiet lane with modest homes, tropical plants and a parked bicycle away from the wide clear path.","alt":"A calm neighborhood lane lined with modest homes, trees and potted plants."},
+    {"id":"ENV-06","name":"Market courtyard","file":"BG-MARKET-COURTYARD.png","setting":"Neighborhood produce market","description":"Empty market courtyard with produce tables, plain awnings and open paved foreground.","alt":"A quiet neighborhood produce market with colorful fruit and vegetables under green and cream awnings."},
+    {"id":"ENV-07","name":"Community hall","file":"BG-COMMUNITY-HALL.png","setting":"Local multipurpose hall","description":"Open hall with shaded windows, benches pushed aside, plants and an uncluttered floor.","alt":"An airy local community hall with an open floor, simple benches and green shutters."},
+    {"id":"ENV-08","name":"Riverside park","file":"BG-RIVERSIDE-PARK.png","setting":"Vietnamese town public park","description":"Broad pedestrian path, benches, garden beds and a pond beyond a planted edge.","alt":"A leafy riverside park with benches, flowering trees and a broad walking path beside a pond."},
+    {"id":"ENV-09","name":"Clinic veranda","file":"BG-CLINIC-VERANDA.png","setting":"Neighborhood clinic exterior","description":"Calm covered clinic walkway with a bench, open courtyard and no medical imagery or signage.","alt":"A quiet neighborhood clinic veranda with a bench, plants and a sunny courtyard."},
+    {"id":"ENV-10","name":"Home courtyard","file":"BG-HOME-COURTYARD.png","setting":"Vietnamese family home","description":"Modest home veranda, tiled courtyard, potted herbs and fruit tree.","alt":"A modest Vietnamese home courtyard with a shaded veranda, fruit tree and potted herbs."},
+    {"id":"ENV-11","name":"Mango orchard","file":"BG-MANGO-ORCHARD.png","setting":"Mekong fruit orchard","description":"Rows of mango trees and flowering groundcover beside a broad dry path.","alt":"A quiet mango orchard with leafy rows, flowering plants and a broad path."},
+    {"id":"ENV-12","name":"Classroom","file":"BG-CLASSROOM.png","setting":"Vietnamese primary classroom","description":"Empty classroom with simple wooden desks, open windows, plants and a blank board.","alt":"An empty primary classroom with wooden desks, open green shutters and a blank chalkboard."}
+  ]
+}

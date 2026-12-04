@@ -1072,7 +1072,7 @@
       ],
       "acceptance": "Typed events, scoped subscriptions, unsubscribe and duplicate listener tests; no learner telemetry.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 41,
       "evidence": [
         {
@@ -1095,9 +1095,25 @@
           "tests": 72,
           "typecheck": "PASS including positive/negative typed event contracts",
           "path": "docs/UX03/design-review/HF03.02/evidence/npm-run-check.log"
+        },
+        {
+          "kind": "exact-ci",
+          "candidate": "72a71ab715b003d6ed003d333a24737667fa8381",
+          "ciRun": 47292268478,
+          "ciConclusion": "success",
+          "path": "docs/UX03/design-review/HF03.02/EVENT-BUS.md"
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/41"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/41",
+      "provisionalAcceptance": {
+        "candidate": "72a71ab715b003d6ed003d333a24737667fa8381",
+        "ciRun": 47292268478,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/design-review/HF03.02/EVENT-BUS.md",
+        "scope": "Typed synchronous in-memory event API, scoped subscriptions, idempotent unsubscribe and duplicate deduplication; six runtime tests and package typecheck negative contracts. No persistence, remote transport, learner telemetry, manual accessibility, phase approval or public release.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF03.03",

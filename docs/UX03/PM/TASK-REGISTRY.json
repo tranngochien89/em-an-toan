@@ -813,9 +813,43 @@
       ],
       "acceptance": "60+ distinct original transparent object sprites with collision/touch anchors, names and provenance.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 33,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "object-sprite-production",
+          "assetCount": 65,
+          "baseline": "de1b3c2553f94a74cdbf5c25585ac1fb53c67c90",
+          "provenance": "docs/UX03/design-review/HF02.06/ASSET-PROVENANCE-REGISTER.md",
+          "path": "docs/UX03/design-review/HF02.06/INTERACTIVE-OBJECT-ASSET-PRODUCTION.md",
+          "manifest": "docs/UX03/design-review/HF02.06/object-sprite-manifest.json"
+        },
+        {
+          "checks": "unique IDs/names/paths, SVG structure, transparent metadata, checksums, collision/touch bounds, 44 CSS px target, review gates",
+          "path": "docs/UX03/design-review/HF02.06/evidence/asset-validation.txt",
+          "kind": "asset-validation"
+        },
+        {
+          "kind": "offline-interactive-showcase-regression",
+          "groups": 5,
+          "viewports": [
+            360,
+            390,
+            768,
+            1440
+          ],
+          "screenshot": "docs/UX03/design-review/HF02.06/evidence/hf02-06-object-showcase.png",
+          "anchorInteraction": "PASS",
+          "externalRequests": 0,
+          "path": "docs/UX03/design-review/HF02.06/evidence/showcase-browser-check.json"
+        },
+        {
+          "result": "PASS",
+          "path": "docs/UX03/design-review/HF02.06/evidence/npm-run-check.log",
+          "command": "npm run check",
+          "kind": "repository-check"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/33"
     },
     {

@@ -1,0 +1,2 @@
+Manifest entries: 65; unique IDs: 65; named assets: 65; SVG paths: 65
+PASS: transparent SVG structure, unique names/IDs/paths, file hashes, anchor bounds, touch-size minimum and approval flags validated.

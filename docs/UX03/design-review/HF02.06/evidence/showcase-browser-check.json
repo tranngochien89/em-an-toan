@@ -1,0 +1,59 @@
+{
+  "testedAt": "2026-12-04T06:55:52.721Z",
+  "browser": "Playwright Chromium",
+  "offline": true,
+  "viewports": [
+    {
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440
+    }
+  ],
+  "groups": [
+    {
+      "name": "group-a-food-and-flora",
+      "cards": 13,
+      "anchorControl": "click PASS"
+    },
+    {
+      "name": "group-b-school-and-adventure",
+      "cards": 13,
+      "anchorControl": "click PASS"
+    },
+    {
+      "name": "group-c-home-and-weather",
+      "cards": 13,
+      "anchorControl": "click PASS"
+    },
+    {
+      "name": "group-d-safety-and-community",
+      "cards": 13,
+      "anchorControl": "click PASS"
+    },
+    {
+      "name": "group-e-nature-and-play",
+      "cards": 13,
+      "anchorControl": "click PASS"
+    }
+  ],
+  "externalRequests": [],
+  "spriteCount": 65,
+  "screenshots": [
+    "evidence/hf02-06-object-showcase.png"
+  ]
+}

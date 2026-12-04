@@ -26,3 +26,5 @@ export {parseActivity,evaluateActivity,type Activity,type Item,type ActivityResp
 export {validateRouteGraph,routeNext,evaluateRoute,type RouteGraph} from './route.ts';
 
 export {TypedEventBus,type EventListener,type EventPayloads,type EventScope,type GameEngineEvents} from './event-bus.ts';
+
+export {GameStateStore,type StateListener,type StateReducer} from './state-store.ts';

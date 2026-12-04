@@ -1127,10 +1127,61 @@
       ],
       "acceptance": "Single authoritative shared state contract, immutable transitions, safe reset; no duplicate correctness engine.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "PROVISIONAL_PASS",
       "issue": 42,
-      "evidence": [],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"
+      "evidence": [
+        {
+          "kind": "single-authority-shared-state",
+          "baseline": "63ac625d7e1c429a0976d6fcf9876c59c1d28c9a",
+          "path": "docs/UX03/design-review/HF03.03/STATE-STORE.md",
+          "implementation": "packages/game-engine/src/state-store.ts",
+          "runtimeIntegration": "apps/web/src/components/ux03/experience.tsx",
+          "reducer": "apps/web/src/lib/ux03-model.ts"
+        },
+        {
+          "kind": "state-store-tests",
+          "result": "PASS",
+          "testCount": 6,
+          "path": "docs/UX03/design-review/HF03.03/evidence/state-store-test.txt"
+        },
+        {
+          "kind": "browser-runtime-regression",
+          "result": "PASS",
+          "projects": [
+            "desktop",
+            "mobile"
+          ],
+          "path": "docs/UX03/design-review/HF03.03/evidence/browser-runtime-regression.txt"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "tests": 78,
+          "typecheck": "PASS including invalid action/reset contracts",
+          "path": "docs/UX03/design-review/HF03.03/evidence/npm-run-check.log"
+        },
+        {
+          "kind": "exact-head-ci",
+          "result": "PASS",
+          "candidate": "3534f083545fcde3700726b6e8e5946132713351",
+          "ciRun": "47295253551",
+          "ciConclusion": "success",
+          "ciUrl": "https://github.com/tranngochien89/em-an-toan/actions/runs/47295253551",
+          "scope": "technical-only",
+          "phaseReviewPending": true
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42",
+      "provisionalAcceptance": {
+        "decision": "technical-only",
+        "candidate": "3534f083545fcde3700726b6e8e5946132713351",
+        "ciRun": 47295253551,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/design-review/HF03.03/STATE-STORE.md",
+        "scope": "Immutable shared state store delegating all transitions to the existing authoritative UX03 reducer; six unit tests, desktop/mobile runtime regression, npm run check 78 tests, exact CI PASS. Phase review and all external approvals remain pending.",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF03.04",

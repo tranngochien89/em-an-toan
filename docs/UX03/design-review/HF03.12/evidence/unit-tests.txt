@@ -1,0 +1,13 @@
+✔ audio starts only when explicitly requested and selects a local Vietnamese voice (1.9705ms)
+✔ missing local Vietnamese voice fails safely and preserves visible text guidance (0.204ms)
+✔ stop cancels speech and suppresses stale completion callbacks (0.2114ms)
+✔ new playback cancels the prior utterance and unsupported platform uses text fallback (0.2184ms)
+✔ disposed manager cannot restart speech and disposal is idempotent (0.2058ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 148.1361

@@ -1,0 +1,23 @@
+[WebServer] (node:42652) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:42868) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 6 tests using 2 workers
+
+(node:29408) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:21468) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [desktop] › tests\e2e\ux03.spec.ts:18:1 › UX03 asset showcase uses all fifteen native contracts and DOM fallback (2.1s)
+  ok 3 [desktop] › tests\e2e\ux03.spec.ts:23:1 › UX03 narration is opt-in, captioned and cancelled when leaving its scene (2.7s)
+(node:44300) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [desktop] › tests\e2e\ux03.spec.ts:4:1 › UX03 real landscape adventure and accessible discovery, journal, collection (5.7s)
+(node:31828) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › tests\e2e\ux03.spec.ts:18:1 › UX03 asset showcase uses all fifteen native contracts and DOM fallback (1.7s)
+  ok 4 [mobile] › tests\e2e\ux03.spec.ts:4:1 › UX03 real landscape adventure and accessible discovery, journal, collection (5.3s)
+  ok 6 [mobile] › tests\e2e\ux03.spec.ts:23:1 › UX03 narration is opt-in, captioned and cancelled when leaving its scene (2.4s)
+
+  6 passed (16.6s)

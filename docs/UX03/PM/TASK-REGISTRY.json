@@ -1337,10 +1337,63 @@
       ],
       "acceptance": "Opt-in audio and local Vietnamese voice; stop on exit; no network TTS, accessible captions.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "PROVISIONAL_PASS",
       "issue": 51,
-      "evidence": [],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/51"
+      "evidence": [
+        {
+          "kind": "local-audio-manager-contract",
+          "result": "PASS",
+          "path": "docs/UX03/design-review/HF03.12/AUDIO-MANAGER.md",
+          "implementation": "apps/web/src/lib/audio-manager.ts",
+          "runtimeIntegration": "apps/web/src/components/ux03/experience.tsx",
+          "remoteTts": false,
+          "textFallback": true
+        },
+        {
+          "kind": "audio-manager-unit-tests",
+          "result": "PASS",
+          "testCount": 5,
+          "path": "docs/UX03/design-review/HF03.12/evidence/unit-tests.txt"
+        },
+        {
+          "kind": "browser-regression",
+          "result": "PASS",
+          "projects": ["desktop", "mobile"],
+          "testCount": 16,
+          "portraitViewportCases": 150,
+          "path": "docs/UX03/design-review/HF03.12/evidence/browser-regression.txt"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "tests": 83,
+          "typecheck": "PASS",
+          "build": "PASS",
+          "staticExport": "PASS",
+          "path": "docs/UX03/design-review/HF03.12/evidence/npm-run-check.log"
+        },
+        {
+          "kind": "exact-head-ci",
+          "result": "PASS",
+          "candidate": "b724c53d09635101e2bdae0612f57241169cb2ab",
+          "ciRun": 47300186829,
+          "ciConclusion": "success",
+          "ciUrl": "https://github.com/tranngochien89/em-an-toan/actions/runs/47300186829",
+          "scope": "technical-only",
+          "phaseReviewPending": true
+        }
+      ],
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/51",
+      "provisionalAcceptance": {
+        "decision": "technical-only",
+        "candidate": "b724c53d09635101e2bdae0612f57241169cb2ab",
+        "ciRun": 47300186829,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/design-review/HF03.12/AUDIO-MANAGER.md",
+        "scope": "User-initiated local Vietnamese speech only; no remote TTS; visible text fallback; cancellation on playback replacement and scene cleanup; five unit tests, sixteen desktop/mobile UX03 browser regressions including 150 portrait cases; npm run check 83 tests; exact CI pass. Physical device, pronunciation, screen reader, safeguarding and HF03 phase review remain pending.",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF03.13",

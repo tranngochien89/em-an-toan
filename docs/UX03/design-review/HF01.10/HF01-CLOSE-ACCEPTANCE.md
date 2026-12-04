@@ -4,7 +4,7 @@
 
 ## Corrective candidate FIX01–FIX04 — current local verification
 
-**State: technical PASS locally; exact GitHub CI for the correction candidate pending.** The fetched source base was `8df3202af151d989e7e006eeec69dba2c8e0c5bc`; acceptance status will only be restored after the pushed SHA receives successful exact CI.
+**State: technical PASS locally; exact GitHub CI for the correction candidate pending.** The correction candidate is `f42a2fea0353e78c9ea25331facdc86fa762dbf9`, based on `8df3202af151d989e7e006eeec69dba2c8e0c5bc`; acceptance status will only be restored after the pushed SHA receives successful exact CI.
 
 Machine-readable verification record: [`EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json`](../../PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json). It distinguishes local tests from pending exact CI and preserves the device, accessibility, asset-rights, content and owner-approval limits.
 

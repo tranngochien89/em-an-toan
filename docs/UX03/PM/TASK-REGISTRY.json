@@ -207,7 +207,8 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING"
+          "exactCi": "PENDING",
+          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21",
@@ -299,7 +300,8 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING"
+          "exactCi": "PENDING",
+          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23",
@@ -342,7 +344,8 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING"
+          "exactCi": "PENDING",
+          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24",
@@ -384,7 +387,8 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING"
+          "exactCi": "PENDING",
+          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/25",
@@ -462,7 +466,8 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING"
+          "exactCi": "PENDING",
+          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26",

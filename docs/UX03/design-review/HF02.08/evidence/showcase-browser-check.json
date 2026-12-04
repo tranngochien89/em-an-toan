@@ -1,0 +1,55 @@
+{
+  "testedAt": "2026-12-04T07:09:42.599Z",
+  "browser": "Playwright Chromium",
+  "offline": true,
+  "assets": 64,
+  "groups": [
+    {
+      "name": "group-a-surfaces",
+      "assets": 20,
+      "offline": true
+    },
+    {
+      "name": "group-b-icons-and-status",
+      "assets": 20,
+      "offline": true
+    },
+    {
+      "name": "group-c-controls",
+      "assets": 24,
+      "offline": true
+    }
+  ],
+  "semanticControls": {
+    "actualButtons": 4,
+    "nativeDisabled": true,
+    "keyboardFocus": true,
+    "hoverSpecimen": true
+  },
+  "viewports": [
+    {
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440
+    }
+  ],
+  "externalRequests": [],
+  "screenshots": [
+    "evidence/hf02-08-ui-showcase.png"
+  ]
+}

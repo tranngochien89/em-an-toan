@@ -1,0 +1,38 @@
+{
+  "task": "EAT-UX03-HF02.08",
+  "baseline": "7f95df6625b77c11414f9fa69682f8935186b7eb",
+  "date": "2026-12-04",
+  "style": "HF01.10 frozen Em An Toàn vector UI direction; forest outline, parchment cream, river green, ochre and leaf accents",
+  "surfaces": [
+    ["SURFACE-PANEL-PARCHMENT","Parchment panel","panel","#FFF3D8","double-border"],
+    ["SURFACE-PANEL-FOREST","Forest panel","panel","#173F34","corner-leaf"],
+    ["SURFACE-PANEL-RIVER","River panel","panel","#32745B","double-border"],
+    ["SURFACE-PANEL-SOFT","Soft cream panel","panel","#FFF9EA","corner-leaf"],
+    ["SURFACE-DIALOGUE-PLAYER","Player dialogue surface","speech","#FFF3D8","tail-left"],
+    ["SURFACE-DIALOGUE-HELPER","Helper dialogue surface","speech","#E5F0DE","tail-right"],
+    ["SURFACE-DIALOGUE-MASCOT","Mascot dialogue surface","speech","#FFF3D8","tail-star"],
+    ["SURFACE-TOOLTIP","Tooltip surface","tooltip","#173F34","pointer-bottom"],
+    ["SURFACE-POPOVER","Popover surface","popover","#FFF9EA","pointer-top"],
+    ["SURFACE-CARD","Default card surface","card","#FFF9EA","corner-leaf"],
+    ["SURFACE-CARD-SELECTED","Selected card surface","card","#E5F0DE","selection-ring"],
+    ["SURFACE-CARD-DISABLED","Disabled card surface","card","#E6E2D7","muted-border"],
+    ["SURFACE-LIST-ROW","List row surface","row","#FFF9EA","divider-bottom"],
+    ["SURFACE-LIST-ROW-SELECTED","Selected list row surface","row","#E5F0DE","selection-ring"],
+    ["SURFACE-DIVIDER-ORNATE","Ornate divider","divider","#E8BD64","leaf-center"],
+    ["SURFACE-FRAME-PORTRAIT","Portrait frame","frame","#E8BD64","inner-cream"],
+    ["SURFACE-FRAME-MAP","Map frame","frame","#A9C88C","inner-paper"],
+    ["SURFACE-TAB-INACTIVE","Inactive tab","tab","#E5E0D2","bottom-only"],
+    ["SURFACE-TAB-ACTIVE","Active tab","tab","#FFF3D8","raised-top"],
+    ["SURFACE-QUEST-HEADER","Quest header plate","banner","#173F34","side-leaves"]
+  ],
+  "icons": [
+    ["ICON-BACK","Back arrow","back"],["ICON-MAP","Map","map"],["ICON-BOOK","Book","book"],["ICON-HELP","Help","help"],["ICON-PAUSE","Pause","pause"],["ICON-SOUND","Sound on","sound"],["ICON-MUTE","Muted sound","mute"],["ICON-CAPTION","Captions","caption"],["ICON-ACCESSIBILITY","Accessibility","accessibility"],["ICON-SEARCH","Search","search"],["ICON-INVENTORY","Inventory","inventory"],["ICON-EXIT","Exit","exit"]
+  ],
+  "status": [
+    ["STATUS-INFO","Information","info","#32745B"],["STATUS-CAUTION","Caution","caution","#E8BD64"],["STATUS-SUCCESS","Success","success","#A9C88C"],["STATUS-ERROR","Unavailable","unavailable","#D97870"],["STATUS-LOCKED","Locked","locked","#8A8A7C"],["STATUS-CURRENT","Current","current","#32745B"],["STATUS-COMPLETE","Complete","complete","#A9C88C"],["STATUS-HINT","Hint","hint","#E8BD64"]
+  ],
+  "buttonFamilies": [
+    ["BUTTON-PRIMARY","Primary action","#32745B"],["BUTTON-SECONDARY","Secondary action","#FFF3D8"],["BUTTON-ICON","Icon action","#E5F0DE"],["BUTTON-CHOICE","Choice action","#FFF9EA"],["BUTTON-NAV","Navigation action","#173F34"],["BUTTON-TOGGLE","Toggle action","#E5F0DE"]
+  ],
+  "states": ["normal","hover","focus","disabled"]
+}

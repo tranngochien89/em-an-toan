@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF02.08",
+  "baseline": "7f95df6625b77c11414f9fa69682f8935186b7eb",
+  "generatedOn": "2026-12-04",
+  "style": "HF01.10 frozen Em An Toàn vector UI direction; forest outline, parchment cream, river green, ochre and leaf accents",
+  "purpose": "Review-only game UI asset library. UI controls remain semantic DOM.",
+  "rightsClearance": "PENDING_SPECIALIST_REVIEW",
+  "vectorContract": "SVG viewBox vectors; scalable without raster slice seams. Preserve minimum line width and internal padding when scaling.",
+  "states": [
+    "normal",
+    "hover",
+    "focus",
+    "disabled"
+  ],
+  "controlsRemainSemanticDOM": true,
+  "assets": [
+    {
+      "id": "SURFACE-PANEL-PARCHMENT",
+      "name": "Parchment panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-PARCHMENT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "65a5b1beda07df33c4e50ee49cf121bf592477f79310de295ca2000fcc3412dc",
+      "bytes": 576,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-FOREST",
+      "name": "Forest panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-FOREST.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0809fb1ec3bd7a0039ad5ca49800b2b3ea6cd3d47c7b668fa4a3cad6dd2bb197",
+      "bytes": 693,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-RIVER",
+      "name": "River panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-RIVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5734779777dd2c7f79de1ca2bedd4af6e80f2fb62c2add2f2bf8836bc8356367",
+      "bytes": 568,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-SOFT",
+      "name": "Soft cream panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-SOFT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0a0a071d24b9feb3a7e7a0351ec99a62041b2c5bdd1605af4b4105628092bd46",
+      "bytes": 701,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-PLAYER",
+      "name": "Player dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-PLAYER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a41977156ef8a522e9a5875a4e1190e61373f3e79f451b76b039202162622388",
+      "bytes": 677,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-HELPER",
+      "name": "Helper dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-HELPER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "21f50bb6b613b56f20f7cd0cae079a327ab821d3f047cb8dd865d783815c9feb",
+      "bytes": 675,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-MASCOT",
+      "name": "Mascot dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-MASCOT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ec2478ff60bb4e6f949b8b0ea70de191dcb7c344ad9c956625328c93c92fad8d",
+      "bytes": 712,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TOOLTIP",
+      "name": "Tooltip surface",
+      "category": "surface",
+      "kind": "tooltip",
+      "file": "art/SURFACE-TOOLTIP.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "9b1ec7795ef958cf6a9ae8805d32209370ac06a2014850c82fdb9953125cbb50",
+      "bytes": 657,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-POPOVER",
+      "name": "Popover surface",
+      "category": "surface",
+      "kind": "popover",
+      "file": "art/SURFACE-POPOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5fb6dacf62d1855090b78471a09b27dd4e0d693841d9b3b90f341ef0a72ee4d8",
+      "bytes": 657,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD",
+      "name": "Default card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "3aeba676a248fe456f7d4f23a985fb7aca9764dfa424de856d6336bf753a982b",
+      "bytes": 709,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD-SELECTED",
+      "name": "Selected card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD-SELECTED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "61cb3b6fa8980829ee9f1cb7fefbb6d1acc6c24dd72dbdf276af773b68eb6219",
+      "bytes": 714,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD-DISABLED",
+      "name": "Disabled card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fb6efe862f5d1321d9b1c5bd6a7eff27af881ff82e12f78425054918cedf9f13",
+      "bytes": 588,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-LIST-ROW",
+      "name": "List row surface",
+      "category": "surface",
+      "kind": "row",
+      "file": "art/SURFACE-LIST-ROW.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "6c3d93883f8efb25a2bc846102c5d3ec0bafdc66f4bfa2d11c633d87e052c364",
+      "bytes": 578,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-LIST-ROW-SELECTED",
+      "name": "Selected list row surface",
+      "category": "surface",
+      "kind": "row",
+      "file": "art/SURFACE-LIST-ROW-SELECTED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "3ade914a5817769d79a79d1aba654652df065f7ee8c8dc02355ce23c70ba44c7",
+      "bytes": 722,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIVIDER-ORNATE",
+      "name": "Ornate divider",
+      "category": "surface",
+      "kind": "divider",
+      "file": "art/SURFACE-DIVIDER-ORNATE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5d69249372f4976f75aa1858c07ad098d0d44f37d9a30cc1ef572dcb3610b737",
+      "bytes": 817,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-FRAME-PORTRAIT",
+      "name": "Portrait frame",
+      "category": "surface",
+      "kind": "frame",
+      "file": "art/SURFACE-FRAME-PORTRAIT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "e0e3365d9a70e6d632c302a82dfa42f7ecae7fb6824ab81b68d7d9260677a63f",
+      "bytes": 676,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-FRAME-MAP",
+      "name": "Map frame",
+      "category": "surface",
+      "kind": "frame",
+      "file": "art/SURFACE-FRAME-MAP.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0a003a6c04501e9d3f455e0189c8331cb9935881592c6ef868e726782c6a5c5a",
+      "bytes": 666,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TAB-INACTIVE",
+      "name": "Inactive tab",
+      "category": "surface",
+      "kind": "tab",
+      "file": "art/SURFACE-TAB-INACTIVE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "55a0483455dc6a367480537d353b5a0adabafb2eb90134063704c9d7118aa326",
+      "bytes": 628,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TAB-ACTIVE",
+      "name": "Active tab",
+      "category": "surface",
+      "kind": "tab",
+      "file": "art/SURFACE-TAB-ACTIVE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "6a5bac187d75c7ce929af548355f6d3452a89665dea6d946c4bc80c5b0617fdc",
+      "bytes": 623,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-QUEST-HEADER",
+      "name": "Quest header plate",
+      "category": "surface",
+      "kind": "banner",
+      "file": "art/SURFACE-QUEST-HEADER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8555edd2938328e2957ef36446863ee64fcc511c18bf3c6b5bd98dad604bb5b1",
+      "bytes": 762,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    }
+  ],
+  "package": "group-a-surfaces"
+}

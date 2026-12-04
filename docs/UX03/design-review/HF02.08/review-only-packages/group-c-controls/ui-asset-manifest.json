@@ -1,0 +1,692 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF02.08",
+  "baseline": "7f95df6625b77c11414f9fa69682f8935186b7eb",
+  "generatedOn": "2026-12-04",
+  "style": "HF01.10 frozen Em An Toàn vector UI direction; forest outline, parchment cream, river green, ochre and leaf accents",
+  "purpose": "Review-only game UI asset library. UI controls remain semantic DOM.",
+  "rightsClearance": "PENDING_SPECIALIST_REVIEW",
+  "vectorContract": "SVG viewBox vectors; scalable without raster slice seams. Preserve minimum line width and internal padding when scaling.",
+  "states": [
+    "normal",
+    "hover",
+    "focus",
+    "disabled"
+  ],
+  "controlsRemainSemanticDOM": true,
+  "assets": [
+    {
+      "id": "BUTTON-PRIMARY-NORMAL",
+      "name": "Primary action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ceeb7d505bb493aa6843ae472b011a97b760d540f2123b61d21b47999ee7a053",
+      "bytes": 546,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-HOVER",
+      "name": "Primary action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ea4af803e74d1c25febc82c80d7ba8b2e1b76f65c70bae52b4f6e7686c993128",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-FOCUS",
+      "name": "Primary action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5c7377e6584eba0e58c2474735a2a270f557c32b10beff502647d766c55e6d4a",
+      "bytes": 645,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-DISABLED",
+      "name": "Primary action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "53039be49ed8d435b851569920042b222e849a1512f420eccb627bb18f45f780",
+      "bytes": 548,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-NORMAL",
+      "name": "Secondary action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "66b3e5ffb52294b2ce19b7539b8b227612681d51be5d210be5c938365fb20b83",
+      "bytes": 550,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-HOVER",
+      "name": "Secondary action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8b550b32b5ab85ed0e127eefc440d34ee28a9d57f206d06d250be17d53443c78",
+      "bytes": 548,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-FOCUS",
+      "name": "Secondary action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "19cd6b6217bf69d40f57cdc9557819e87936b27fc765be67a121ae98c0a1276a",
+      "bytes": 649,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-DISABLED",
+      "name": "Secondary action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5dd3162473bc3b0603c867ad1007540ca13ee75963e5431c18b80286e1c3f60f",
+      "bytes": 552,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-NORMAL",
+      "name": "Icon action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "dc222c2259957c94ca5dac84a5f2364f7e31dd4b31b7e715e036ea0db82dce0f",
+      "bytes": 542,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-HOVER",
+      "name": "Icon action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a4beeca7dda790d5056b0c5ffd8604acc69c1d4bc8d7dd2b9dc85755df79d6e8",
+      "bytes": 540,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-FOCUS",
+      "name": "Icon action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fefb5d0b057fab42440294568bb9c8e12b05eb65f10d2ea2e5bbb80470aeffd9",
+      "bytes": 641,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-DISABLED",
+      "name": "Icon action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "852f32ae01f2758d38d3f35820d0effb8c9f1fe2906370393c7908621b2215ef",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-NORMAL",
+      "name": "Choice action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "cbf287db824ee0462615b57a05cd64874961d2818d29562efa38725f0d4dda21",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-HOVER",
+      "name": "Choice action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a64b451ed17fa0df35f53acb33953025602492608d16f10f39bb8d21d4bb36bb",
+      "bytes": 542,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-FOCUS",
+      "name": "Choice action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "d14fa022f6585756d79eddf588fe730a9a11ceac34f70b06923774e1f23581ed",
+      "bytes": 643,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-DISABLED",
+      "name": "Choice action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "b0bf2f55dfa68e421a4be43a8e9baac0f0d4a9bad05648f679782205372db747",
+      "bytes": 546,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-NORMAL",
+      "name": "Navigation action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fa08b19626fdd70f1f1278bbdfe768b5a0f26d0e88fb259b0a9660e247209a43",
+      "bytes": 688,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-HOVER",
+      "name": "Navigation action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a29252d78ffd6f6a0f3b879eea03d1a64ddc24795b8c0685814e9cc1d8183190",
+      "bytes": 686,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-FOCUS",
+      "name": "Navigation action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8a49c137a74c2a93cccc05d1dc4f71a46a4209adf1fc85dc7615aaca904c75dc",
+      "bytes": 787,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-DISABLED",
+      "name": "Navigation action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "7de7b5d58a64c56789db96133014a27a19f8adb37c8a6293a46d9879b0cd617b",
+      "bytes": 690,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-NORMAL",
+      "name": "Toggle action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "92ccbe5b2d30179379832197569a2767890d49bd735cb0c530227ae13bd3350b",
+      "bytes": 694,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-HOVER",
+      "name": "Toggle action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "f37a065069a18d45c9dd11700f880212df911b37ee324868fae4dd589fd3526e",
+      "bytes": 692,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-FOCUS",
+      "name": "Toggle action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "d414eb2376eebd9a65e1ad1b9b2e75d6b2fa3c98183198dc8226806f4e3e7d45",
+      "bytes": 793,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-DISABLED",
+      "name": "Toggle action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "78121b0bf0c2c2c9522719c1cf601eed013d2d8076da5cc5dc4a5c39fd8565e1",
+      "bytes": 696,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    }
+  ],
+  "package": "group-c-controls"
+}

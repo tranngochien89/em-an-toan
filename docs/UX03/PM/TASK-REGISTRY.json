@@ -882,9 +882,44 @@
       ],
       "acceptance": "40+ UI assets with state variants, 9-slice or vector contracts; controls remain semantic DOM.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 35,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "game-ui-asset-production",
+          "assetCount": 64,
+          "buttonFamilies": 6,
+          "stateVariants": 24,
+          "baseline": "7f95df6625b77c11414f9fa69682f8935186b7eb",
+          "path": "docs/UX03/design-review/HF02.08/GAME-UI-ASSET-PRODUCTION.md",
+          "manifest": "docs/UX03/design-review/HF02.08/ui-asset-manifest.json",
+          "provenance": "docs/UX03/design-review/HF02.08/ASSET-PROVENANCE-REGISTER.md"
+        },
+        {
+          "kind": "asset-validation",
+          "checks": "unique IDs/paths, SVG structure and accessible title/description, checksums, state variants, semantic DOM contract, review gates",
+          "path": "docs/UX03/design-review/HF02.08/evidence/asset-validation.txt"
+        },
+        {
+          "kind": "offline-showcase-regression",
+          "groups": 3,
+          "viewports": [
+            360,
+            390,
+            768,
+            1440
+          ],
+          "screenshot": "docs/UX03/design-review/HF02.08/evidence/hf02-08-ui-showcase.png",
+          "externalRequests": 0,
+          "path": "docs/UX03/design-review/HF02.08/evidence/showcase-browser-check.json"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "path": "docs/UX03/design-review/HF02.08/evidence/npm-run-check.log"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/35"
     },
     {

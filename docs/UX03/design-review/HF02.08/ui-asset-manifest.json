@@ -1,0 +1,1691 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF02.08",
+  "baseline": "7f95df6625b77c11414f9fa69682f8935186b7eb",
+  "generatedOn": "2026-12-04",
+  "style": "HF01.10 frozen Em An Toàn vector UI direction; forest outline, parchment cream, river green, ochre and leaf accents",
+  "purpose": "Review-only game UI asset library. UI controls remain semantic DOM.",
+  "rightsClearance": "PENDING_SPECIALIST_REVIEW",
+  "vectorContract": "SVG viewBox vectors; scalable without raster slice seams. Preserve minimum line width and internal padding when scaling.",
+  "states": [
+    "normal",
+    "hover",
+    "focus",
+    "disabled"
+  ],
+  "controlsRemainSemanticDOM": true,
+  "assets": [
+    {
+      "id": "SURFACE-PANEL-PARCHMENT",
+      "name": "Parchment panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-PARCHMENT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "65a5b1beda07df33c4e50ee49cf121bf592477f79310de295ca2000fcc3412dc",
+      "bytes": 576,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-FOREST",
+      "name": "Forest panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-FOREST.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0809fb1ec3bd7a0039ad5ca49800b2b3ea6cd3d47c7b668fa4a3cad6dd2bb197",
+      "bytes": 693,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-RIVER",
+      "name": "River panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-RIVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5734779777dd2c7f79de1ca2bedd4af6e80f2fb62c2add2f2bf8836bc8356367",
+      "bytes": 568,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-PANEL-SOFT",
+      "name": "Soft cream panel",
+      "category": "surface",
+      "kind": "panel",
+      "file": "art/SURFACE-PANEL-SOFT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0a0a071d24b9feb3a7e7a0351ec99a62041b2c5bdd1605af4b4105628092bd46",
+      "bytes": 701,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-PLAYER",
+      "name": "Player dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-PLAYER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a41977156ef8a522e9a5875a4e1190e61373f3e79f451b76b039202162622388",
+      "bytes": 677,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-HELPER",
+      "name": "Helper dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-HELPER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "21f50bb6b613b56f20f7cd0cae079a327ab821d3f047cb8dd865d783815c9feb",
+      "bytes": 675,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIALOGUE-MASCOT",
+      "name": "Mascot dialogue surface",
+      "category": "surface",
+      "kind": "speech",
+      "file": "art/SURFACE-DIALOGUE-MASCOT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ec2478ff60bb4e6f949b8b0ea70de191dcb7c344ad9c956625328c93c92fad8d",
+      "bytes": 712,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TOOLTIP",
+      "name": "Tooltip surface",
+      "category": "surface",
+      "kind": "tooltip",
+      "file": "art/SURFACE-TOOLTIP.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "9b1ec7795ef958cf6a9ae8805d32209370ac06a2014850c82fdb9953125cbb50",
+      "bytes": 657,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-POPOVER",
+      "name": "Popover surface",
+      "category": "surface",
+      "kind": "popover",
+      "file": "art/SURFACE-POPOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5fb6dacf62d1855090b78471a09b27dd4e0d693841d9b3b90f341ef0a72ee4d8",
+      "bytes": 657,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD",
+      "name": "Default card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "3aeba676a248fe456f7d4f23a985fb7aca9764dfa424de856d6336bf753a982b",
+      "bytes": 709,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD-SELECTED",
+      "name": "Selected card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD-SELECTED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "61cb3b6fa8980829ee9f1cb7fefbb6d1acc6c24dd72dbdf276af773b68eb6219",
+      "bytes": 714,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-CARD-DISABLED",
+      "name": "Disabled card surface",
+      "category": "surface",
+      "kind": "card",
+      "file": "art/SURFACE-CARD-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fb6efe862f5d1321d9b1c5bd6a7eff27af881ff82e12f78425054918cedf9f13",
+      "bytes": 588,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-LIST-ROW",
+      "name": "List row surface",
+      "category": "surface",
+      "kind": "row",
+      "file": "art/SURFACE-LIST-ROW.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "6c3d93883f8efb25a2bc846102c5d3ec0bafdc66f4bfa2d11c633d87e052c364",
+      "bytes": 578,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-LIST-ROW-SELECTED",
+      "name": "Selected list row surface",
+      "category": "surface",
+      "kind": "row",
+      "file": "art/SURFACE-LIST-ROW-SELECTED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "3ade914a5817769d79a79d1aba654652df065f7ee8c8dc02355ce23c70ba44c7",
+      "bytes": 722,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-DIVIDER-ORNATE",
+      "name": "Ornate divider",
+      "category": "surface",
+      "kind": "divider",
+      "file": "art/SURFACE-DIVIDER-ORNATE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5d69249372f4976f75aa1858c07ad098d0d44f37d9a30cc1ef572dcb3610b737",
+      "bytes": 817,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-FRAME-PORTRAIT",
+      "name": "Portrait frame",
+      "category": "surface",
+      "kind": "frame",
+      "file": "art/SURFACE-FRAME-PORTRAIT.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "e0e3365d9a70e6d632c302a82dfa42f7ecae7fb6824ab81b68d7d9260677a63f",
+      "bytes": 676,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-FRAME-MAP",
+      "name": "Map frame",
+      "category": "surface",
+      "kind": "frame",
+      "file": "art/SURFACE-FRAME-MAP.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "0a003a6c04501e9d3f455e0189c8331cb9935881592c6ef868e726782c6a5c5a",
+      "bytes": 666,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TAB-INACTIVE",
+      "name": "Inactive tab",
+      "category": "surface",
+      "kind": "tab",
+      "file": "art/SURFACE-TAB-INACTIVE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "55a0483455dc6a367480537d353b5a0adabafb2eb90134063704c9d7118aa326",
+      "bytes": 628,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-TAB-ACTIVE",
+      "name": "Active tab",
+      "category": "surface",
+      "kind": "tab",
+      "file": "art/SURFACE-TAB-ACTIVE.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "6a5bac187d75c7ce929af548355f6d3452a89665dea6d946c4bc80c5b0617fdc",
+      "bytes": 623,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "SURFACE-QUEST-HEADER",
+      "name": "Quest header plate",
+      "category": "surface",
+      "kind": "banner",
+      "file": "art/SURFACE-QUEST-HEADER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 512,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 512",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8555edd2938328e2957ef36446863ee64fcc511c18bf3c6b5bd98dad604bb5b1",
+      "bytes": 762,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-BACK",
+      "name": "Back arrow",
+      "category": "icon",
+      "kind": "back",
+      "file": "art/ICON-BACK.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "240e61fb7e3889144e0b56fea2c7ab1a002803982b7d2f9d175f236fe7d211bf",
+      "bytes": 374,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-MAP",
+      "name": "Map",
+      "category": "icon",
+      "kind": "map",
+      "file": "art/ICON-MAP.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "19bc55202dab7a5d17cb42144f2bf06a28c4a32101bd1c2970374d4a69473f25",
+      "bytes": 441,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-BOOK",
+      "name": "Book",
+      "category": "icon",
+      "kind": "book",
+      "file": "art/ICON-BOOK.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "1b5c9d20bac4a9afae6554c81db6a9abdafe4a5239eb7d521626efee1c64c414",
+      "bytes": 442,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-HELP",
+      "name": "Help",
+      "category": "icon",
+      "kind": "help",
+      "file": "art/ICON-HELP.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "17b260d780b12f26608a0a243d437c19c74900b56854934b8ab6f8ac438fa5e0",
+      "bytes": 429,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-PAUSE",
+      "name": "Pause",
+      "category": "icon",
+      "kind": "pause",
+      "file": "art/ICON-PAUSE.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "e31890e40bee23238498118038ecc97c0a6439118a4c6287e0496d1c2dcfc92f",
+      "bytes": 373,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-SOUND",
+      "name": "Sound on",
+      "category": "icon",
+      "kind": "sound",
+      "file": "art/ICON-SOUND.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a1d470304cb1226507d56ef4726704dbe14230fee9db8b8904d87d1e21f7fdd4",
+      "bytes": 409,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-MUTE",
+      "name": "Muted sound",
+      "category": "icon",
+      "kind": "mute",
+      "file": "art/ICON-MUTE.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ab8a4488ed9d828511161ac2b9219c89a57d546ce995e5a0ebefdf5a89fb98eb",
+      "bytes": 399,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-CAPTION",
+      "name": "Captions",
+      "category": "icon",
+      "kind": "caption",
+      "file": "art/ICON-CAPTION.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "88c67a1b84676a5cc5718f693530f6855dda65e81e68ca93b9718c6478bb3986",
+      "bytes": 429,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-ACCESSIBILITY",
+      "name": "Accessibility",
+      "category": "icon",
+      "kind": "accessibility",
+      "file": "art/ICON-ACCESSIBILITY.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "9513c33cc3580698f0fb6a98640e96c5883355ab0b7e7418e577608628a1db99",
+      "bytes": 463,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-SEARCH",
+      "name": "Search",
+      "category": "icon",
+      "kind": "search",
+      "file": "art/ICON-SEARCH.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "6644958e68ea322f1f89159ae79e029666ae1a2aefdcda915ef24bbca161aff4",
+      "bytes": 389,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-INVENTORY",
+      "name": "Inventory",
+      "category": "icon",
+      "kind": "inventory",
+      "file": "art/ICON-INVENTORY.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "e7828c50c78e6c6e788a5b569d33189672285ebaa06de323d4172bb05124e953",
+      "bytes": 445,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "ICON-EXIT",
+      "name": "Exit",
+      "category": "icon",
+      "kind": "exit",
+      "file": "art/ICON-EXIT.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "20455291a0e9973e350acfa689bd7a284460921badd30e0a797da66354781373",
+      "bytes": 382,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-INFO",
+      "name": "Information",
+      "category": "status",
+      "kind": "info",
+      "file": "art/STATUS-INFO.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "4fb13800519604a321186a275419546b355097fbf28de96155babf20133f02aa",
+      "bytes": 446,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-CAUTION",
+      "name": "Caution",
+      "category": "status",
+      "kind": "caution",
+      "file": "art/STATUS-CAUTION.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "04c07907a6804ae8c66de96933b9a74ad397db3c34213951697dc036560592c3",
+      "bytes": 464,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-SUCCESS",
+      "name": "Success",
+      "category": "status",
+      "kind": "success",
+      "file": "art/STATUS-SUCCESS.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "00c21493d735a4245afc43c5e2628fd8c54a69b1408fc77b63782d58a37af948",
+      "bytes": 447,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-ERROR",
+      "name": "Unavailable",
+      "category": "status",
+      "kind": "unavailable",
+      "file": "art/STATUS-ERROR.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "1daefc9df20085a2498e8ffc4029aa085520b45411f8e221f8ccc188f7269c14",
+      "bytes": 459,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-LOCKED",
+      "name": "Locked",
+      "category": "status",
+      "kind": "locked",
+      "file": "art/STATUS-LOCKED.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "f8bbb6f8fde92144139d6ddb23c32dfcb2bceecefb92213d3bf0230b06545fb4",
+      "bytes": 510,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-CURRENT",
+      "name": "Current",
+      "category": "status",
+      "kind": "current",
+      "file": "art/STATUS-CURRENT.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "547c5be70f17f57101724366fb64d8e2264be2d9972c1ec2973f9ff70037c300",
+      "bytes": 484,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-COMPLETE",
+      "name": "Complete",
+      "category": "status",
+      "kind": "complete",
+      "file": "art/STATUS-COMPLETE.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "7c43ecbe2846fb5139aff964fe922a3e846dbebbd624b7087be8d4808d6c1810",
+      "bytes": 490,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "STATUS-HINT",
+      "name": "Hint",
+      "category": "status",
+      "kind": "hint",
+      "file": "art/STATUS-HINT.svg",
+      "format": "SVG",
+      "width": 256,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 256 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "eb4b685de1b331182a101f0437af870e668bb1521265ffabc974cdddaa9c2831",
+      "bytes": 481,
+      "semanticControl": false,
+      "states": [
+        "normal"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-NORMAL",
+      "name": "Primary action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ceeb7d505bb493aa6843ae472b011a97b760d540f2123b61d21b47999ee7a053",
+      "bytes": 546,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-HOVER",
+      "name": "Primary action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "ea4af803e74d1c25febc82c80d7ba8b2e1b76f65c70bae52b4f6e7686c993128",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-FOCUS",
+      "name": "Primary action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5c7377e6584eba0e58c2474735a2a270f557c32b10beff502647d766c55e6d4a",
+      "bytes": 645,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-PRIMARY-DISABLED",
+      "name": "Primary action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-PRIMARY-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "53039be49ed8d435b851569920042b222e849a1512f420eccb627bb18f45f780",
+      "bytes": 548,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-NORMAL",
+      "name": "Secondary action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "66b3e5ffb52294b2ce19b7539b8b227612681d51be5d210be5c938365fb20b83",
+      "bytes": 550,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-HOVER",
+      "name": "Secondary action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8b550b32b5ab85ed0e127eefc440d34ee28a9d57f206d06d250be17d53443c78",
+      "bytes": 548,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-FOCUS",
+      "name": "Secondary action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "19cd6b6217bf69d40f57cdc9557819e87936b27fc765be67a121ae98c0a1276a",
+      "bytes": 649,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-SECONDARY-DISABLED",
+      "name": "Secondary action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-SECONDARY-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "5dd3162473bc3b0603c867ad1007540ca13ee75963e5431c18b80286e1c3f60f",
+      "bytes": 552,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-NORMAL",
+      "name": "Icon action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "dc222c2259957c94ca5dac84a5f2364f7e31dd4b31b7e715e036ea0db82dce0f",
+      "bytes": 542,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-HOVER",
+      "name": "Icon action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a4beeca7dda790d5056b0c5ffd8604acc69c1d4bc8d7dd2b9dc85755df79d6e8",
+      "bytes": 540,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-FOCUS",
+      "name": "Icon action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fefb5d0b057fab42440294568bb9c8e12b05eb65f10d2ea2e5bbb80470aeffd9",
+      "bytes": 641,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-ICON-DISABLED",
+      "name": "Icon action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-ICON-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "852f32ae01f2758d38d3f35820d0effb8c9f1fe2906370393c7908621b2215ef",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-NORMAL",
+      "name": "Choice action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "cbf287db824ee0462615b57a05cd64874961d2818d29562efa38725f0d4dda21",
+      "bytes": 544,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-HOVER",
+      "name": "Choice action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a64b451ed17fa0df35f53acb33953025602492608d16f10f39bb8d21d4bb36bb",
+      "bytes": 542,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-FOCUS",
+      "name": "Choice action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "d14fa022f6585756d79eddf588fe730a9a11ceac34f70b06923774e1f23581ed",
+      "bytes": 643,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-CHOICE-DISABLED",
+      "name": "Choice action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-CHOICE-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "b0bf2f55dfa68e421a4be43a8e9baac0f0d4a9bad05648f679782205372db747",
+      "bytes": 546,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-NORMAL",
+      "name": "Navigation action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "fa08b19626fdd70f1f1278bbdfe768b5a0f26d0e88fb259b0a9660e247209a43",
+      "bytes": 688,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-HOVER",
+      "name": "Navigation action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "a29252d78ffd6f6a0f3b879eea03d1a64ddc24795b8c0685814e9cc1d8183190",
+      "bytes": 686,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-FOCUS",
+      "name": "Navigation action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "8a49c137a74c2a93cccc05d1dc4f71a46a4209adf1fc85dc7615aaca904c75dc",
+      "bytes": 787,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-NAV-DISABLED",
+      "name": "Navigation action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-NAV-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "7de7b5d58a64c56789db96133014a27a19f8adb37c8a6293a46d9879b0cd617b",
+      "bytes": 690,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-NORMAL",
+      "name": "Toggle action · normal",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-NORMAL.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "92ccbe5b2d30179379832197569a2767890d49bd735cb0c530227ae13bd3350b",
+      "bytes": 694,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "normal",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-HOVER",
+      "name": "Toggle action · hover",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-HOVER.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "f37a065069a18d45c9dd11700f880212df911b37ee324868fae4dd589fd3526e",
+      "bytes": 692,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "hover",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-FOCUS",
+      "name": "Toggle action · focus",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-FOCUS.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "d414eb2376eebd9a65e1ad1b9b2e75d6b2fa3c98183198dc8226806f4e3e7d45",
+      "bytes": 793,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "focus",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "BUTTON-TOGGLE-DISABLED",
+      "name": "Toggle action · disabled",
+      "category": "button",
+      "kind": "button",
+      "file": "art/BUTTON-TOGGLE-DISABLED.svg",
+      "format": "SVG",
+      "width": 1024,
+      "height": 256,
+      "vectorContract": {
+        "kind": "scalable-vector",
+        "viewBox": "0 0 1024 256",
+        "preserveAspectRatio": "xMidYMid meet"
+      },
+      "sha256": "78121b0bf0c2c2c9522719c1cf601eed013d2d8076da5cc5dc4a5c39fd8565e1",
+      "bytes": 696,
+      "semanticControl": true,
+      "states": [
+        "normal",
+        "hover",
+        "focus",
+        "disabled"
+      ],
+      "state": "disabled",
+      "provenance": "Original task-authored vector UI artwork for HF02.08; no external UI kit or raster image imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualStatus": "PENDING_OWNER_AND_PHASE_REVIEW"
+    }
+  ]
+}

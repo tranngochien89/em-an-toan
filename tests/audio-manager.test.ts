@@ -17,7 +17,7 @@ test('audio starts only when explicitly requested and selects a local Vietnamese
 test('missing local Vietnamese voice fails safely and preserves visible text guidance',()=>{
  const p=platform([{lang:'vi-VN',localService:false},{lang:'en-US',localService:true}]),manager=new AudioManager(p.adapter),states:string[]=[];
  manager.speakLocal('Nội dung vẫn hiển thị.',s=>states.push(s));
- assert.equal(p.calls.speak,0);assert.deepEqual(states,['Chưa có giọng Việt cục bộ. Xem nội dung bên trên.']);
+ assert.equal(p.calls.speak,0);assert.deepEqual(states,['Chưa có giọng Việt cục bộ. Xem hướng dẫn bằng văn bản.']);
 });
 
 test('stop cancels speech and suppresses stale completion callbacks',()=>{
@@ -32,11 +32,11 @@ test('new playback cancels the prior utterance and unsupported platform uses tex
  manager.speakLocal('Trước.',s=>states.push(s));manager.speakLocal('Sau.',s=>states.push(s));
  assert.equal(p.calls.cancel,2);assert.equal(p.calls.speak,2);
  new AudioManager(null).speakLocal('Đoạn chữ.',s=>states.push(s));
- assert.equal(states.at(-1),'Thiết bị không hỗ trợ đọc; xem nội dung bên trên.');
+ assert.equal(states.at(-1),'Thiết bị không hỗ trợ đọc; xem hướng dẫn bằng văn bản.');
 });
 
 test('disposed manager cannot restart speech and disposal is idempotent',()=>{
  const p=platform(),manager=new AudioManager(p.adapter),states:string[]=[];
  manager.dispose();manager.dispose();manager.speakLocal('Không tự đọc.',s=>states.push(s));
- assert.equal(p.calls.cancel,1);assert.equal(p.calls.speak,0);assert.deepEqual(states,['Đã dừng đọc. Xem nội dung bên trên.']);
+ assert.equal(p.calls.cancel,1);assert.equal(p.calls.speak,0);assert.deepEqual(states,['Đã dừng đọc. Xem hướng dẫn bằng văn bản.']);
 });

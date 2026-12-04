@@ -25,24 +25,24 @@ export class AudioManager {
   /** Call only from a learner-initiated control; captions remain rendered by the caller. */
   speakLocal(text: string, onStatus: AudioStatus): void {
     if (this.disposed) {
-      onStatus('Đã dừng đọc. Xem nội dung bên trên.');
+      onStatus('Đã dừng đọc. Xem hướng dẫn bằng văn bản.');
       return;
     }
     this.stop();
     const content = text.trim();
     if (!content) {
-      onStatus('Không có lời đọc; xem nội dung bên trên.');
+      onStatus('Không có lời đọc; xem hướng dẫn bằng văn bản.');
       return;
     }
     if (!this.platform) {
-      onStatus('Thiết bị không hỗ trợ đọc; xem nội dung bên trên.');
+      onStatus('Thiết bị không hỗ trợ đọc; xem hướng dẫn bằng văn bản.');
       return;
     }
     const voice = this.platform.getVoices().find(candidate =>
       candidate.localService === true && /^vi(?:-|_)/i.test(candidate.lang),
     );
     if (!voice) {
-      onStatus('Chưa có giọng Việt cục bộ. Xem nội dung bên trên.');
+      onStatus('Chưa có giọng Việt cục bộ. Xem hướng dẫn bằng văn bản.');
       return;
     }
 
@@ -56,12 +56,12 @@ export class AudioManager {
         if (!this.disposed && token === this.generation) onStatus('Đã đọc xong.');
       };
       utterance.onerror = () => {
-        if (!this.disposed && token === this.generation) onStatus('Đã dừng hoặc không đọc được; xem nội dung bên trên.');
+        if (!this.disposed && token === this.generation) onStatus('Đã dừng hoặc không đọc được. Xem hướng dẫn bằng văn bản.');
       };
       this.platform.speak(utterance);
       onStatus('Đang đọc bằng giọng Việt cục bộ.');
     } catch {
-      onStatus('Không đọc được; xem nội dung bên trên.');
+      onStatus('Không đọc được; xem hướng dẫn bằng văn bản.');
     }
   }
 

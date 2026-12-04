@@ -14,7 +14,7 @@
 .ux03-component-grid article>div{min-height:44px;display:flex;align-items:center;gap:6px;overflow-wrap:anywhere}
 .ux03-component-grid button,.ux03-component-grid a{min-height:44px;padding:8px;border:1px solid #6f8e65;border-radius:6px;background:#f9f3df;color:#284b36;font:600 .9rem system-ui}
 .ux03-component-grid [data-ux03-component]{padding:8px;border:1px solid #aebc96;border-radius:6px;background:#fff9e8}
-@media(max-width:360px){.u3-grade-select{grid-template-columns:1fr}.u3-grade-select .u3-character-card{display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;min-height:72px;text-align:left;justify-items:start;align-items:center}.u3-grade-select .u3-character-card img{grid-row:span 2;height:58px;max-width:60px}}
+@media(max-width:360px){.u3-grade-select>div{grid-template-columns:1fr}.u3-grade-select .u3-character-card{display:grid;grid-template-columns:64px 1fr;grid-template-rows:auto auto;min-height:72px;text-align:left;justify-items:start;align-items:center}.u3-grade-select .u3-character-card img{grid-row:span 2;height:58px;max-width:60px}}
 @media(max-width:220px){
  .u3,.u3-showcase,.u3-review,.u3-content,.u3-title,.u3-split,.u3-story-panel,.u3-notebook,.u3-adult{min-width:0;max-width:100%}
  .u3-logo{min-width:0;white-space:normal;overflow-wrap:anywhere}
@@ -55,3 +55,4 @@
 .ux03-error-notice{padding:8px;border-left:4px solid #985b46;background:#f8e8dc}
 .ux03-loading-notice,.ux03-inline-status,.ux03-observation-marker{display:inline-flex;min-height:32px;align-items:center;padding:4px 8px;border-radius:6px;background:#edf2df}
 .ux03-gallery-end{min-height:44px;padding:8px;color:#52634d}
+.ux03-grade-selector.u3-grade-select{border:0;margin:18px 0;padding:0}.u3-grade-select>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,2vw,22px)}.u3-grade-select .u3-character-card{width:100%;min-width:0}.ux03-accessible-object-list.u3-object-list{margin:8px 0}.ux03-accessible-object-list h3{font-size:1rem;margin:0 0 8px}.ux03-accessible-object-list ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}.ux03-accessible-object-list li{margin:0}

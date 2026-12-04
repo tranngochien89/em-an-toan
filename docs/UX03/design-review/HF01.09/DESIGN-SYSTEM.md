@@ -2,7 +2,7 @@
 
 ## Scope and count
 
-The system contains **44 distinct purpose-specific React components** in `apps/web/src/components/ux03/ui.tsx`; variants are not counted. Nine are integrated into the actual experience: `ActionButton`, `BackControl`, `CompanionBadge`, `ContextTitle`, `ConfirmationDialog`, `DialoguePanel`, `GameHUD`, `SceneNavigation`, and `SettingsRow`. The other 35 are typed reference primitives demonstrated in the development-only gallery; they are not claimed as shipped game logic.
+The system contains **44 distinct purpose-specific React components** in `apps/web/src/components/ux03/ui.tsx`; variants are not counted. Fifteen are integrated into the actual experience: `AccessibleObjectList`, `ActionButton`, `BackControl`, `CompanionBadge`, `ContextTitle`, `ConfirmationDialog`, `DialoguePanel`, `GameHUD`, `GradeSelector`, `LandmarkSign`, `ObjectHotspot`, `PageIndicator`, `SceneNavigation`, `SettingsRow`, and `VoiceControl`. The other 29 are typed reference primitives demonstrated in the development-only gallery; they are not claimed as shipped game logic.
 
 The gallery contains **22 interactive specimens** and 22 semantic read-only specimens. Each interactive example has a named action or controlled state and a keyboard path. Fixtures use Vietnamese neutral content. The G03 match presentation is a visual example only; no new mini-game rules or progress were added.
 
@@ -34,6 +34,6 @@ The registry records actual props, semantic element, intended screens, demo fixt
 
 ## Evidence and limits
 
-- Registry validator: 44 unique exports, nine runtime integrations, 22 interactive specimens, five malformed-registry negative cases.
-- `tests/e2e/ux03-component-gallery.spec.ts`: rendered all 44 cards; keyboard exercised every interactive specimen and specifically checked selected/toggle state, grade choice, native disclosure, object observation, voice state, adapter selection, checkbox and modal Escape/confirm/focus return.
+- Registry validator: 44 unique implementations with component-specific class markers, 15 runtime integrations, 22 interactive specimens, five malformed-registry negative cases.
+- `tests/e2e/ux03-component-gallery.spec.ts`: rendered all 44 cards; keyboard exercises every interactive specimen and checks each action/state family, native disclosure, object observation, voice state, adapter selection, checkbox, modal Escape/confirm and focus return.
 - Source components are UI code. Associated art, license, learning-content, safeguarding and final visual acceptance are separate gates. Physical-device and manual screen-reader audits are still pending.

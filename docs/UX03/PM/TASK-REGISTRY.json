@@ -189,7 +189,7 @@
       ],
       "acceptance": "15 portrait adaptation contracts, 320/390px and touch controls; no forced landscape.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 21,
       "evidence": [
         {
@@ -202,10 +202,16 @@
           "portraitCases": 75,
           "ciRun": 47118484390,
           "ciConclusion": "success"
+        },
+        {
+          "kind": "fix01-fix04-local-correction-verification",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+          "localStatus": "PASS",
+          "exactCi": "PENDING"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21",
-      "provisionalAcceptance": {
+      "historicalProvisionalAcceptance": {
         "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
         "ciRun": 47118484390,
         "ciConclusion": "success",
@@ -278,7 +284,7 @@
       ],
       "acceptance": "HUD spec and interactive component states; no score pressure, account or monetization.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 23,
       "evidence": [
         {
@@ -288,10 +294,16 @@
           "stateMatrix": "docs/UX03/design-review/HF01.06/state-matrix.json",
           "ciRun": 47118484390,
           "ciConclusion": "success"
+        },
+        {
+          "kind": "fix01-fix04-local-correction-verification",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+          "localStatus": "PASS",
+          "exactCi": "PENDING"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23",
-      "provisionalAcceptance": {
+      "historicalProvisionalAcceptance": {
         "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
         "ciRun": 47118484390,
         "ciConclusion": "success",
@@ -314,7 +326,7 @@
       ],
       "acceptance": "Dialogue, speaker/voice, skip/replay and keyboard alternatives with Vietnamese examples.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 24,
       "evidence": [
         {
@@ -325,10 +337,16 @@
           "replaySkipE2E": true,
           "ciRun": 47118484390,
           "ciConclusion": "success"
+        },
+        {
+          "kind": "fix01-fix04-local-correction-verification",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+          "localStatus": "PASS",
+          "exactCi": "PENDING"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24",
-      "provisionalAcceptance": {
+      "historicalProvisionalAcceptance": {
         "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
         "ciRun": 47118484390,
         "ciConclusion": "success",
@@ -351,7 +369,7 @@
       ],
       "acceptance": "Flow/back/pause/exit and reduced-motion transition contract; preserve user control.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 25,
       "evidence": [
         {
@@ -361,10 +379,16 @@
           "matrix": "docs/UX03/design-review/HF01.08/transition-matrix.json",
           "ciRun": 47118484390,
           "ciConclusion": "success"
+        },
+        {
+          "kind": "fix01-fix04-local-correction-verification",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+          "localStatus": "PASS",
+          "exactCi": "PENDING"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/25",
-      "provisionalAcceptance": {
+      "historicalProvisionalAcceptance": {
         "candidate": "6dbf0bd2d40251de9cdf43f810a681e7017005f6",
         "ciRun": 47118484390,
         "ciConclusion": "success",
@@ -388,7 +412,7 @@
       ],
       "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 26,
       "evidence": [
         {
@@ -433,10 +457,16 @@
           "landscapeChecks": 105,
           "additionalNarrowAndOrientationChecks": 30,
           "phaseReviewPending": true
+        },
+        {
+          "kind": "fix01-fix04-local-correction-verification",
+          "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+          "localStatus": "PASS",
+          "exactCi": "PENDING"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26",
-      "provisionalAcceptance": {
+      "historicalProvisionalAcceptance": {
         "candidate": "62d34a60495bd00912bb3d06eb063ed4677bba08",
         "ciRun": 47147733212,
         "ciConclusion": "success",

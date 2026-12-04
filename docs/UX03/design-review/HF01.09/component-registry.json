@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "task": "EAT-UX03-HF01.09",
   "componentCount": 44,
-  "integratedRuntimeCount": 9,
+  "integratedRuntimeCount": 15,
   "interactiveGalleryCount": 22,
   "source": "apps/web/src/components/ux03/ui.tsx",
   "gallery": "apps/web/src/components/ux03/ui.tsx#ComponentGallery (development only)",
@@ -292,7 +292,7 @@
       "usageScreens": [
         "S03"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": true,
       "minimumTargetCssPx": 44,
       "demo": {
@@ -401,7 +401,7 @@
       "usageScreens": [
         "S04"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": true,
       "minimumTargetCssPx": 44,
       "demo": {
@@ -427,7 +427,7 @@
       "usageScreens": [
         "S10"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": true,
       "minimumTargetCssPx": 44,
       "demo": {
@@ -453,7 +453,7 @@
       "usageScreens": [
         "S10"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": true,
       "minimumTargetCssPx": 44,
       "demo": {
@@ -661,7 +661,7 @@
       "usageScreens": [
         "S09"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": false,
       "minimumTargetCssPx": null,
       "demo": {
@@ -687,7 +687,7 @@
         "S09",
         "S15"
       ],
-      "runtime": "review-reference",
+      "runtime": "integrated",
       "interactive": true,
       "minimumTargetCssPx": 44,
       "demo": {

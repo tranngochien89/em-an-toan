@@ -32,6 +32,6 @@ InlineStatus · ErrorNotice · LoadingNotice · SettingsRow · ConfirmationDialo
 
 ## Runtime and review classification
 
-Integrated in `experience.tsx` (9): ActionButton, BackControl, CompanionBadge, ContextTitle, ConfirmationDialog, DialoguePanel, GameHUD, SceneNavigation and SettingsRow. The remaining 35 exports are purpose-specific review primitives with actual prop contracts and rendered specimens; their registry status is `review-reference`. Only the 22 controls listed as `interactive: true` are claimed as working gallery interactions; the other 22 are semantic examples and are not presented as active controls.
+Integrated in `experience.tsx` (15): AccessibleObjectList, ActionButton, BackControl, CompanionBadge, ContextTitle, ConfirmationDialog, DialoguePanel, GameHUD, GradeSelector, LandmarkSign, ObjectHotspot, PageIndicator, SceneNavigation, SettingsRow and VoiceControl. The remaining 29 exports are purpose-specific review primitives with actual prop contracts and rendered specimens; their registry status is `review-reference`. Only the 22 controls listed as `interactive: true` are claimed as working gallery interactions; the other 22 are semantic examples and are not presented as active controls.
 
 No component or fixture approves asset rights or learning content. The G03 match specimen illustrates presentation and does not claim new gameplay behavior.

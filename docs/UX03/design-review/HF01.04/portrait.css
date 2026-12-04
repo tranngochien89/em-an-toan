@@ -115,3 +115,19 @@ p{margin:0}
 .portrait-artboard[data-screen="S14"] .portrait-scene{height:clamp(220px,29vh,250px);min-height:210px}
 .portrait-artboard[data-screen="S14"] .journal-page{flex:1}
 .portrait-artboard[data-screen="S15"] .portrait-characters{min-height:104px;max-height:124px}
+/* Gamebook framing: landmark plates, illustrated scene windows and a parchment story rail. */
+.portrait-artboard{background:radial-gradient(ellipse at 50% 24%,#fff6df 0,#f5e9cb 56%,#e5e8d2 100%);border-inline:1px solid #c5b48d}
+.portrait-topbar{padding:3px 5px 8px;border-bottom:2px solid #c7b58c}
+.brand-mark{box-shadow:inset 0 0 0 2px #e9c66e,0 2px 0 #14382c}
+.review-chip{border:1px solid #c7a85f;border-radius:999px;background:#f8edcf}
+.portrait-content>.eyebrow{align-self:flex-start;padding:4px 9px;border:1px solid #c9ab67;border-radius:999px;background:#f6e6bc;color:#66512d;text-transform:none;letter-spacing:.015em}
+.portrait-scene{border:3px solid #806443;border-radius:18px 8px 18px 8px;box-shadow:0 5px 0 #765d393b,inset 0 0 0 3px #f3dba4}
+.portrait-scene:after{content:"";position:absolute;inset:7px;border:1px solid #fff4d4a8;border-radius:12px 5px 12px 5px;pointer-events:none}
+.story-card,.journal-page,.adult-status{border:2px solid #c2a675;border-radius:5px 14px 6px 14px;background:linear-gradient(100deg,#f8edcf,#fff9e9 20%,#fff9e9);box-shadow:0 4px 0 #876d4133}
+.portrait-option,.portrait-action{border-radius:7px 12px 7px 12px;box-shadow:0 3px 0 #78623c38}
+.portrait-action.is-primary{border-color:#224e39;background:linear-gradient(145deg,#397a5c,#265840)}
+.portrait-action:focus-visible,.portrait-option:focus-visible{outline:3px solid #173f34;outline-offset:2px}
+.portrait-artboard[data-screen="S05"] .portrait-scene,.portrait-artboard[data-screen="S06"] .portrait-scene,.portrait-artboard[data-screen="S07"] .portrait-scene,.portrait-artboard[data-screen="S08"] .portrait-scene{height:clamp(215px,29vh,245px);min-height:205px}
+.portrait-artboard[data-screen="S11"] .g03-preview{border:2px solid #668154;border-radius:6px 14px;background:repeating-linear-gradient(135deg,#edf2df,#edf2df 12px,#e6edd5 12px,#e6edd5 24px);box-shadow:inset 0 0 0 2px #fff8e6}
+.portrait-artboard[data-screen="S13"] .portrait-filters .portrait-option{font-size:11px;padding:4px 3px}
+.portrait-artboard[data-screen="S13"] .collection-preview article{border-color:#a99668;border-radius:6px 12px;background:#fff7e3}

@@ -121,11 +121,16 @@ test('UX03 region, game, route, journal and adult states use canonical runtime a
   covered.push('S13-S14:empty review fixture');
 
   await page.locator('.u3-contract-nav button').filter({hasText:'S15'}).click();
-  await page.getByRole('button',{name:'Xóa tiến độ'}).click();
+  const resetButton=page.getByRole('button',{name:'Xóa tiến độ'});
+  await resetButton.click();
   await expect(page.getByRole('dialog',{name:'Xác nhận xóa tiến độ?'})).toBeVisible();
-  await page.getByRole('button',{name:'Hủy'}).click();
-  await page.getByRole('button',{name:'Xóa tiến độ'}).click();
+  await page.keyboard.press('Escape');
+  await expect(page.getByRole('dialog',{name:'Xác nhận xóa tiến độ?'})).toBeHidden();
+  await expect(resetButton).toBeFocused();
+  await resetButton.click();
   await page.getByRole('button',{name:'Xác nhận'}).click();
+  await expect(page.locator('[data-ux03-screen="S01"]')).toBeVisible();
+  await expect(page.getByRole('heading',{name:'Một thế giới ngay quanh em'})).toBeFocused();
   covered.push('S15:reset confirmation cancel and confirm');
   expect(covered).toHaveLength(11);
 });

@@ -1,5 +1,18 @@
 # HF01 close — Windows local verification evidence
 
+## Final corrective run FIX01–FIX04 — 2026-12-04
+
+Structured result and limitations: [`EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json`](EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json).
+
+Correction candidate is being verified on the existing `feature/ux03-hf01-final-local` worktree, based on fetched remote HEAD `8df3202af151d989e7e006eeec69dba2c8e0c5bc`. This section supersedes the older candidate counts below once the corrective commit and its exact CI are available. Until then this is local evidence only; final CI and owner visual acceptance are pending.
+
+- **FIX01 — PASS locally:** 44 distinct, purpose-specific exported components; 15 integrated in `experience.tsx`; 22 interactive gallery specimens and 22 semantic/read-only specimens. Registry generation and validator pass with component-specific source markers and five negative fixtures. Gallery browser test exercised all 22 examples with keyboard focus/activation and checks actions, selected/toggled states, native disclosure, checkbox, Escape/cancel/confirm and status feedback.
+- **FIX02 — PASS locally:** shared HUD/context, grade selector, landmark signs, object hotspots, accessible object list, dialogue page indicator/voice controls, adult settings and native reset confirmation route through the canonical reducer and existing local narration. Dialogue replay/skip, map/object paths, route backtracking and reset remain covered by browser regression; voice-unavailable and reduced-motion checks were added for rerun. No new persistence or gameplay rules are claimed.
+- **FIX03 — PASS locally:** regenerated and visually inspected all 15 standalone 390×844 portrait references. S02 uses larger figures; S11 shows a neutral G03 match field plus six existing selectors; S13 Ven sông now lists the canonical four objects (`Cây xanh`, `Ghế nghỉ`, `Bông hoa`, `Chiếc diều`). Artboard manifest, hashes and gallery were regenerated. S06's unfurnished room remains an inherited-art limitation; S12 remains a fictional graph.
+- **FIX04 — PASS for rerun coverage:** Playwright passed 75/75 portrait screen/viewport checks across 320×640, 390×844, 412×915, 430×932 and 768×1024, and 105/105 landscape screen/viewport checks across seven landscape sizes. The corrected 320 px grade-selector overflow is fixed and rechecked. Four regions, six selectors, route, session collection, adult reset and gallery were exercised. Full desktop regression passed 27 tests with 3 environment skips; static-export regression passed 27 with 3 intended skips. npm run check passed lint, 62 unit tests, typecheck, build and export verification. Exact pushed-candidate CI is pending.
+
+Current runtime in the existing local worktree: `http://127.0.0.1:3147/ux03/` and `/ux03/showcase/`. Browser emulation does not establish physical-device, screen-reader, real text-zoom, expert, educational, safeguarding or asset-rights approval. HF01.10 remains `EXTERNAL_GATE` / `PENDING_OWNER_APPROVAL`; all owner approval fields stay null.
+
 **Status:** technical checks PASS. Exact candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` passed [GitHub Actions run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212). Owner and expert gates remain open. This report records only checks that actually ran.
 
 ## Environment and runtime

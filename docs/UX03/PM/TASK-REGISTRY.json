@@ -1007,9 +1007,41 @@
       ],
       "acceptance": "Scene registry/lifecycle with deterministic enter/exit/cleanup, actual transitions and test coverage.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 40,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "scene-manager-implementation",
+          "baseline": "84cf0b8614533b97f79c4b2e6046057b3c0624ae",
+          "path": "docs/UX03/design-review/HF03.01/SCENE-MANAGER.md",
+          "runtime": "UX03 canonical screen lifecycle, 15 registered screens"
+        },
+        {
+          "kind": "scene-manager-unit-tests",
+          "result": "PASS",
+          "testCount": 4,
+          "path": "docs/UX03/design-review/HF03.01/evidence/scene-manager-unit-test.txt"
+        },
+        {
+          "kind": "browser-runtime-regression",
+          "result": "PASS",
+          "browsers": [
+            "Desktop Chrome",
+            "iPhone 13 emulated Chromium"
+          ],
+          "transitions": 15,
+          "reset": "S15→S01",
+          "screenshot": "docs/UX03/design-review/HF03.01/evidence/scene-manager-map-runtime.png",
+          "path": "docs/UX03/design-review/HF03.01/evidence/browser-transition-check.json"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "tests": 66,
+          "path": "docs/UX03/design-review/HF03.01/evidence/npm-run-check.log"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/40"
     },
     {

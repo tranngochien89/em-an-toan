@@ -763,9 +763,42 @@
       ],
       "acceptance": "12–16 separate usable background files, no embedded UI/text; local setting and scene geometry reviewed.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 32,
-      "evidence": [],
+      "evidence": [
+        {
+          "provenance": "docs/UX03/design-review/HF02.05/ASSET-PROVENANCE-REGISTER.md",
+          "kind": "environment-asset-production",
+          "baseline": "3af46f617f1be3a496125bd7ce196f44547eea3b",
+          "path": "docs/UX03/design-review/HF02.05/ENVIRONMENT-ASSET-PRODUCTION.md",
+          "manifest": "docs/UX03/design-review/HF02.05/environment-asset-manifest.json",
+          "assetCount": 12
+        },
+        {
+          "checks": "unique IDs/paths, PNG signatures, 1536x1024 dimensions, checksums, review gates",
+          "path": "docs/UX03/design-review/HF02.05/evidence/asset-validation.txt",
+          "kind": "asset-validation"
+        },
+        {
+          "kind": "offline-showcase-regression",
+          "packages": 3,
+          "screenshot": "docs/UX03/design-review/HF02.05/evidence/hf02-05-environment-showcase.png",
+          "path": "docs/UX03/design-review/HF02.05/evidence/showcase-browser-check.json",
+          "viewports": [
+            360,
+            390,
+            768,
+            1440
+          ],
+          "externalRequests": 0
+        },
+        {
+          "result": "PASS",
+          "path": "docs/UX03/design-review/HF02.05/evidence/npm-run-check.log",
+          "command": "npm run check",
+          "kind": "repository-check"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/32"
     },
     {

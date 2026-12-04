@@ -24,3 +24,5 @@ export const gameNames = {G01:'Câu chuyện',G02:'Tìm trong tranh',G03:'Ghép 
 export {parseActivity,evaluateActivity,type Activity,type Item,type ActivityResponse} from './activities.ts';
 
 export {validateRouteGraph,routeNext,evaluateRoute,type RouteGraph} from './route.ts';
+
+export {TypedEventBus,type EventListener,type EventPayloads,type EventScope,type GameEngineEvents} from './event-bus.ts';

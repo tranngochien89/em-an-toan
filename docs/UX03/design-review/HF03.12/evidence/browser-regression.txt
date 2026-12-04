@@ -1,0 +1,33 @@
+[WebServer] (node:14044) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:35004) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 16 tests using 2 workers
+
+(node:43268) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:18256) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  2 [desktop] › tests\e2e\ux03-portrait.spec.ts:16:1 › UX03 dialogue has working replay, skip, continue and focusable controls (2.7s)
+  ok  3 [desktop] › tests\e2e\ux03-portrait.spec.ts:21:1 › development-only component gallery renders 44 unique exports and works by keyboard (1.9s)
+  ok  4 [desktop] › tests\e2e\ux03-portrait.spec.ts:25:1 › portrait narrow zoom and short-height content remain scroll reachable (1.0s)
+  ok  5 [desktop] › tests\e2e\ux03-portrait.spec.ts:29:1 › local dialogue voice reports unavailable state and reduced motion while retaining text and focus (1.3s)
+  ok  6 [desktop] › tests\e2e\ux03.spec.ts:4:1 › UX03 real landscape adventure and accessible discovery, journal, collection (5.4s)
+  ok  7 [desktop] › tests\e2e\ux03.spec.ts:18:1 › UX03 asset showcase uses all fifteen native contracts and DOM fallback (1.2s)
+  ok  1 [desktop] › tests\e2e\ux03-portrait.spec.ts:6:1 › UX03 portrait layout contracts at five viewports (75 screen/viewport cases) (13.7s)
+(node:40560) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok  8 [desktop] › tests\e2e\ux03.spec.ts:23:1 › UX03 narration is opt-in, captioned and cancelled when leaving its scene (2.4s)
+(node:30144) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 10 [mobile] › tests\e2e\ux03-portrait.spec.ts:16:1 › UX03 dialogue has working replay, skip, continue and focusable controls (2.8s)
+  ok 11 [mobile] › tests\e2e\ux03-portrait.spec.ts:21:1 › development-only component gallery renders 44 unique exports and works by keyboard (6.3s)
+  ok 12 [mobile] › tests\e2e\ux03-portrait.spec.ts:25:1 › portrait narrow zoom and short-height content remain scroll reachable (1.4s)
+  ok  9 [mobile] › tests\e2e\ux03-portrait.spec.ts:6:1 › UX03 portrait layout contracts at five viewports (75 screen/viewport cases) (13.4s)
+  ok 13 [mobile] › tests\e2e\ux03-portrait.spec.ts:29:1 › local dialogue voice reports unavailable state and reduced motion while retaining text and focus (2.4s)
+  ok 15 [mobile] › tests\e2e\ux03.spec.ts:18:1 › UX03 asset showcase uses all fifteen native contracts and DOM fallback (1.5s)
+  ok 14 [mobile] › tests\e2e\ux03.spec.ts:4:1 › UX03 real landscape adventure and accessible discovery, journal, collection (5.6s)
+  ok 16 [mobile] › tests\e2e\ux03.spec.ts:23:1 › UX03 narration is opt-in, captioned and cancelled when leaving its scene (2.6s)
+
+  16 passed (38.9s)

@@ -20,3 +20,24 @@ test('UX03 asset showcase uses all fifteen native contracts and DOM fallback',as
  await page.getByRole('button',{name:'S15 · Góc người lớn'}).click();await page.getByRole('checkbox',{name:'Hiển thị lớp bản đồ'}).uncheck();await page.getByRole('button',{name:'Bản đồ',exact:true}).click();await expect(page.locator('[data-scene-asset=world-map]')).toHaveAttribute('data-renderer','dom');await page.getByRole('button',{name:'Làng ven sông',exact:true}).click();await expect(page.locator('main.u3')).toHaveAttribute('data-ux03-screen','S05');
  if(process.env.EAT_TEST_EXPORT==='1')await page.screenshot({path:info.outputPath('visual-ux03-showcase.png'),fullPage:true,animations:'disabled'});
 });
+test('UX03 narration is opt-in, captioned and cancelled when leaving its scene',async({page})=>{
+ test.setTimeout(60000);
+ await page.addInitScript(()=>{
+  const w=window as Window&{__audioSpeakCount?:number;__audioCancelCount?:number};
+  const api=window.speechSynthesis;
+  const originalSpeak=api.speak.bind(api),originalCancel=api.cancel.bind(api);
+  Object.defineProperty(api,'speak',{configurable:true,value:(utterance:SpeechSynthesisUtterance)=>{w.__audioSpeakCount=(w.__audioSpeakCount||0)+1;originalSpeak(utterance)}});
+  Object.defineProperty(api,'cancel',{configurable:true,value:()=>{w.__audioCancelCount=(w.__audioCancelCount||0)+1;originalCancel()}});
+ });
+ await page.goto('./ux03/');await page.getByRole('button',{name:'Bắt đầu hành trình →'}).click();await page.getByRole('button',{name:/Minh.*Chọn bạn/}).click();await page.getByRole('button',{name:'Tiếp tục',exact:true}).click();await page.getByRole('button',{name:/Lớp 6–9/}).click();await page.getByRole('button',{name:'Mở bản đồ'}).click();await page.getByRole('button',{name:'Đường đến trường',exact:true}).click();await page.getByRole('button',{name:'Mở câu chuyện'}).click();
+ await expect(page.getByText('Một buổi sáng bình yên',{exact:true})).toBeVisible();
+ expect(await page.evaluate(()=>((window as Window&{__audioSpeakCount?:number}).__audioSpeakCount||0))).toBe(0);
+ const voiceStatus=page.locator('main.u3 p[role="status"]');await page.getByRole('button',{name:'Đọc lời kể'}).click();await expect(voiceStatus).not.toBeEmpty();
+ const status=await voiceStatus.innerText();expect(status).toMatch(/Đang đọc bằng giọng Việt cục bộ|Chưa có giọng Việt cục bộ|Thiết bị không hỗ trợ đọc/);
+ if(process.env.EAT_HF03_AUDIO_EVIDENCE==='1'){const dir='docs/UX03/design-review/HF03.12/evidence';await mkdir(dir,{recursive:true});await page.screenshot({path:path.join(dir,'audio-manager-caption-status.png'),fullPage:true,animations:'disabled'})}
+ const started=await page.evaluate(()=>((window as Window&{__audioSpeakCount?:number}).__audioSpeakCount||0));expect(started).toBeLessThanOrEqual(1);
+ const before=await page.evaluate(()=>((window as Window&{__audioCancelCount?:number}).__audioCancelCount||0));
+ await page.getByRole('button',{name:'Tiếp câu chuyện'}).click();await page.getByRole('button',{name:'Vào khám phá'}).click();
+ await expect(page.locator('main.u3')).toHaveAttribute('data-ux03-screen','S10');
+ expect(await page.evaluate(()=>((window as Window&{__audioCancelCount?:number}).__audioCancelCount||0))).toBeGreaterThan(before);
+});

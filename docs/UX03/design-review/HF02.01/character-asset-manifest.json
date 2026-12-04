@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "taskId": "EAT-UX03-HF02.01",
+  "generatedBy": "verify-character-assets.mjs",
+  "reviewOnly": true,
+  "newAssets": [
+    {
+      "id": "CH-SAO",
+      "path": "art/ch-sao-turnaround.svg",
+      "bytes": 5837,
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "sha256": "c84a8607ebb0e97e06212f536c6ee4434c630dbd77d751c808803a4343dfcf3f",
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "id": "CH-AN",
+      "path": "art/ch-an-turnaround.svg",
+      "bytes": 10746,
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "sha256": "d265a4f04cf292909105a16d457c32b742a39f8eab1059c084b19bf15b712925",
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "id": "CH-MINH",
+      "path": "art/ch-minh-turnaround.svg",
+      "bytes": 10780,
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "sha256": "f92e1e6a53530dd539ea9bde8f335decdded058815ded1baf1d1fe7ac588c4b9",
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "id": "CH-LINH",
+      "path": "art/ch-linh-turnaround.svg",
+      "bytes": 11134,
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "sha256": "dde358a1d27741df9738e986a6b52ca3535b94f98e6cb905e91f779852a5e8d0",
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    }
+  ],
+  "inheritedReferences": [
+    {
+      "path": "apps/web/public/ux02-art/characters/an.webp",
+      "bytes": 20688,
+      "dimensions": {
+        "width": 153,
+        "height": 360
+      },
+      "sha256": "26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728",
+      "role": "inherited-reference-only",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/minh.webp",
+      "bytes": 18220,
+      "dimensions": {
+        "width": 151,
+        "height": 360
+      },
+      "sha256": "24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971",
+      "role": "inherited-reference-only",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/linh.webp",
+      "bytes": 16848,
+      "dimensions": {
+        "width": 120,
+        "height": 360
+      },
+      "sha256": "8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5",
+      "role": "inherited-reference-only",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/star.webp",
+      "bytes": 16126,
+      "dimensions": {
+        "width": 216,
+        "height": 240
+      },
+      "sha256": "16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394",
+      "role": "inherited-reference-only",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW"
+    }
+  ],
+  "summary": {
+    "newOriginalSheets": 4,
+    "inheritedReferences": 4,
+    "approvedRights": 0,
+    "checks": 45,
+    "failures": 0
+  },
+  "checks": [
+    {
+      "name": "review-only roster flags",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "four-character roster",
+      "result": "PASS",
+      "detail": "4"
+    },
+    {
+      "name": "unique character identifiers",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "asset confined to internal art folder",
+      "result": "PASS",
+      "detail": "art/ch-sao-turnaround.svg"
+    },
+    {
+      "name": "valid standalone SVG",
+      "result": "PASS",
+      "detail": "CH-SAO"
+    },
+    {
+      "name": "viewBox matches roster",
+      "result": "PASS",
+      "detail": "CH-SAO"
+    },
+    {
+      "name": "accessible SVG title and description",
+      "result": "PASS",
+      "detail": "CH-SAO"
+    },
+    {
+      "name": "turnaround view CH-SAO/front",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-SAO/three-quarter",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-SAO/side",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-SAO/back",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "asset confined to internal art folder",
+      "result": "PASS",
+      "detail": "art/ch-an-turnaround.svg"
+    },
+    {
+      "name": "valid standalone SVG",
+      "result": "PASS",
+      "detail": "CH-AN"
+    },
+    {
+      "name": "viewBox matches roster",
+      "result": "PASS",
+      "detail": "CH-AN"
+    },
+    {
+      "name": "accessible SVG title and description",
+      "result": "PASS",
+      "detail": "CH-AN"
+    },
+    {
+      "name": "turnaround view CH-AN/front",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-AN/three-quarter",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-AN/side",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-AN/back",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "asset confined to internal art folder",
+      "result": "PASS",
+      "detail": "art/ch-minh-turnaround.svg"
+    },
+    {
+      "name": "valid standalone SVG",
+      "result": "PASS",
+      "detail": "CH-MINH"
+    },
+    {
+      "name": "viewBox matches roster",
+      "result": "PASS",
+      "detail": "CH-MINH"
+    },
+    {
+      "name": "accessible SVG title and description",
+      "result": "PASS",
+      "detail": "CH-MINH"
+    },
+    {
+      "name": "turnaround view CH-MINH/front",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-MINH/three-quarter",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-MINH/side",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-MINH/back",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "asset confined to internal art folder",
+      "result": "PASS",
+      "detail": "art/ch-linh-turnaround.svg"
+    },
+    {
+      "name": "valid standalone SVG",
+      "result": "PASS",
+      "detail": "CH-LINH"
+    },
+    {
+      "name": "viewBox matches roster",
+      "result": "PASS",
+      "detail": "CH-LINH"
+    },
+    {
+      "name": "accessible SVG title and description",
+      "result": "PASS",
+      "detail": "CH-LINH"
+    },
+    {
+      "name": "turnaround view CH-LINH/front",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-LINH/three-quarter",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-LINH/side",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "turnaround view CH-LINH/back",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "reference byte length",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/an.webp"
+    },
+    {
+      "name": "reference dimensions",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/an.webp: 153x360"
+    },
+    {
+      "name": "reference byte length",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/minh.webp"
+    },
+    {
+      "name": "reference dimensions",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/minh.webp: 151x360"
+    },
+    {
+      "name": "reference byte length",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/linh.webp"
+    },
+    {
+      "name": "reference dimensions",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/linh.webp: 120x360"
+    },
+    {
+      "name": "reference byte length",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/star.webp"
+    },
+    {
+      "name": "reference dimensions",
+      "result": "PASS",
+      "detail": "apps/web/public/ux02-art/characters/star.webp: 216x240"
+    },
+    {
+      "name": "showcase clearly internal",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "name": "no public route import indicators",
+      "result": "PASS",
+      "detail": ""
+    }
+  ]
+}

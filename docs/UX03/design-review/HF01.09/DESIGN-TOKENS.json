@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "system": "EAT-UX03-HF01.09",
+  "version": "1.0.0-candidate",
+  "status": "OWNER_REVIEW_PENDING",
+  "source": "HF01.05 Brand Guide and HF01.09 shared UI implementation",
+  "tokens": {
+    "color": {
+      "forest": {"value": "#173F34", "role": "primary text, HUD, dark navigation, strong outline"},
+      "paper": {"value": "#FFF3D8", "role": "story surface and foreground on dark controls"},
+      "river": {"value": "#32745B", "role": "primary action and selected control with paper foreground"},
+      "muted": {"value": "#365B46", "role": "secondary text on paper"},
+      "sunshine": {"value": "#E8BD64", "role": "decorative highlight and dark-surface focus accent"},
+      "leaf": {"value": "#A9C88C", "role": "secondary scene accent and selected state support"},
+      "sceneMist": {"value": "#E3EFDF", "role": "soft scene transition surface"},
+      "paperRaised": {"value": "#FFF7E5", "role": "raised paper control surface"},
+      "inkMuted": {"value": "#40513C", "role": "supporting text on raised paper; recheck contrast per use"}
+    },
+    "type": {
+      "familyUi": "system-ui, Segoe UI, Arial, sans-serif",
+      "body": {"fontSize": "16px", "lineHeight": 1.55, "weight": 400},
+      "label": {"fontSize": "14px", "lineHeight": 1.35, "weight": 650},
+      "caption": {"fontSize": "12px", "lineHeight": 1.35, "weight": 500},
+      "screenTitle": {"fontSize": "clamp(1.4rem, 3vw, 2rem)", "lineHeight": 1.15, "weight": 750}
+    },
+    "space": {"0": "0", "1": "4px", "2": "8px", "3": "12px", "4": "16px", "5": "24px", "6": "32px", "7": "48px"},
+    "radius": {"control": "10px", "card": "16px", "pill": "999px"},
+    "target": {"interactiveMinimum": "44px", "source": "HF01 interactive specimen CSS/browser evidence; not a substitute for real device touch review"},
+    "breakpoint": {"portraitNarrowMax": "430px", "tabletMin": "768px", "landscapeMin": "1024px", "note": "Reference ranges only; responsive layout contracts remain authoritative."},
+    "motion": {"durationFast": "120ms", "durationStandard": "200ms", "reducedMotion": "disable nonessential motion and preserve immediate state feedback"}
+  },
+  "contrastPairs": [
+    {"foreground": "forest", "background": "paper", "ratio": 10.61},
+    {"foreground": "muted", "background": "paper", "ratio": 6.95},
+    {"foreground": "river", "background": "paper", "ratio": 5.04},
+    {"foreground": "sunshine", "background": "forest", "ratio": 6.62},
+    {"foreground": "leaf", "background": "forest", "ratio": 6.3}
+  ],
+  "implementationStatus": {
+    "brandColorRoles": "present in candidate design and portions of runtime styles",
+    "typeSpaceRadiusMotion": "design guidance; runtime styles are not yet fully centralized around CSS custom properties",
+    "approval": "candidate only; owner visual approval and full accessibility audit pending"
+  },
+  "rightsAndRelease": "No token entry grants artwork rights, educational approval, safeguarding approval, or release authorization."
+}

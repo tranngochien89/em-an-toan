@@ -1,0 +1,243 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01.10",
+  "status": "PREPARED_FOR_OWNER",
+  "decision": "PENDING_OWNER_APPROVAL",
+  "candidateSha": "344f81a827711626672b51c819fcf7a9208793ef",
+  "ciRunId": 47240757931,
+  "approvedBy": null,
+  "approvedAt": null,
+  "approvalEvidence": null,
+  "releaseStatus": "HOLD",
+  "approvedCatalogCount": 0,
+  "screenshots": {
+    "landscapeCount": 15,
+    "portraitCount": 15,
+    "landscape": [
+      {
+        "id": "S01",
+        "title": "Chào mừng cinematic",
+        "path": "docs/UX03/design-review/HF01.02/screens/01-welcome.png",
+        "sha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c"
+      },
+      {
+        "id": "S02",
+        "title": "Chọn bạn đồng hành",
+        "path": "docs/UX03/design-review/HF01.02/screens/02-companion.png",
+        "sha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312"
+      },
+      {
+        "id": "S03",
+        "title": "Chọn nhóm lớp",
+        "path": "docs/UX03/design-review/HF01.02/screens/03-grade.png",
+        "sha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2"
+      },
+      {
+        "id": "S04",
+        "title": "Bản đồ thế giới",
+        "path": "docs/UX03/design-review/HF01.02/screens/04-world-map.png",
+        "sha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224"
+      },
+      {
+        "id": "S05",
+        "title": "Làng ven sông",
+        "path": "docs/UX03/design-review/HF01.02/screens/05-riverside.png",
+        "sha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4"
+      },
+      {
+        "id": "S06",
+        "title": "Ngôi nhà của em",
+        "path": "docs/UX03/design-review/HF01.02/screens/06-home.png",
+        "sha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29"
+      },
+      {
+        "id": "S07",
+        "title": "Khu phố thân thiện",
+        "path": "docs/UX03/design-review/HF01.02/screens/07-neighborhood.png",
+        "sha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9"
+      },
+      {
+        "id": "S08",
+        "title": "Đường đến trường",
+        "path": "docs/UX03/design-review/HF01.02/screens/08-school.png",
+        "sha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88"
+      },
+      {
+        "id": "S09",
+        "title": "Hội thoại nhân vật",
+        "path": "docs/UX03/design-review/HF01.02/screens/09-dialogue.png",
+        "sha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19"
+      },
+      {
+        "id": "S10",
+        "title": "Khám phá vật thể",
+        "path": "docs/UX03/design-review/HF01.02/screens/10-discovery.png",
+        "sha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4"
+      },
+      {
+        "id": "S11",
+        "title": "Xưởng sáu mini-game",
+        "path": "docs/UX03/design-review/HF01.02/screens/11-mini-games.png",
+        "sha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984"
+      },
+      {
+        "id": "S12",
+        "title": "Giải đố lộ trình",
+        "path": "docs/UX03/design-review/HF01.02/screens/12-route.png",
+        "sha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29"
+      },
+      {
+        "id": "S13",
+        "title": "Bộ sưu tập",
+        "path": "docs/UX03/design-review/HF01.02/screens/13-collection.png",
+        "sha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b"
+      },
+      {
+        "id": "S14",
+        "title": "Nhật ký hành trình",
+        "path": "docs/UX03/design-review/HF01.02/screens/14-journal.png",
+        "sha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b"
+      },
+      {
+        "id": "S15",
+        "title": "Góc người lớn",
+        "path": "docs/UX03/design-review/HF01.02/screens/15-adult.png",
+        "sha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed"
+      }
+    ],
+    "portrait": [
+      {
+        "id": "S01",
+        "title": "Một thế giới ngay quanh em",
+        "path": "docs/UX03/design-review/HF01.04/screens/s01-welcome.png",
+        "sha256": "fb00ff575754977216fe8bfe1c219ea60f28d628e698bfd1c1c1c2d8779cc1cf"
+      },
+      {
+        "id": "S02",
+        "title": "Chọn bạn đồng hành",
+        "path": "docs/UX03/design-review/HF01.04/screens/s02-companion.png",
+        "sha256": "0c0eeb7f0147176a1ccc2f9ceee70811115734ce78af9610684cb9b28a4c633b"
+      },
+      {
+        "id": "S03",
+        "title": "Em đang học lớp mấy?",
+        "path": "docs/UX03/design-review/HF01.04/screens/s03-grade.png",
+        "sha256": "9581edfa424ec7490a3536693a1ce02f9b575736be4f7314a1f688621623ec95"
+      },
+      {
+        "id": "S04",
+        "title": "Bản đồ khám phá",
+        "path": "docs/UX03/design-review/HF01.04/screens/s04-map.png",
+        "sha256": "50ce569034db36413ecb7fb3eff5d5ae9e85ff8b272eb182f1432c5c29d74a3f"
+      },
+      {
+        "id": "S05",
+        "title": "Làng ven sông",
+        "path": "docs/UX03/design-review/HF01.04/screens/s05-riverside.png",
+        "sha256": "aeed51010bad8104aea0026468e7c13ccf631d8bc679bda06960db376a095ce4"
+      },
+      {
+        "id": "S06",
+        "title": "Ngôi nhà của em",
+        "path": "docs/UX03/design-review/HF01.04/screens/s06-home.png",
+        "sha256": "2dd1ec402e2d43cb858416b3747a3aed09e19bd6c11f7a60e3b7723a5f75362e"
+      },
+      {
+        "id": "S07",
+        "title": "Khu phố thân thiện",
+        "path": "docs/UX03/design-review/HF01.04/screens/s07-neighborhood.png",
+        "sha256": "a3a1178b828f8180889111b5427a086a1022a6ce84844071e6cf5c67f84890b5"
+      },
+      {
+        "id": "S08",
+        "title": "Đường đến trường",
+        "path": "docs/UX03/design-review/HF01.04/screens/s08-school.png",
+        "sha256": "20deb8f22d2e37412ca18ceaaf56af206ad9c4333f200134db9e5d51edf72f61"
+      },
+      {
+        "id": "S09",
+        "title": "Một buổi sáng bình yên",
+        "path": "docs/UX03/design-review/HF01.04/screens/s09-dialogue.png",
+        "sha256": "82c5a0b5d683d481f5772b9a221fefe63d1c31539d8bc372f3c865d1dba0362d"
+      },
+      {
+        "id": "S10",
+        "title": "Khám phá đồ vật",
+        "path": "docs/UX03/design-review/HF01.04/screens/s10-discovery.png",
+        "sha256": "aaea9db30feb9579466612629e317df1c9282424163df3a24662092004334d9d"
+      },
+      {
+        "id": "S11",
+        "title": "Xưởng trò chơi",
+        "path": "docs/UX03/design-review/HF01.04/screens/s11-games.png",
+        "sha256": "77e7a2956e1b587db2121f57c6a9ab48756960b0cb8e219bef36a5775e5ac594"
+      },
+      {
+        "id": "S12",
+        "title": "Lối đi tưởng tượng",
+        "path": "docs/UX03/design-review/HF01.04/screens/s12-route.png",
+        "sha256": "ca9548dd24ceea0bf2d5aee79a4e765db4e225b7f362c0863686126eb8f90889"
+      },
+      {
+        "id": "S13",
+        "title": "Điều em đã quan sát",
+        "path": "docs/UX03/design-review/HF01.04/screens/s13-collection.png",
+        "sha256": "343b4af5a0fb14dd400f5d414ba7341721454f427f4fc0b24489de2cc2f56751"
+      },
+      {
+        "id": "S14",
+        "title": "Nhật ký hành trình",
+        "path": "docs/UX03/design-review/HF01.04/screens/s14-journal.png",
+        "sha256": "0ae2d676cd23f091449f6fa925b85e4b03c9c2dbf2f9da285eaf3dbf821c55c9"
+      },
+      {
+        "id": "S15",
+        "title": "Góc phụ huynh và giáo viên",
+        "path": "docs/UX03/design-review/HF01.04/screens/s15-adult.png",
+        "sha256": "391a6159c63d0d04909974055ffb3184e5c05024ce44cbbea3c76f87ee3f02e6"
+      }
+    ]
+  },
+  "contracts": [
+    "docs/UX03/design-review/HF01.04/PORTRAIT-LAYOUT-CONTRACT.md",
+    "docs/UX03/design-review/HF01.06/HUD-CONTRACT.md",
+    "docs/UX03/design-review/HF01.07/DIALOGUE-CONTRACT.md",
+    "docs/UX03/design-review/HF01.08/NAVIGATION-TRANSITIONS.md",
+    "docs/UX03/design-review/HF01.09/DESIGN-SYSTEM.md",
+    "docs/UX03/design-review/HF01.09/COMPONENT-INVENTORY.md"
+  ],
+  "componentRegistry": {
+    "path": "docs/UX03/design-review/HF01.09/component-registry.json",
+    "count": 44,
+    "gallery": "docs/UX03/design-review/HF01.09/component-gallery.png"
+  },
+  "limits": [
+    "single-pose characters and illustrative SVG placeholders",
+    "S12 crossing is decorative",
+    "future HF04 game-specific art not included",
+    "asset rights review pending",
+    "educational/content approval pending",
+    "child-safety review pending",
+    "physical-device and screen-reader audit not performed",
+    "owner visual freeze pending"
+  ],
+  "runtimeScreenshots": [
+    {
+      "name": "ux03-welcome-desktop",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-welcome-desktop.png",
+      "width": 1440,
+      "height": 900,
+      "bytes": 1330811,
+      "sha256": "7f03ea9a5607783d6832b50092625b2533b8adf5213c1acb9c41f94f959bac05"
+    },
+    {
+      "name": "ux03-dialogue-runtime-portrait",
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-dialogue-runtime-portrait.png",
+      "width": 390,
+      "height": 844,
+      "bytes": 248707,
+      "sha256": "1a0a6aa8113ce9a06bc79f73ef957c569390b31a1e8f8c4bc01b5794bef592bb"
+    }
+  ],
+  "localApp": "http://127.0.0.1:3147"
+}

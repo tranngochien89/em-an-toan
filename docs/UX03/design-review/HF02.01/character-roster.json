@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "taskId": "EAT-UX03-HF02.01",
+  "reviewOnly": true,
+  "publicRuntimeImport": false,
+  "style": {
+    "name": "Mekong storybook vector candidate",
+    "outline": "#173F34",
+    "paper": "#FFF3D8",
+    "forest": "#173F34",
+    "river": "#32745B",
+    "sunshine": "#E8BD64",
+    "leaf": "#A9C88C",
+    "note": "HF01.05 brand palette reused as design guidance; HF01.10 owner freeze remains pending."
+  },
+  "characters": [
+    {
+      "id": "CH-SAO",
+      "name": "Bạn Sao",
+      "role": "Người bạn đồng hành",
+      "ageBand": "non-human-companion",
+      "asset": "art/ch-sao-turnaround.svg",
+      "viewCount": 4,
+      "views": [
+        "front",
+        "three-quarter",
+        "side",
+        "back"
+      ],
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "provenance": "New design candidate; not a derivative of the inherited WebP artwork.",
+      "designNotes": "Ngôi sao nhỏ có khăn xanh lá; biểu cảm tò mò, không chấm điểm hay phán xét.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualApproval": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "CH-AN",
+      "name": "An",
+      "role": "Bạn học thích quan sát",
+      "ageBand": "primary-school-age",
+      "asset": "art/ch-an-turnaround.svg",
+      "viewCount": 4,
+      "views": [
+        "front",
+        "three-quarter",
+        "side",
+        "back"
+      ],
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "provenance": "New design candidate; not a derivative of the inherited WebP artwork.",
+      "designNotes": "Học sinh tiểu học, tóc buộc thấp gọn để lộ gương mặt; ba lô vàng đất và áo cổ tròn xanh.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualApproval": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "CH-MINH",
+      "name": "Minh",
+      "role": "Bạn học thích thử cách mới",
+      "ageBand": "primary-school-age",
+      "asset": "art/ch-minh-turnaround.svg",
+      "viewCount": 4,
+      "views": [
+        "front",
+        "three-quarter",
+        "side",
+        "back"
+      ],
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "provenance": "New design candidate; not a derivative of the inherited WebP artwork.",
+      "designNotes": "Học sinh tiểu học, tóc ngắn có lọn nhận diện; áo xanh lá dịu, quần tiện vận động và túi xanh.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualApproval": "PENDING_OWNER_AND_PHASE_REVIEW"
+    },
+    {
+      "id": "CH-LINH",
+      "name": "Linh",
+      "role": "Người bạn lớn bình tĩnh",
+      "ageBand": "approx-13",
+      "asset": "art/ch-linh-turnaround.svg",
+      "viewCount": 4,
+      "views": [
+        "front",
+        "three-quarter",
+        "side",
+        "back"
+      ],
+      "dimensions": {
+        "width": 1540,
+        "height": 800
+      },
+      "creationMethod": "Original hand-authored SVG vector geometry and styling generated for this task; no third-party character art imported.",
+      "provenance": "New design candidate; not a derivative of the inherited WebP artwork.",
+      "designNotes": "Học sinh khoảng 13 tuổi; tỉ lệ cơ thể dài hơn, sơ mi khoác xanh lam và sổ tay nhận diện.",
+      "rightsStatus": "PENDING_SPECIALIST_REVIEW",
+      "visualApproval": "PENDING_OWNER_AND_PHASE_REVIEW"
+    }
+  ],
+  "inheritedReferences": [
+    "apps/web/public/ux02-art/characters/an.webp",
+    "apps/web/public/ux02-art/characters/minh.webp",
+    "apps/web/public/ux02-art/characters/linh.webp",
+    "apps/web/public/ux02-art/characters/star.webp"
+  ],
+  "releaseStatus": "REVIEW_ONLY_NOT_FOR_CHILD_FACING_ROUTES"
+}

@@ -1,11 +1,16 @@
 {
   "schemaVersion": 1,
   "task": "EAT-UX03-HF01-FINAL-CORRECTIONS",
-  "status": "LOCAL_PASS_CI_PENDING",
+  "status": "PASS_EXACT_CI",
   "branch": "feature/ux03-hf01-final-local",
   "baseSha": "8df3202af151d989e7e006eeec69dba2c8e0c5bc",
-  "candidateSha": "f42a2fea0353e78c9ea25331facdc86fa762dbf9",
-  "exactCi": null,
+  "candidateSha": "344f81a827711626672b51c819fcf7a9208793ef",
+  "exactCi": {
+    "runId": 47240757931,
+    "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+    "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+    "conclusion": "success"
+  },
   "checks": {
     "fix01": {
       "status": "PASS",
@@ -145,5 +150,19 @@
     "S12 route edges remain decorative and do not represent a real route.",
     "Asset rights, educational content, child safety and owner visual freeze remain pending.",
     "HF01.10 remains EXTERNAL_GATE with PENDING_OWNER_APPROVAL; owner approval fields remain null."
-  ]
+  ],
+  "final05": {
+    "status": "LOCAL_PACKET_PASS",
+    "designSystemCandidate": "docs/UX03/design-review/HF01.09/DESIGN-SYSTEM.md",
+    "componentCatalog": "docs/UX03/design-review/HF01.09/COMPONENT-CATALOG.md",
+    "designTokens": "docs/UX03/design-review/HF01.09/DESIGN-TOKENS.json",
+    "usageGuidelines": "docs/UX03/design-review/HF01.09/USAGE-GUIDELINES.md",
+    "offlineShowcase": "docs/UX03/design-review/HF01.09/index.html",
+    "offlineShowcaseVerification": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL05-TEST-REPORT.json",
+    "screenshotIndex": "docs/UX03/design-review/HF01.10/SCREENSHOT-INDEX.md",
+    "assetInventory": "docs/UX03/design-review/HF01.09/asset-inventory.json",
+    "reviewChecklist": "docs/UX03/design-review/HF01.10/REVIEW-CHECKLIST.md",
+    "humanApproval": "PENDING_OWNER_APPROVAL",
+    "releaseGate": "HOLD"
+  }
 }

@@ -1,0 +1,1180 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": "repository working tree",
+  "totalVisualAssets": 117,
+  "hf01ReviewAssets": 48,
+  "licenseClearedCount": 0,
+  "note": "Hashes establish current byte identity only. No license, ownership, consent, or redistribution permission is inferred.",
+  "assets": [
+    {
+      "path": "apps/web/public/icon.svg",
+      "format": "svg",
+      "bytes": 329,
+      "sha256": "ec981e76e9683c8a768975618778fe6ca3e001cf4d3179f2a5fabe9601c742f9",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Existing repository image/vector; creator, source license and redistribution grant not verified by this HF01 review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/an.webp",
+      "format": "webp",
+      "bytes": 20688,
+      "sha256": "26db8164818342c8cb58c2a46962e1b07fd49bc84426c07807dbb3c842dbe728",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/linh.webp",
+      "format": "webp",
+      "bytes": 16848,
+      "sha256": "8cc4eff9ea102771efc281b19f03994e841386db590349fc06a1790230509dd5",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/minh.webp",
+      "format": "webp",
+      "bytes": 18220,
+      "sha256": "24a91f8c9ebbcef9e4f4717011273e8f5e8c63dcdfd8506605262ae7281a5971",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/characters/star.webp",
+      "format": "webp",
+      "bytes": 16126,
+      "sha256": "16bac64d8e8ea4b813214b7e32a67afab5eb16dc8e80fa8d57e8cd47f141e394",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/home.webp",
+      "format": "webp",
+      "bytes": 44754,
+      "sha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/neighborhood.webp",
+      "format": "webp",
+      "bytes": 90546,
+      "sha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/park.webp",
+      "format": "webp",
+      "bytes": 85376,
+      "sha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux02-art/school.webp",
+      "format": "webp",
+      "bytes": 81564,
+      "sha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "apps/web/public/ux03-art/world-map.webp",
+      "format": "webp",
+      "bytes": 257700,
+      "sha256": "b7aaaf84c690184924ead582664a4520c4b1e2e7cfc46b39a3b7c2df73ab0c32",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-001.svg",
+      "format": "svg",
+      "bytes": 3050,
+      "sha256": "77d28e0cc5b5321a6491832ceb123281df358e010cac3c93ff27858071b3f386",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-002.svg",
+      "format": "svg",
+      "bytes": 3239,
+      "sha256": "3e5bc6967bbbed3335cddefd6fdc996ff56f348c86b5a872edc8a1523eb6542a",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-003.svg",
+      "format": "svg",
+      "bytes": 3086,
+      "sha256": "7bc9d9ac59bc8649e9b70807dc79b9b6e7b1f93e74c046506a9e2ca2dfbe9342",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-004.svg",
+      "format": "svg",
+      "bytes": 3104,
+      "sha256": "6357aabec5a97d62ba0e0a78d0c28732e0dc0cf23ed84e99c8f4428ccc09c106",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-005.svg",
+      "format": "svg",
+      "bytes": 3128,
+      "sha256": "01f9aef3127fc3bf729c13adcb2f85dad8272c9f2742986ecb7c296d29b4eb64",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-006.svg",
+      "format": "svg",
+      "bytes": 3186,
+      "sha256": "ca987ce1418f8b797bd1aa29b831946141af8b075a19941230f5b211971f393e",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-007.svg",
+      "format": "svg",
+      "bytes": 3082,
+      "sha256": "9e7deeed6134a220bdb367f15550b5d43751f30cf90afe620af65c14412859c2",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-008.svg",
+      "format": "svg",
+      "bytes": 3205,
+      "sha256": "fc3d01658b97a68fbd3a55f76d5bab7c96f7b3cb892c71ca984df021f7cbf43b",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-009.svg",
+      "format": "svg",
+      "bytes": 3140,
+      "sha256": "43344aa5eab61ed91596b9f9878f41649a060fe5ded4f764aef04e4f6a2277ad",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-010.svg",
+      "format": "svg",
+      "bytes": 3185,
+      "sha256": "b991f4e29b0cca9aa62fe2ae78da231577976013251276ea2f9db77eb945e5b3",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-011.svg",
+      "format": "svg",
+      "bytes": 3081,
+      "sha256": "f19816197f3188acb91d6a1eb198c14ab7c7dea7efb9c87f40385fe72ac685c1",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-012.svg",
+      "format": "svg",
+      "bytes": 3156,
+      "sha256": "db8e784488ca34e441173fe73c6eaa7007b0be000db3e1e62b0d87cee87ac798",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-013.svg",
+      "format": "svg",
+      "bytes": 3163,
+      "sha256": "96815bcabde5e7297642a0bc56454bf64ba658d67a46673ad42655dd38587cb0",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-014.svg",
+      "format": "svg",
+      "bytes": 3186,
+      "sha256": "7a605203ddae6cd1455338e94ecd8c4054b7c644824aa24c7cea245daeebe8fc",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/FIRE-015.svg",
+      "format": "svg",
+      "bytes": 3898,
+      "sha256": "24c887ebeedd640ff871cf0d02e95ff244c04b750ec4901b87d2345b494649b9",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-001.svg",
+      "format": "svg",
+      "bytes": 3060,
+      "sha256": "56e48874e983023d0ecb52a4aea7c0963ea9a44633ea8ea2bfd52527e9b867de",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-002.svg",
+      "format": "svg",
+      "bytes": 3185,
+      "sha256": "69e4a17351d2a1f2b6e32c2c439f34abba96206bf0b6dfe96158efc09200e053",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-003.svg",
+      "format": "svg",
+      "bytes": 4082,
+      "sha256": "29eec7dc246c4e4c361e273f5f73e510b2593bab8cdab5f1d5f03a7353da58a7",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-004.svg",
+      "format": "svg",
+      "bytes": 3218,
+      "sha256": "07d12fcf4bcc8c15972827349b405ba14b190442be87d6bb04f7247c65f6411b",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-005.svg",
+      "format": "svg",
+      "bytes": 4158,
+      "sha256": "fd6ca6fbebd65529ac2479ee1a576f9472fd932858278f225cf9ccfe9cd54453",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-006.svg",
+      "format": "svg",
+      "bytes": 3224,
+      "sha256": "9f22bcd17526717ba0bc584cc61d965a6015a8ee0ea90b48dc5715f44fc3afa5",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-007.svg",
+      "format": "svg",
+      "bytes": 3829,
+      "sha256": "fc890dbca8cd8a47b2cbe985f175276598855650c505b4c032587de0d4670211",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-008.svg",
+      "format": "svg",
+      "bytes": 3192,
+      "sha256": "843487a71e25d08baee29514b51c68a8ab31994cd145f8bc965476a93ea6b4c5",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-009.svg",
+      "format": "svg",
+      "bytes": 3830,
+      "sha256": "2f56f76b1e79294ae1a5b793ec582845d67c1a831ff9621fe7723c8d85c93d1b",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-010.svg",
+      "format": "svg",
+      "bytes": 3987,
+      "sha256": "4dea50967ab99c234511c213e6c8fe3a5993581eb2e4d225088593373502db79",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-011.svg",
+      "format": "svg",
+      "bytes": 3011,
+      "sha256": "385524ab91290911fc18866cb04f10bfb17886eac76ecaa3d2e831e1aaba9c27",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-012.svg",
+      "format": "svg",
+      "bytes": 3304,
+      "sha256": "9064d1eb4e8e0aac8f9296b32ac9d7531c027f56b669afc8f0e6009d0bf707e8",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-013.svg",
+      "format": "svg",
+      "bytes": 3227,
+      "sha256": "3ae6a377b4cb5c3f98cd3f502332ce076c93da5c339d7518db905b145a2ec785",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-014.svg",
+      "format": "svg",
+      "bytes": 3207,
+      "sha256": "1d391098e4dec65f9d2ef32b340a90eb0db01377a6cb202db190b80e4422c66b",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/PERSONAL-015.svg",
+      "format": "svg",
+      "bytes": 3856,
+      "sha256": "9f404491f1b4c133ff89de2812d8f789927e36f382efeea36d4e92cdf38d2769",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-001.svg",
+      "format": "svg",
+      "bytes": 4572,
+      "sha256": "e144da413ea4136bbe1c4f1154f7252f296ec54ea9a41fe1e114613a5211cd03",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-002.svg",
+      "format": "svg",
+      "bytes": 4689,
+      "sha256": "c0dc8e3ad28560bbbd92a24ce4ad8e5b1a47ed7394d0157fec3467824f34c4a0",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-003.svg",
+      "format": "svg",
+      "bytes": 4341,
+      "sha256": "76198319badab80283e02f4abb3a527b8854fd50b4501ca6295e562954d34699",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-004.svg",
+      "format": "svg",
+      "bytes": 4306,
+      "sha256": "994de3fce9a5d6c02a48f7c2bb8a8e96251b9e4a76b6bc59f666e8bb252c8d77",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-005.svg",
+      "format": "svg",
+      "bytes": 3293,
+      "sha256": "c093aac85065ba95d6618b6c24a989b1543cb3e738bfbe801564e79813f24e32",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-006.svg",
+      "format": "svg",
+      "bytes": 4436,
+      "sha256": "35775ee970b23fe40c43c5ab48216d746047878ea8000dbe295c59d0b433c5d0",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-007.svg",
+      "format": "svg",
+      "bytes": 4235,
+      "sha256": "a9bcbc5454d6fdab7879e2e3a870dcc7c9463ea41c6716813dcd8ad35acd0c78",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-008.svg",
+      "format": "svg",
+      "bytes": 4387,
+      "sha256": "ec4715439cd4f15a14a5acda76e8b723212f681a34d5c2626054da0d09fe3e9d",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-009.svg",
+      "format": "svg",
+      "bytes": 4483,
+      "sha256": "3ffa904e0c20eb461fc5a7ed9df6c724991b3f384914b7cb1f734a56680e20bc",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-010.svg",
+      "format": "svg",
+      "bytes": 4720,
+      "sha256": "8d2363eb1fb4d66a1414f8b40482750cbd114da6d2c7858142961d2d086fedd3",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-011.svg",
+      "format": "svg",
+      "bytes": 4343,
+      "sha256": "5dc319a66eb93643d1c1dca7b1a3f79de27e6d116a2291a22ea4f8290f56d465",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-012.svg",
+      "format": "svg",
+      "bytes": 4571,
+      "sha256": "51fc60a85ab429cd253b72db1d37d351d36de9568882c02b30758cc2546966b6",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-013.svg",
+      "format": "svg",
+      "bytes": 4665,
+      "sha256": "94374f1b3e31bc9185c75ab6701fea6acb953eb495d746b9829618ef01251133",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-014.svg",
+      "format": "svg",
+      "bytes": 4324,
+      "sha256": "998feedfd557b5c5bc173b70c7f41f19a84144468bc5371e40067966e7a8a06e",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/ROAD-015.svg",
+      "format": "svg",
+      "bytes": 4534,
+      "sha256": "d33b6f33957284fde80501bbc7ad78f28e1dd6bd224bb5424f02476bb01f86bd",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-001.svg",
+      "format": "svg",
+      "bytes": 3652,
+      "sha256": "ca290321e4c162c1ee887f6eb23ac38f89eccb22c2a0421f1d8fefa6ff9b4fde",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-002.svg",
+      "format": "svg",
+      "bytes": 3707,
+      "sha256": "5368c76321864da5948968bad6e9d592529e31b15433d9a2c79a3e6315fd021c",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-003.svg",
+      "format": "svg",
+      "bytes": 3730,
+      "sha256": "0bcf3929188c7f7ed97b60c272da81dc22e7d3589719066bd2daf72883808c32",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-004.svg",
+      "format": "svg",
+      "bytes": 3660,
+      "sha256": "b45ce9cee0d8600555c707f10db19cfe9cbd83130db8353710194c556c85fc5d",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-005.svg",
+      "format": "svg",
+      "bytes": 4206,
+      "sha256": "8e94a9aa5b4dc33b0fa5ce7faebb90ab523232f20a5aa8f5f8009fbb54a5134a",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-006.svg",
+      "format": "svg",
+      "bytes": 3796,
+      "sha256": "efd0ee58f58cbde8d6b383aa61e5f2d86a555c32a78cbc2c3b86c947594300f2",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-007.svg",
+      "format": "svg",
+      "bytes": 3735,
+      "sha256": "a9b057a03a74e4058b107b203b45b1ec94af2d79f67f541e7403c1fc0ef42b00",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-008.svg",
+      "format": "svg",
+      "bytes": 3982,
+      "sha256": "67443c56fd3115eca52128f59cb14d9937333d5d68fdf5e5564abf3f0341c9b5",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-009.svg",
+      "format": "svg",
+      "bytes": 3649,
+      "sha256": "85790e06347f00c907178aaea0d75cfff573c21d2411e1c76117b34adbd132cd",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-010.svg",
+      "format": "svg",
+      "bytes": 3557,
+      "sha256": "08b4d29d46cba390225a314a293fe20e93a5cec352a57467885041711d9bb4e6",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-011.svg",
+      "format": "svg",
+      "bytes": 3739,
+      "sha256": "e3b17884063d2d5caa333253c60d910f0c322069ef66cdf657d33c1ce227b868",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-012.svg",
+      "format": "svg",
+      "bytes": 4150,
+      "sha256": "77c0e46c6a82cd83a896849c116a56671b23b55e05e03f8be18689e9c301cf1f",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-013.svg",
+      "format": "svg",
+      "bytes": 3149,
+      "sha256": "a3071aba4905817fe4af58dbf40288345cc04f0b031cf0eaf661351c04b53ed0",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-014.svg",
+      "format": "svg",
+      "bytes": 3223,
+      "sha256": "0a0c7fad43fecb35dacd9ccf4fb4259dea29f2ba4d39d9468475514d447a211b",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "content/authoring/art-drafts/WATER-015.svg",
+      "format": "svg",
+      "bytes": 3623,
+      "sha256": "6ea346de07561c8b8192ba08ed00e3108fe964624149799c6e08978540a51431",
+      "scope": "OTHER_REPOSITORY_VISUAL_ASSET",
+      "provenance": "Generated draft illustration in the educational authoring lane; draft-only, not approved for publication; source/prompt/tool, rights and educational/safeguarding disposition remain with its separate review record.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/an.webp",
+      "format": "webp",
+      "bytes": 89050,
+      "sha256": "2d81edac1ec4e1bc99c18cd9910514cafa40c6632e7e72912664eccfdced0193",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/home.webp",
+      "format": "webp",
+      "bytes": 44754,
+      "sha256": "75f3fe97fca3666fa5d6a44882757264b6ddc75e55464b6d8a5b2849c53fb0ce",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/linh.webp",
+      "format": "webp",
+      "bytes": 76810,
+      "sha256": "cd5fb51e5dabc244809f4e5e7537b3cfc326cf0c0aa1e5c779c21c9e09086d0f",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/minh.webp",
+      "format": "webp",
+      "bytes": 81060,
+      "sha256": "35086b2e82639ab862a24256be8f29d86e8d328d5b90882b55c839fbee625d98",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/neighborhood.webp",
+      "format": "webp",
+      "bytes": 90546,
+      "sha256": "6b154d8a2a68e58c3225297bba2bbac06a7783c862ae6856ff4ba7990fc950e4",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/park.webp",
+      "format": "webp",
+      "bytes": 85376,
+      "sha256": "37ac875dc09076ccb005a6687f8175b0816ee72ddfe97bc8d624c7967177af9f",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/school.webp",
+      "format": "webp",
+      "bytes": 81564,
+      "sha256": "a253102806822fcc6ea1fe964aeef2b9eda689ee2fa20f929b21910a0a89be8d",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/star.webp",
+      "format": "webp",
+      "bytes": 76112,
+      "sha256": "69ef4e00847a17ae22ca20ca6963ffecf727fb9903fe9ae5671c5e87fa4c5f74",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/assets/world-map.webp",
+      "format": "webp",
+      "bytes": 585996,
+      "sha256": "84a0ba962ac48d0283769c6f54e44593ecc743e35196b37c19ef4d6af8ed69e9",
+      "scope": "HF01_REVIEW",
+      "provenance": "Inherited project artwork; source receipt/reconciliation exists for HF01.02 inputs; individual creator, license, consent and redistribution grant not verified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/contact-1.jpg",
+      "format": "jpg",
+      "bytes": 441165,
+      "sha256": "2b0caf4e9909906a4547f32600e00b7d661012c034db82dd5cf21f67b0b32981",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/contact-2.jpg",
+      "format": "jpg",
+      "bytes": 394965,
+      "sha256": "142fe4d0450a6a498b06a1b5eccb7809d7edec7f135b296f370da940c6d40027",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/contact-3.jpg",
+      "format": "jpg",
+      "bytes": 281807,
+      "sha256": "e8ab3e4122e1a660c8e569fe4f0a8c578469566841eedd3a70ae12612e3c1604",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/01-welcome.png",
+      "format": "png",
+      "bytes": 2121168,
+      "sha256": "88724328841dd4d3e956775c61fd856e9382dd4f3bce6900b825064a42931d5c",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/02-companion.png",
+      "format": "png",
+      "bytes": 1497254,
+      "sha256": "9e394e48355d0ec0c79e8b77eadda36e2d429d16b55c8bad995881bd4b710312",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/03-grade.png",
+      "format": "png",
+      "bytes": 1598537,
+      "sha256": "fc7c810076ee07e16651f58c1b8001e26c74bcd6e7c591f4182f3bf1788602e2",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/04-world-map.png",
+      "format": "png",
+      "bytes": 2279202,
+      "sha256": "91a11890248a95e9a70f94038ce319ee99bf74ddbf4be800ecd28e473054f224",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/05-riverside.png",
+      "format": "png",
+      "bytes": 1519881,
+      "sha256": "ac7ccbc52e547d4bae58c4e130a3b8ba851378dae69fc338d1addea0a4f526b4",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/06-home.png",
+      "format": "png",
+      "bytes": 1116761,
+      "sha256": "a62c7858b1e3493b66f89ca4aa9ef165b6a2f6ca5594fa92c4a42667a01a3b29",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/07-neighborhood.png",
+      "format": "png",
+      "bytes": 1530225,
+      "sha256": "92de643a0fbf407ccebede5296f4aedcfe669d57da2fbe87c894cf8aae5c19b9",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/08-school.png",
+      "format": "png",
+      "bytes": 1488826,
+      "sha256": "bc7fe8263d0270a9e75aaa51c4cb139cdb5fd86738eb90edf8ad129cc97a1f88",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/09-dialogue.png",
+      "format": "png",
+      "bytes": 1465046,
+      "sha256": "e36d3c30d7c04b91c24f93345d6e5965053376578188d09f3d37521ca145ed19",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/10-discovery.png",
+      "format": "png",
+      "bytes": 1428893,
+      "sha256": "c18d2a0b5b2f9a7a6cd64c3ccb07204b2ed5794b3885776b0b59129fd7f25ab4",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/11-mini-games.png",
+      "format": "png",
+      "bytes": 546953,
+      "sha256": "abf08e8786508870118ce0fd4d890df816ab936a9edfb48b7ec0aabb88c39984",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/12-route.png",
+      "format": "png",
+      "bytes": 1198520,
+      "sha256": "ab9b165dc035fc8ec5408ecac29e1260fafcb67093a6d96c095d1b0e15559d29",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/13-collection.png",
+      "format": "png",
+      "bytes": 751223,
+      "sha256": "355dd67368050ab3c536f1a896f0534ee42c8120167c8da4ce8854d7033a9c3b",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/14-journal.png",
+      "format": "png",
+      "bytes": 597476,
+      "sha256": "184aa4c67d6406ece2b22034686dfac1841eeb18c503032f238c04b8d0088f2b",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.02/screens/15-adult.png",
+      "format": "png",
+      "bytes": 388489,
+      "sha256": "d61921c44fd8b6efd6a3c42e69b7e1364a3b89cbe9a87e81eda7f09a19f133ed",
+      "scope": "HF01_REVIEW",
+      "provenance": "Landscape design-review composition rendered from the supplied mockup source and inherited artwork; rendering method is documented; underlying art rights remain unverified.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s01-welcome.png",
+      "format": "png",
+      "bytes": 309692,
+      "sha256": "fb00ff575754977216fe8bfe1c219ea60f28d628e698bfd1c1c1c2d8779cc1cf",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s02-companion.png",
+      "format": "png",
+      "bytes": 167189,
+      "sha256": "0c0eeb7f0147176a1ccc2f9ceee70811115734ce78af9610684cb9b28a4c633b",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s03-grade.png",
+      "format": "png",
+      "bytes": 261284,
+      "sha256": "9581edfa424ec7490a3536693a1ce02f9b575736be4f7314a1f688621623ec95",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s04-map.png",
+      "format": "png",
+      "bytes": 255154,
+      "sha256": "50ce569034db36413ecb7fb3eff5d5ae9e85ff8b272eb182f1432c5c29d74a3f",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s05-riverside.png",
+      "format": "png",
+      "bytes": 293140,
+      "sha256": "aeed51010bad8104aea0026468e7c13ccf631d8bc679bda06960db376a095ce4",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s06-home.png",
+      "format": "png",
+      "bytes": 264490,
+      "sha256": "2dd1ec402e2d43cb858416b3747a3aed09e19bd6c11f7a60e3b7723a5f75362e",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s07-neighborhood.png",
+      "format": "png",
+      "bytes": 295917,
+      "sha256": "a3a1178b828f8180889111b5427a086a1022a6ce84844071e6cf5c67f84890b5",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s08-school.png",
+      "format": "png",
+      "bytes": 293134,
+      "sha256": "20deb8f22d2e37412ca18ceaaf56af206ad9c4333f200134db9e5d51edf72f61",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s09-dialogue.png",
+      "format": "png",
+      "bytes": 278033,
+      "sha256": "82c5a0b5d683d481f5772b9a221fefe63d1c31539d8bc372f3c865d1dba0362d",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s10-discovery.png",
+      "format": "png",
+      "bytes": 233951,
+      "sha256": "aaea9db30feb9579466612629e317df1c9282424163df3a24662092004334d9d",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s11-games.png",
+      "format": "png",
+      "bytes": 252299,
+      "sha256": "77e7a2956e1b587db2121f57c6a9ab48756960b0cb8e219bef36a5775e5ac594",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s12-route.png",
+      "format": "png",
+      "bytes": 284460,
+      "sha256": "ca9548dd24ceea0bf2d5aee79a4e765db4e225b7f362c0863686126eb8f90889",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s13-collection.png",
+      "format": "png",
+      "bytes": 264274,
+      "sha256": "343b4af5a0fb14dd400f5d414ba7341721454f427f4fc0b24489de2cc2f56751",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s14-journal.png",
+      "format": "png",
+      "bytes": 265882,
+      "sha256": "0ae2d676cd23f091449f6fa925b85e4b03c9c2dbf2f9da285eaf3dbf821c55c9",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.04/screens/s15-adult.png",
+      "format": "png",
+      "bytes": 181889,
+      "sha256": "391a6159c63d0d04909974055ffb3184e5c05024ce44cbbea3c76f87ee3f02e6",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally rendered portrait design-review derivative using inherited HF01.02 artwork and locally authored HTML/CSS; rights inherit unresolved source-art review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.05/lockup.svg",
+      "format": "svg",
+      "bytes": 920,
+      "sha256": "3d65d36ebbb405c9ed455d33fe641144444c5cdcac4b721d9af3d9f09eabd5e4",
+      "scope": "HF01_REVIEW",
+      "provenance": "Original locally authored HF01.05 SVG proposal; project-name/logo adoption and any bundled font usage require owner/rights review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.05/mark.svg",
+      "format": "svg",
+      "bytes": 700,
+      "sha256": "74282a3d4375a8f6c1c01a717ccce964da109c2cd2c2e42d2130b11d7b17ea90",
+      "scope": "HF01_REVIEW",
+      "provenance": "Original locally authored HF01.05 SVG proposal; project-name/logo adoption and any bundled font usage require owner/rights review.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.09/component-gallery.png",
+      "format": "png",
+      "bytes": 1966318,
+      "sha256": "b05a3e13cadeb6b5472c369740f3a5b4a244e73214e8ac1f5026066b45d87992",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally captured UI component showcase; fixtures and design styling are project code; any embedded inherited scene art remains subject to its source rights.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-dialogue-runtime-portrait.png",
+      "format": "png",
+      "bytes": 248707,
+      "sha256": "1a0a6aa8113ce9a06bc79f73ef957c569390b31a1e8f8c4bc01b5794bef592bb",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally captured runtime screenshot derived from the current review candidate; includes inherited review art where shown.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    },
+    {
+      "path": "docs/UX03/design-review/HF01.10/runtime/ux03-welcome-desktop.png",
+      "format": "png",
+      "bytes": 1330811,
+      "sha256": "7f03ea9a5607783d6832b50092625b2533b8adf5213c1acb9c41f94f959bac05",
+      "scope": "HF01_REVIEW",
+      "provenance": "Locally captured runtime screenshot derived from the current review candidate; includes inherited review art where shown.",
+      "licenseStatus": "NOT_VERIFIED",
+      "releaseStatus": "REVIEW_ONLY"
+    }
+  ]
+}

@@ -189,7 +189,7 @@
       ],
       "acceptance": "15 portrait adaptation contracts, 320/390px and touch controls; no forced landscape.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 21,
       "evidence": [
         {
@@ -207,8 +207,13 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING",
-          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
+          "exactCi": {
+            "runId": 47240757931,
+            "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+            "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+            "conclusion": "success"
+          },
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/21",
@@ -218,6 +223,15 @@
         "ciConclusion": "success",
         "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
         "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      },
+      "provisionalAcceptance": {
+        "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+        "ciRun": 47240757931,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+        "scope": "EAT-UX03-HF01.04 corrective deliverables verified locally and on the exact source candidate CI; owner/phase review and external rights, education, safeguarding, accessibility/device approvals remain separate.",
         "decision": "technical-only",
         "phaseReviewPending": true
       }
@@ -285,7 +299,7 @@
       ],
       "acceptance": "HUD spec and interactive component states; no score pressure, account or monetization.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 23,
       "evidence": [
         {
@@ -300,8 +314,13 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING",
-          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
+          "exactCi": {
+            "runId": 47240757931,
+            "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+            "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+            "conclusion": "success"
+          },
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/23",
@@ -311,6 +330,15 @@
         "ciConclusion": "success",
         "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
         "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      },
+      "provisionalAcceptance": {
+        "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+        "ciRun": 47240757931,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+        "scope": "EAT-UX03-HF01.06 corrective deliverables verified locally and on the exact source candidate CI; owner/phase review and external rights, education, safeguarding, accessibility/device approvals remain separate.",
         "decision": "technical-only",
         "phaseReviewPending": true
       }
@@ -328,7 +356,7 @@
       ],
       "acceptance": "Dialogue, speaker/voice, skip/replay and keyboard alternatives with Vietnamese examples.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 24,
       "evidence": [
         {
@@ -344,8 +372,13 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING",
-          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
+          "exactCi": {
+            "runId": 47240757931,
+            "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+            "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+            "conclusion": "success"
+          },
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/24",
@@ -355,6 +388,15 @@
         "ciConclusion": "success",
         "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
         "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      },
+      "provisionalAcceptance": {
+        "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+        "ciRun": 47240757931,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+        "scope": "EAT-UX03-HF01.07 corrective deliverables verified locally and on the exact source candidate CI; owner/phase review and external rights, education, safeguarding, accessibility/device approvals remain separate.",
         "decision": "technical-only",
         "phaseReviewPending": true
       }
@@ -372,7 +414,7 @@
       ],
       "acceptance": "Flow/back/pause/exit and reduced-motion transition contract; preserve user control.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 25,
       "evidence": [
         {
@@ -387,8 +429,13 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING",
-          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
+          "exactCi": {
+            "runId": 47240757931,
+            "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+            "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+            "conclusion": "success"
+          },
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/25",
@@ -398,6 +445,15 @@
         "ciConclusion": "success",
         "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01.04-10.md",
         "scope": "Technical-only candidate evidence. Exact PR CI passed; independent phase review remains pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      },
+      "provisionalAcceptance": {
+        "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+        "ciRun": 47240757931,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+        "scope": "EAT-UX03-HF01.08 corrective deliverables verified locally and on the exact source candidate CI; owner/phase review and external rights, education, safeguarding, accessibility/device approvals remain separate.",
         "decision": "technical-only",
         "phaseReviewPending": true
       }
@@ -416,7 +472,7 @@
       ],
       "acceptance": "At least 40 distinct reusable controls with states, keyboard/focus semantics and usage; no inflated counts.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 26,
       "evidence": [
         {
@@ -466,8 +522,13 @@
           "kind": "fix01-fix04-local-correction-verification",
           "path": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
           "localStatus": "PASS",
-          "exactCi": "PENDING",
-          "candidate": "f42a2fea0353e78c9ea25331facdc86fa762dbf9"
+          "exactCi": {
+            "runId": 47240757931,
+            "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+            "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+            "conclusion": "success"
+          },
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/26",
@@ -477,6 +538,15 @@
         "ciConclusion": "success",
         "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-CLOSE-LOCAL.md",
         "scope": "CR01–CR05 technical corrections, exact source CI, component count and responsive/browser verification; phase review and owner freeze remain pending.",
+        "decision": "technical-only",
+        "phaseReviewPending": true
+      },
+      "provisionalAcceptance": {
+        "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+        "ciRun": 47240757931,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json",
+        "scope": "EAT-UX03-HF01.09 corrective deliverables verified locally and on the exact source candidate CI; owner/phase review and external rights, education, safeguarding, accessibility/device approvals remain separate.",
         "decision": "technical-only",
         "phaseReviewPending": true
       }
@@ -509,6 +579,31 @@
           "approvalEvidence": null,
           "releaseStatus": "HOLD",
           "approvedCatalogCount": 0
+        },
+        {
+          "kind": "HF01-FINAL05-review-packet-prepared",
+          "candidate": "344f81a827711626672b51c819fcf7a9208793ef",
+          "ciRun": 47240757931,
+          "ciConclusion": "success",
+          "evidence": [
+            "docs/UX03/design-review/HF01.10/HF01-CLOSE-ACCEPTANCE.md",
+            "docs/UX03/design-review/HF01.10/FINAL-VISUAL-REVIEW.md",
+            "docs/UX03/design-review/HF01.10/SCREENSHOT-INDEX.md",
+            "docs/UX03/design-review/HF01.10/REVIEW-CHECKLIST.md",
+            "docs/UX03/design-review/HF01.09/index.html",
+            "docs/UX03/design-review/HF01.09/asset-inventory.json"
+          ],
+          "componentCount": 44,
+          "runtimeIntegrated": 15,
+          "interactiveSpecimens": 22,
+          "semanticStaticSpecimens": 22,
+          "portraitScreens": 15,
+          "landscapeScreens": 15,
+          "trackedVisualAssets": 117,
+          "hf01VisualAssets": 48,
+          "licenseClearedCount": 0,
+          "ownerDecision": "PENDING_OWNER_APPROVAL",
+          "releaseStatus": "HOLD"
         }
       ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/27"

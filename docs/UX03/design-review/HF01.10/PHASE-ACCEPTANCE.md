@@ -1,19 +1,21 @@
-# HF01 phase acceptance — owner review packet
+# HF01 phase acceptance record
 
-## Decision
+**Phase status: TECHNICAL EVIDENCE READY / PHASE REVIEW PENDING / OWNER GATE OPEN.** This record is not final phase acceptance or a Visual Design Freeze.
 
-**PENDING_OWNER_APPROVAL.** This packet is prepared for the project owner; no visual design freeze is granted. `approvedBy`, `approvedAt`, and `approvalEvidence` are null in `freeze-candidate.json`.
+## Exact candidate evidence
 
-## Candidate evidence
+- Review candidate: `344f81a827711626672b51c819fcf7a9208793ef`.
+- Exact GitHub Actions run [47240757931](https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931) passed on that SHA; PR run [47242437976](https://github.com/tranngochien89/em-an-toan/actions/runs/47242437976) also passed on the same SHA.
+- Registry status after exact CI: HF01.04, .06, .07, .08 and .09 `PROVISIONAL_PASS`; HF01.10 `EXTERNAL_GATE`. Phase review remains separate from technical CI.
+- Technical summary: 44 distinct components (15 runtime integrated), 22 interactive and 22 semantic/static specimens, 15 portrait plus 15 landscape artboards; 75 portrait and 105 landscape cases; `npm run check` passed; full dev and static-export browser suites each passed 27 with 3 intended/project skips.
+- Offline review showcase and full raster/vector inventory are listed in [`HF01-CLOSE-ACCEPTANCE.md`](HF01-CLOSE-ACCEPTANCE.md). No rights clearance is asserted.
 
-Current correction packet: [HF01 close acceptance](HF01-CLOSE-ACCEPTANCE.md), [final visual review](FINAL-VISUAL-REVIEW.md), [asset provenance](ASSET-PROVENANCE-REGISTER.md), [release gate](RELEASE-GATE-STATUS.md), and [local test evidence](../../PM/evidence/EAT-UX03-HF01-CLOSE-LOCAL.md). Exact source candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` passed [GitHub Actions run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212). Prior run [47118484390](https://github.com/tranngochien89/em-an-toan/actions/runs/47118484390) belongs to the earlier, superseded candidate.
+## Still required before phase close
 
-Local verification on this correction working tree: 62 unit/regression tests; lint/typecheck; production build and export verifier passed. Fifteen portrait screens passed 75 viewport cases. Fifteen landscape contracts passed 105 landscape cases plus 30 narrow/orientation regressions (135 total). Full desktop development and static-export Playwright suites each passed 26 checks with 3 intentional environment skips. Component gallery regression exercises 44 components, including keyboard action, state changes, Escape and confirmation. Local app: `http://127.0.0.1:3147/ux03/` and `http://127.0.0.1:3147/ux03/showcase/`.
+- Owner Visual Design Freeze on the exact candidate, with decision evidence.
+- Per-asset source/license/consent/derivative/redistribution dispositions from the rights reviewer.
+- Education and safeguarding specialist review; no educational catalog entry is approved.
+- Physical-device Android/iOS review, real text scaling, manual screen-reader and qualified accessibility review.
+- Authorized phase-level decision after required evidence and gates. This file does not mark those external decisions complete.
 
-## Known limitations
-
-Single-pose character art and illustrative SVG placeholders remain; S12 graph crossing is decorative; future HF04 game-specific art is absent. Rights, learning content approval, child safety review, physical-device QA and screen-reader audit are separate gates. Adult preview reports zero approved catalog; release remains HOLD.
-
-## Coordinator review — corrections required before owner freeze
-
-See [coordinator review](../../PM/evidence/EAT-UX03-HF01-COORDINATOR-REVIEW.md). CR01–CR05 technical corrections and exact candidate CI are complete; HF01.09 is PROVISIONAL_PASS and HF01.10 is EXTERNAL_GATE. Physical-device, screen-reader, asset-rights, educational, safeguarding and owner design approvals are not claimed. This packet does not constitute freeze or release approval.
+The exact current gate state is [`RELEASE-GATE-STATUS.md`](RELEASE-GATE-STATUS.md); owner action checklist is [`REVIEW-CHECKLIST.md`](REVIEW-CHECKLIST.md). The freeze record keeps all owner fields null, approved catalog count 0 and release HOLD.

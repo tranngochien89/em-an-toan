@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "task": "EAT-UX03-HF01-FINAL05",
+  "status": "PASS_TECHNICAL_PENDING_EXTERNAL_GATES",
+  "repository": "tranngochien89/em-an-toan",
+  "branch": "feature/ux03-hf01-final-local",
+  "reviewedBaselineSha": "344f81a827711626672b51c819fcf7a9208793ef",
+  "baselineRemote": {
+    "cleanAtPreflight": true,
+    "pr": 95,
+    "prUrl": "https://github.com/tranngochien89/em-an-toan/pull/95",
+    "prDraft": true,
+    "targetBranch": "feature/ux03-premium"
+  },
+  "ci": [
+    {
+      "runId": 47240757931,
+      "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47240757931",
+      "headSha": "344f81a827711626672b51c819fcf7a9208793ef",
+      "conclusion": "success",
+      "jobs": {"dependency-audit": "success", "verify": "success", "mariadb": "success"}
+    },
+    {
+      "runId": 47242437976,
+      "url": "https://github.com/tranngochien89/em-an-toan/actions/runs/47242437976",
+      "headSha": "344f81a827711626672b51c819fcf7a9208793ef",
+      "conclusion": "success",
+      "jobs": {"dependency-audit": "success", "verify": "success", "mariadb": "success"}
+    }
+  ],
+  "counts": {
+    "components": 44,
+    "runtimeIntegrated": 15,
+    "interactiveGallerySpecimens": 22,
+    "semanticStaticGallerySpecimens": 22,
+    "portraitArtboards": 15,
+    "landscapeArtboards": 15,
+    "trackedRepositoryRasterVectorAssets": 117,
+    "hf01ReviewAssets": 48,
+    "rightsClearedAssets": 0
+  },
+  "checks": {
+    "npmRunCheck": {
+      "status": "PASS",
+      "lint": "PASS",
+      "unitContractTests": {"passed": 62, "failed": 0},
+      "typecheck": "PASS",
+      "build": "PASS",
+      "exportVerification": "PASS",
+      "approvedLessonCount": 0
+    },
+    "portraitRegression": {"status": "PASS", "passed": 75, "failed": 0, "viewports": [[320, 640], [390, 844], [412, 915], [430, 932], [768, 1024]]},
+    "landscapeRegression": {"status": "PASS", "passed": 105, "failed": 0, "viewports": [[1280, 720], [1366, 768], [1440, 810], [1440, 900], [1920, 1080], [1024, 768], [844, 390]]},
+    "ux03TargetedDevE2e": {"status": "PASS", "passed": 10, "failed": 0, "command": "EAT_TEST_PORT=3101 npx playwright test --project=desktop --workers=1 tests/e2e/ux03-component-gallery.spec.ts tests/e2e/ux03-layout-contracts.spec.ts tests/e2e/ux03-portrait.spec.ts tests/e2e/ux03.spec.ts"},
+    "fullDevDesktopE2e": {"status": "PASS", "passed": 27, "failed": 0, "skipped": 3, "command": "EAT_TEST_PORT=3102 npx playwright test --project=desktop --workers=1"},
+    "fullStaticExportDesktopE2e": {"status": "PASS", "passed": 27, "failed": 0, "skipped": 3, "skips": "development-only gallery and runtime screenshot capture", "buildBasePath": "/em-an-toan", "command": "EAT_TEST_EXPORT=1 EAT_BASE_PATH=/em-an-toan npx playwright test --project=desktop --workers=1"},
+    "offlineShowcase": {"status": "PASS", "localFileOpen": true, "loadedImages": 31, "catalogEntriesRendered": 44, "externalAssets": 0, "requiresServer": false},
+    "final05PacketValidator": {"status": "PASS", "command": "npm run ux03:final05:verify"},
+    "assetInventory": {"status": "PASS", "files": 117, "hf01ReviewFiles": 48, "sha256ForEveryEntry": true, "licenseStatus": "NOT_VERIFIED for all entries"},
+    "gitDiffCheck": "PASS"
+  },
+  "environmentNotes": [
+    "An initial default-port browser run reused a Next development server from another worktree and reported selector mismatches. The server process path identified the other worktree; isolated-port reruns against this branch passed.",
+    "An initial static-export regression used a /em-an-toan server base path with an export built at root. Rebuilding with EAT_BASE_PATH=/em-an-toan and rerunning against the matching export passed 27/30 with three intended dev-only skips.",
+    "Runtime screenshot evidence was refreshed by the desktop development test and its manifest/hash index was regenerated afterward."
+  ],
+  "externalGates": {
+    "ownerVisualFreeze": "PENDING_OWNER_APPROVAL",
+    "assetRights": "PENDING_SPECIALIST_REVIEW",
+    "educationalContent": "PENDING_SPECIALIST_REVIEW",
+    "childSafeguarding": "PENDING_SPECIALIST_REVIEW",
+    "physicalDeviceQa": "PENDING_HUMAN_TEST",
+    "manualScreenReaderAndAccessibility": "PENDING_HUMAN_REVIEW",
+    "release": "HOLD",
+    "approvedCatalogCount": 0
+  },
+  "artifacts": [
+    "docs/UX03/design-review/HF01.09/DESIGN-SYSTEM.md",
+    "docs/UX03/design-review/HF01.09/COMPONENT-CATALOG.md",
+    "docs/UX03/design-review/HF01.09/DESIGN-TOKENS.json",
+    "docs/UX03/design-review/HF01.09/USAGE-GUIDELINES.md",
+    "docs/UX03/design-review/HF01.09/index.html",
+    "docs/UX03/design-review/HF01.09/asset-inventory.json",
+    "docs/UX03/design-review/HF01.10/SCREENSHOT-INDEX.md",
+    "docs/UX03/design-review/HF01.10/REVIEW-CHECKLIST.md",
+    "docs/UX03/design-review/HF01.10/HF01-CLOSE-ACCEPTANCE.md",
+    "docs/UX03/design-review/HF01.10/FINAL-VISUAL-REVIEW.md",
+    "docs/UX03/design-review/HF01.10/ASSET-PROVENANCE-REGISTER.md",
+    "docs/UX03/design-review/HF01.10/RELEASE-GATE-STATUS.md"
+  ]
+}

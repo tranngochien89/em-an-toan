@@ -1,10 +1,18 @@
-# Asset provenance register — HF01 close candidate
+# Asset provenance register — HF01 final candidate
 
 ## Scope and boundary
 
 The checked-in HF01.02 manifest records 15 landscape PNG reference artboards and 9 inherited WebP runtime/reference assets. The prior source-ingestion evidence records 48/48 archive entries matching its source manifest and exact historical Git blobs. The ZIP is not re-opened for this close review. Hashes below are SHA-256 of the current files in this branch; they establish byte identity only, not ownership, license, consent, or commercial/educational permission.
 
 All inherited illustrations remain `review-only`; asset register rights review is pending. No rights clearance is inferred from AI-assisted provenance or Git presence. Vector props in the artboards are illustrative UI placeholders, not claimed as cleared final artwork. New portrait screenshots are derivative design evidence using these inherited references; their source hashes are in `portrait-artboards.json` and their provenance inherits the same unresolved rights gate.
+
+## Complete tracked visual inventory
+
+The current generated [`asset-inventory.json`](../HF01.09/asset-inventory.json) inventories **117 tracked repository raster/vector files** by path, format, byte size and SHA-256. **48 files are HF01 review assets**: 9 inherited WebP, 15 landscape source PNGs, 3 landscape contact sheets, 15 portrait derivatives, 2 locally authored HF01.05 SVG proposals, 1 component gallery capture, 2 runtime captures and 1 UX03 public scene WebP. The other 69 files are outside HF01 review scope (including separate UX02 public artwork and draft authoring illustrations); each is still listed with its current hash and unresolved license state. The committed screenshot index provides direct references to all 33 review captures.
+
+**License-cleared count: 0.** The machine-readable inventory records every image/vector as `NOT_VERIFIED` and `REVIEW_ONLY`; this is an explicit rights boundary, not a finding that files are necessarily unlicensed. Individual attribution, consent, commercial/educational distribution and derivative permissions were not present as verified evidence at this review. A specialist with access to the original creator/source/license records must complete the disposition field for every asset before public distribution.
+
+The locally authored logo vectors and rendered compositions have their creation method documented, but that does not settle project-name/brand adoption, inherited-art rights, or underlying SVG/font dependencies. The prior source-ZIP file/hash reconciliation confirms byte identity only; it is not a license.
 
 ## Inherited WebP files
 

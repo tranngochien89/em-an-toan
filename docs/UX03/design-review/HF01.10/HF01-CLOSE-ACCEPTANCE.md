@@ -1,46 +1,47 @@
-# HF01 close acceptance — technical candidate
+# HF01 close acceptance — final technical candidate
 
-**Overall: PARTIAL / PENDING_OWNER_APPROVAL.** This file gathers evidence for the HF01 close review; it does not grant Visual Design Freeze or release authorization.
+**Overall: TECHNICAL PASS / PHASE REVIEW PENDING / OWNER APPROVAL PENDING. Release: HOLD.** This is an evidence packet, not a Visual Design Freeze or production release decision.
 
-## Corrective candidate FIX01–FIX04 — current local verification
+## Candidate identity and exact CI
 
-**State: technical PASS locally; exact GitHub CI for the correction candidate pending.** The correction candidate is `f42a2fea0353e78c9ea25331facdc86fa762dbf9`, based on `8df3202af151d989e7e006eeec69dba2c8e0c5bc`; acceptance status will only be restored after the pushed SHA receives successful exact CI.
+- Repository: `tranngochien89/em-an-toan`
+- Candidate branch: `feature/ux03-hf01-final-local`
+- Reviewed baseline: `344f81a827711626672b51c819fcf7a9208793ef`
+- Required run `47240757931`: **SUCCESS** on exact baseline SHA; dependency audit, verification and MariaDB jobs succeeded.
+- PR-triggered run `47242437976`: **SUCCESS** on the same SHA; all three jobs succeeded. PR #95 remains open draft to `feature/ux03-premium`.
+- HF01.10 decision remains `PENDING_OWNER_APPROVAL`; approval identity/time/evidence are null; approved catalog count is 0; release is HOLD.
 
-Machine-readable verification record: [`EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json`](../../PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json). It distinguishes local tests from pending exact CI and preserves the device, accessibility, asset-rights, content and owner-approval limits.
+## Work package results
 
-- FIX01: 44 unique domain components with declared purposes, props, states and use specimens; 15 actual runtime integrations, 22 interactive and 22 semantic specimens. Validator passes five negative fixtures; the browser test verifies all interactive specimens.
-- FIX02: shared HUD/navigation/title/grade, map/location/object/list, dialogue/page/voice and reset/settings controls now participate in canonical runtime flows. Dialog page changes focus their heading; cancellation returns focus; unsupported local voice retains visible story text.
-- FIX03: all 15 390×844 artboards were regenerated, manifest/hash refreshed and each PNG inspected at native size. S02 figure balance, S11 neutral G03 playfield with six selectors, and S13 canonical Ven sông objects are corrected. S06's missing furnishings remain an inherited-art limitation; S12 remains a fictional decorative graph.
-- FIX04: 75/75 portrait and 105/105 landscape contracts passed, plus four region paths, six selectors, route backtrack, empty/filled session, adult reset cancel/confirm, keyboard, reduced motion, voice unavailable and focus return. Full development E2E passed 27 with 3 project skips; static-export E2E also passed 27 with 3 intended skips. `npm run check` passed, including export verification (0 approved lessons; drafts/gallery excluded).
+| Work package | Result | Evidence / boundary |
+|---|---|---|
+| Baseline/branch/PR/CI verification | PASS | Worktree was clean at baseline; branch, target and open draft PR checked; both exact-SHA runs succeeded. |
+| FIX01 component meaning and gallery | PASS | 44 distinct purpose-specific components; 15 integrated runtime; 22 interactive and 22 semantic/static specimens. Each catalog entry records purpose, props, behavior, state, fixture and intended screens. |
+| FIX02 shared runtime controls | PASS | HUD, title/context, grade, navigation, scene/object discovery, dialogue/voice and settings/reset remain connected to the canonical runtime flows. |
+| FIX03 visual corrections | PASS | 15 portrait references regenerated and reviewed; corrected S02 scale, S11 neutral G03 presentation and S13 Ven sông fixture. |
+| FIX04 regression/build/export | PASS | Previous exact candidate `npm run check`, 75 portrait and 105 landscape checks, dev/static browser regressions, and gallery check all passed. Current final-packet validator additionally checks offline images/catalog/rights boundary. |
+| Design System V1.0 Candidate, tokens and guidance | PASS as review candidate | 44-entry catalog, semantic token set and component usage guidance are linked. CSS token centralization is partial; this is documented and not misrepresented as a production-wide token migration. |
+| Offline HTML review showcase | PASS | Opens by file path with no server or internet. Browser opened 31 local images and rendered 44 component entries. Screenshot view is static; live React specimens remain dev-only. |
+| Screenshot index | PASS | SHA-256 index covers 15 landscape + 15 portrait boards, gallery capture and 2 runtime captures. |
+| Asset provenance and rights | PARTIAL / RIGHTS DECISION BLOCKED | 117 tracked image/vector assets inventoried by hash; 48 are HF01 review assets. No licenses or redistribution rights are marked cleared. Source/rights reviewer must complete per-file disposition. |
+| Device/accessibility | PARTIAL / HUMAN QA PENDING | Browser/keyboard/viewport evidence exists. Physical Android/iOS, real text zoom, VoiceOver/TalkBack and expert review are not performed. Detailed checklists are provided. |
+| Educational content and child safeguarding | PENDING specialist | No educational content is approved. Adult review fixtures do not establish suitability for child-facing release. |
+| Owner Visual Design Freeze | PENDING_OWNER_APPROVAL | Owner must inspect the exact visual candidate and record the decision. No self-approval is entered. |
+| Release authorization | HOLD | No merge or production deployment. Protected content, rights and safety gates are unchanged. |
 
-The prior candidate and CI details below are historical and do not certify this correction SHA.
+## Verification evidence
 
-## Scope completed in candidate
+- Baseline FIX01–FIX04 machine report: [`EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json`](../../PM/evidence/EAT-UX03-HF01-FINAL-CORRECTIONS-TEST-REPORT.json).
+- Final05 local packet verification: [`EAT-UX03-HF01-FINAL05-TEST-REPORT.json`](../../PM/evidence/EAT-UX03-HF01-FINAL05-TEST-REPORT.json).
+- Full `npm run check` on baseline: lint, 62 unit/contract checks, typecheck, build and static export verification passed. Baseline browser regression: dev 27 passed/3 skipped; static export 27 passed/3 intentional dev-only skips. Portrait 75/75; landscape 105/105.
+- Final05 packet validator: 44/15/22/22 component classification, 15 + 15 screens, 117 visual assets/48 HF01, 31 offline image previews and all 44 catalog entries passed; all inventoried asset rights remain unverified by design.
+- Exact screenshots: [`SCREENSHOT-INDEX.md`](SCREENSHOT-INDEX.md). Offline showcase: [`../HF01.09/index.html`](../HF01.09/index.html).
+- Human acceptance steps: [`REVIEW-CHECKLIST.md`](REVIEW-CHECKLIST.md); rights detail: [`ASSET-PROVENANCE-REGISTER.md`](ASSET-PROVENANCE-REGISTER.md); status summary: [`RELEASE-GATE-STATUS.md`](RELEASE-GATE-STATUS.md).
 
-- HF01.04–.08 layout/UI artifacts retained and corrected in place; 15 independent portrait boards and 15 landscape references/contracts.
-- HF01.09 design system inventory contains 44 purposeful React exports; the corrective candidate integrates 15 into runtime; 22 interactive and 22 semantic/static examples are presented in the gallery.
-- Corrections address generic component wrappers, reusable HUD/navigation/dialogue integration, portrait content mismatch, S11 neutral matching, S13 Ven sông objects, adult review index labeling, and keyboard/runtime checks.
-- Provenance, final visual review, release gates and HF02–HF08 roadmap are documented beside this file.
+## Known limitations
 
-## Verification record — local Windows candidate
+S06 inherited room image lacks furnishings; S12 route edges are decorative; characters remain single-pose; game art is a presentation fixture. Type, spacing, radius and motion tokens are candidate guidance rather than a fully centralized runtime stylesheet. Offline gallery images are static references, not live React controls. No physical-device, specialist accessibility, educational, safeguarding or independent asset-rights decision is claimed.
 
-All listed local checks were run against the final portrait render. Exact candidate `62d34a60495bd00912bb3d06eb063ed4677bba08` passed [GitHub Actions run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212).
+## Acceptance status
 
-| Check | Candidate result |
-|---|---|
-| Portrait boards and responsive cases | PASS — 15 independent boards; 75/75 cases, 5 widths; 0 overflow, broken images or targets under 44px |
-| Landscape layout contracts | PASS — 15 boards × 7 landscape sizes = 105; 30 additional portrait/narrow cases (135 total report checks); 0 overflow, bad hit tests or broken images |
-| HUD/dialogue/navigation | PASS in automated browser flows; real shared components integrated; focus/keyboard, dialogue replay/skip, route, reset and fallback flows exercised |
-| React design system | PASS — 44 meaningful unique exports; 9 integrated; gallery exercised 22 interactive and 22 semantic/static specimens |
-| Lint | PASS — `npm run lint` |
-| Typecheck | PASS — `npm run typecheck` |
-| Unit/contract suite | PASS — 62 tests; portrait/design validators: 15 screenshots, 44 components; 5 negative validation cases |
-| Development browser suite | PASS — 26 passed, 3 skipped by project/environment; earlier stale role/button selectors were corrected and rerun successfully |
-| Production build/export | PASS — `npm run build`, `npm run verify:export`; 0 approved catalog entries, no draft lesson export |
-| Static export browser suite | PASS — 26 passed, 3 intentionally skipped (development gallery/evidence capture) |
-| GitHub CI | PASS — [run 47147733212](https://github.com/tranngochien89/em-an-toan/actions/runs/47147733212) on candidate `62d34a60495bd00912bb3d06eb063ed4677bba08`; all workflow jobs succeeded |
-| Local runtime | PASS — `http://127.0.0.1:3147/ux03/` and `http://127.0.0.1:3147/ux03/showcase/` return HTTP 200 |
-
-## Acceptance boundary
-
-Browser evidence is desktop Chromium emulation. No physical-device, screen-reader, expert education, child-safety, rights, or owner visual decision is claimed. `HF01.09` is PROVISIONAL_PASS on exact tested SHA/CI; `HF01.10` is EXTERNAL_GATE and awaits coordinator/owner review. `approvedBy`, `approvedAt`, and `approvalEvidence` stay null; approved catalog count stays zero. Do not merge or publish while the release gate is HOLD.
+Technical HF01.04, HF01.06–.09 tasks have exact CI-backed `PROVISIONAL_PASS` in the registry; phase acceptance remains pending. HF01.10 remains `EXTERNAL_GATE` and must remain so until actual owner approval is recorded. The current packet does not authorize merge, deploy, publication or a new feature phase.

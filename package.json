@@ -39,7 +39,10 @@
     "ux03:portrait:validate": "node scripts/validate-ux03-portrait-contracts.mjs",
     "ux03:design-system:generate": "node scripts/generate-ux03-design-system.mjs",
     "ux03:design-system:validate": "node scripts/validate-ux03-design-system.mjs",
-    "ux03:acceptance:prepare": "node scripts/prepare-ux03-hf01-acceptance.mjs"
+    "ux03:acceptance:prepare": "node scripts/prepare-ux03-hf01-acceptance.mjs",
+    "ux03:final05:reconcile": "node scripts/reconcile-ux03-hf01-final05.mjs",
+    "ux03:final05:packet": "node scripts/generate-ux03-hf01-final05-packet.mjs",
+    "ux03:final05:verify": "node scripts/verify-ux03-hf01-final05.mjs"
   },
   "devDependencies": {
     "typescript": "~5.9.3",

@@ -679,9 +679,42 @@
       ],
       "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
       "externalGate": false,
-      "status": "READY",
+      "status": "REVIEW",
       "issue": 29,
-      "evidence": [],
+      "evidence": [
+        {
+          "assetCount": 12,
+          "baseline": "2d29b787d380706e149e866c91527859e05fe287",
+          "provenance": "docs/UX03/design-review/HF02.02/ASSET-PROVENANCE-REGISTER.md",
+          "kind": "character-asset-production",
+          "path": "docs/UX03/design-review/HF02.02/CHARACTER-ASSET-PRODUCTION.md",
+          "manifest": "docs/UX03/design-review/HF02.02/character-asset-manifest.json"
+        },
+        {
+          "checks": "unique IDs, PNG signature, RGBA alpha, decoded transparent pixels, dimensions, checksums, review gates",
+          "path": "docs/UX03/design-review/HF02.02/evidence/asset-validation.txt",
+          "kind": "asset-validation"
+        },
+        {
+          "packages": 5,
+          "viewports": [
+            360,
+            390,
+            768,
+            1440
+          ],
+          "kind": "offline-showcase-regression",
+          "screenshot": "docs/UX03/design-review/HF02.02/evidence/hf02-02-character-showcase.png",
+          "path": "docs/UX03/design-review/HF02.02/evidence/showcase-browser-check.json",
+          "externalRequests": 0
+        },
+        {
+          "result": "PASS",
+          "path": "docs/UX03/design-review/HF02.02/evidence/npm-run-check.log",
+          "command": "npm run check",
+          "kind": "repository-check"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/29"
     },
     {

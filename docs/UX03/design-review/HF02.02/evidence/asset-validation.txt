@@ -1,0 +1,13 @@
+CH-SAO: 1312x1199; 1.03 MiB; 1,043,664 transparent pixels; sha256 1f9c89996be8afc5338a0dfd68360b59787cb87be04f61a56904e62bbd00f58c
+CH-AN: 1024x1536; 1.67 MiB; 1,110,144 transparent pixels; sha256 0c379ec0c74f9afcd046f3386ec10003019b0a4ea8252a2005c49c469a5725a7
+CH-MINH: 1024x1536; 1.69 MiB; 1,112,065 transparent pixels; sha256 69bd66ec71b95989f858a62ff3dd5d63c1b5b9628a6363d10aefa8466e51441e
+CH-LINH: 1024x1536; 1.66 MiB; 1,087,036 transparent pixels; sha256 6f4ceb6b002ba090734a6702e00d7ca6f258a6ad779a65610c7c47441e9c63b8
+CH-MAI: 1024x1536; 1.71 MiB; 1,093,176 transparent pixels; sha256 c97cd9c7239789e04c0788b0ef9399ae190421248827304c5da564e8885f6bd5
+CH-BAO: 1024x1536; 1.66 MiB; 1,109,365 transparent pixels; sha256 760fc9b36342d1bd33333967b69a4254150cd7769c49e55c16ff66ff5d31f102
+CH-QUYNH: 1024x1536; 1.72 MiB; 1,096,011 transparent pixels; sha256 cbc8417e716d3a97ad58c859fe4107aace2cd2ad9eab84ee01c3686225f84670
+CH-DUY: 1024x1536; 1.66 MiB; 1,099,101 transparent pixels; sha256 22f13c1167c10718789d50eaefa673e563648d902f895f171fc2e9d6a432d902
+CH-TUAN: 1024x1536; 1.56 MiB; 1,159,684 transparent pixels; sha256 5df6edcf23571f83d2c024d2a93f27b680c09cbfbc2110164908f96dbaeb95ab
+CH-HUYEN: 1024x1536; 1.60 MiB; 1,112,721 transparent pixels; sha256 0b7adf3b56845efc765bf939ce896f0cee20d6d109151d31283ac6780b833d52
+CH-HANH: 1024x1536; 1.53 MiB; 1,104,982 transparent pixels; sha256 bb0d164868158c6f606e6a0fdb9f7214061bb113729bef7f8fab06f620f18be2
+CH-SON: 1024x1536; 1.71 MiB; 1,059,022 transparent pixels; sha256 49491bdc41121e73e2fe3a94faf9f7018ecae739b007d82c8c6f9f4e5ed2e79f
+PASS: 12 distinct assets; decoded transparent pixels, paths, dimensions, checksums, and review gates valid.

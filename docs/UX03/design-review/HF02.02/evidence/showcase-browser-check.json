@@ -1,0 +1,67 @@
+{
+  "testedAt": "2026-12-04T06:10:31.809Z",
+  "browser": "Playwright Chromium",
+  "offline": true,
+  "viewports": [
+    {
+      "width": 360,
+      "viewport": 360,
+      "scroll": 360,
+      "cols": "328px"
+    },
+    {
+      "width": 390,
+      "viewport": 390,
+      "scroll": 390,
+      "cols": "358px"
+    },
+    {
+      "width": 768,
+      "viewport": 768,
+      "scroll": 768,
+      "cols": "360px 360px"
+    },
+    {
+      "width": 1440,
+      "viewport": 1440,
+      "scroll": 1440,
+      "cols": "280px 280px 280px 280px"
+    }
+  ],
+  "packages": [
+    {
+      "name": "showcase",
+      "cards": 12,
+      "images": 12,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-a-learners",
+      "cards": 4,
+      "images": 4,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-b-learners",
+      "cards": 4,
+      "images": 4,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "group-c-supporters",
+      "cards": 4,
+      "images": 4,
+      "allImagesLoaded": true
+    },
+    {
+      "name": "complete-set",
+      "cards": 12,
+      "images": 12,
+      "allImagesLoaded": true
+    }
+  ],
+  "externalRequests": [],
+  "screenshots": [
+    "evidence/hf02-02-character-showcase.png"
+  ]
+}

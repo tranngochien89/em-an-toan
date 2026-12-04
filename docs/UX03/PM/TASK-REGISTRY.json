@@ -679,7 +679,7 @@
       ],
       "acceptance": "8–12 distinct original characters with clean transparent assets, source sizes and review; no duplicate counted.",
       "externalGate": false,
-      "status": "PROVISIONAL_PASS",
+      "status": "REVIEW",
       "issue": 29,
       "evidence": [
         {
@@ -1127,7 +1127,7 @@
       ],
       "acceptance": "Single authoritative shared state contract, immutable transitions, safe reset; no duplicate correctness engine.",
       "externalGate": false,
-      "status": "REVIEW",
+      "status": "PROVISIONAL_PASS",
       "issue": 42,
       "evidence": [
         {
@@ -1172,7 +1172,16 @@
           "phaseReviewPending": true
         }
       ],
-      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42"
+      "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/42",
+      "provisionalAcceptance": {
+        "decision": "technical-only",
+        "candidate": "3534f083545fcde3700726b6e8e5946132713351",
+        "ciRun": 47295253551,
+        "ciConclusion": "success",
+        "evidencePath": "docs/UX03/design-review/HF03.03/STATE-STORE.md",
+        "scope": "Immutable shared state store delegating all transitions to the existing authoritative UX03 reducer; six unit tests, desktop/mobile runtime regression, npm run check 78 tests, exact CI PASS. Phase review and all external approvals remain pending.",
+        "phaseReviewPending": true
+      }
     },
     {
       "id": "EAT-UX03-HF03.04",

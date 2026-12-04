@@ -1072,9 +1072,31 @@
       ],
       "acceptance": "Typed events, scoped subscriptions, unsubscribe and duplicate listener tests; no learner telemetry.",
       "externalGate": false,
-      "status": "WAITING_DEPENDENCY",
+      "status": "REVIEW",
       "issue": 41,
-      "evidence": [],
+      "evidence": [
+        {
+          "kind": "typed-event-bus",
+          "baseline": "93b2f0b1371260b129815bd10a87202c69dc8dc3",
+          "path": "packages/game-engine/src/event-bus.ts",
+          "contract": "packages/game-engine/src/event-bus.contract.ts",
+          "scope": "synchronous in-memory lifecycle events only; no persistence, external transport or learner telemetry"
+        },
+        {
+          "kind": "event-bus-tests",
+          "result": "PASS",
+          "testCount": 6,
+          "path": "docs/UX03/design-review/HF03.02/evidence/event-bus-test.txt"
+        },
+        {
+          "kind": "repository-check",
+          "command": "npm run check",
+          "result": "PASS",
+          "tests": 72,
+          "typecheck": "PASS including positive/negative typed event contracts",
+          "path": "docs/UX03/design-review/HF03.02/evidence/npm-run-check.log"
+        }
+      ],
       "issueUrl": "https://github.com/tranngochien89/em-an-toan/issues/41"
     },
     {

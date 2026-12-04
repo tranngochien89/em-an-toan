@@ -1,0 +1,14 @@
+✔ typed engine events deliver only the declared in-memory payload to subscribers (1.9306ms)
+✔ scoped subscriptions dispose together and scope IDs may be reused after disposal (0.6804ms)
+✔ unsubscribe is idempotent and duplicate listeners in one scope are registered only once (0.2322ms)
+✔ same handler may subscribe in separate scopes and disposal isolates scope lifetime (0.2197ms)
+✔ emission uses a stable snapshot, skips unsubscribed callbacks and reports failures after delivery (0.2965ms)
+✔ clear removes global and scoped listeners without retaining event history (0.2717ms)
+ℹ tests 6
+ℹ suites 0
+ℹ pass 6
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 151.6992
